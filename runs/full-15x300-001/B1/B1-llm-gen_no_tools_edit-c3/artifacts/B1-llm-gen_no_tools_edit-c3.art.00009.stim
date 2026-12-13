@@ -1,0 +1,12 @@
+Target: a state stabilized by XXXXXX and ZZZZZZ on 6 qubits. The two generators commute (they overlap on 6 qubits, an even number), so such a state exists.
+Construction: a GHZ state is stabilized by XXXXXX and by ZZ on adjacent pairs, which includes ZZZZZZ as a product. Build it with H on qubit 0 followed by a CNOT chain.
+Check: after H 0 and CNOTs 0→1, 1→2, 2→3, 3→4, 4→5, the state is (|000000> + |111111>)/√2.
+- XXXXXX maps |000000> to |111111> and back, so the eigenvalue is +1.
+- ZZZZZZ gives (+1) on |000000> and (-1)^6 = +1 on |111111>, so the eigenvalue is +1.
+CNOTs are a fan-out here, and a chain works equally well.
+H 0
+CX 0 1
+CX 1 2
+CX 2 3
+CX 3 4
+CX 4 5

@@ -1,0 +1,8 @@
+We need a state stabilized by XXXXXX and ZZZZZZ, with fewer than 9 two-qubit gates.
+The stabilizer group is {I, XXXXXX, ZZZZZZ, YYYYYY (up to sign)}. The state need only be a +1 eigenstate of both generators. XXXXXX times ZZZZZZ = (XZ)^6 = (-iY)^6 = (-1)^3 Y^6 = -YYYYYY, and this is fine.
+Construction: the GHZ-like state (|000000>+|111111>) has ZZZZZZ = +1 and XXXXXX = +1. This takes 5 CX gates: H 0, then CX 0 1, 1 2, 2 3, 3 4, 4 5 as a chain (depth 6), or a tree for lower depth.
+Could we use fewer than 5? The state has only 2 stabilizer generators on 6 qubits, so 4 other qubits are free (stabilizer dimension 2^4). We only need some state stabilized by both. Try pairs: Bell-like states. Say qubits (0,1) in a state with XX and ZZ, which is a Bell pair (1 CX), and similarly for (2,3) and (4,5). The product of three Bell pairs has XXXXXX = +1 and ZZZZZZ = +1, since each pair has XX=+1 and ZZ=+1. That uses 3 CX gates with depth 2 (H on 0, 2, 4, then CX 0 1, 2 3, 4 5).
+Could we use fewer? With 2 CX, at least two qubits are untouched by any two-qubit gate, and they stay in single-qubit product states. Then XXXXXX would require that qubit to be in an X eigenstate and ZZZZZZ a Z eigenstate, which is impossible. With 2 CX gates, the 6 qubits are covered by at most 2 connected components of size ≤3 plus isolated qubits, so some qubit is isolated. Each component must individually satisfy the parity constraints, and an isolated qubit cannot be both X and Z eigenstate. With 3 gates we can cover all 6 qubits with 3 pairs, so 3 is the minimum.
+Depth: H layer, then CX layer gives depth 2.
+H 0 2 4
+CX 0 1 2 3 4 5

@@ -2,11 +2,9 @@
 constructed with allow_live=True AND the environment variable IRIS_QEC_ALLOW_LIVE=1 is set."""
 from __future__ import annotations
 
-import json
 import os
+import threading
 import time
-import urllib.error
-import urllib.request
 from dataclasses import dataclass
 from typing import Callable, Protocol
 
@@ -86,36 +84,58 @@ class MockLLM:
 
 
 class AnthropicClient:
-    URL = "https://api.anthropic.com/v1/messages"
+    """Live client on the official Anthropic SDK. Thinking stays adaptive (the model default); `effort` sets its depth.
+    No server-side refusal fallback: a declined request yields no candidate rather than another model's output."""
 
-    def __init__(self, model: str, guard: SpendGuard, ledger: Callable[[dict], None], *, allow_live: bool, timeout_s: int = 300):
+    def __init__(self, model: str, guard: SpendGuard, ledger: Callable[[dict], None], *, allow_live: bool,
+                 timeout_s: int = 300, effort: str = "medium"):
         if not (allow_live and os.environ.get("IRIS_QEC_ALLOW_LIVE") == "1"):
             raise PermissionError("live model calls need allow_live=True and IRIS_QEC_ALLOW_LIVE=1")
-        self.api_key = os.environ.get("ANTHROPIC_API_KEY")
-        if not self.api_key:
+        if not os.environ.get("ANTHROPIC_API_KEY"):
             raise PermissionError("ANTHROPIC_API_KEY is not set")
-        self.model, self.guard, self.ledger, self.timeout_s = model, guard, ledger, timeout_s
+        import anthropic
+        self.anthropic = anthropic
+        self.client = anthropic.Anthropic(timeout=timeout_s, max_retries=2)
+        self.model, self.guard, self.ledger, self.effort = model, guard, ledger, effort
+
+    CALL_DEADLINE_S = 600     # longest call seen in the final runs took 324 s; a stalled stream is cut here
+    TRANSPORT_TRIES = 2
+
+    def _call(self, kw):
+        if kw["max_tokens"] <= 16000:
+            msg = self.client.messages.create(**kw)
+            return msg, getattr(msg, "_request_id", None)
+        with self.client.messages.stream(**kw) as stream:      # long outputs stream to avoid HTTP timeouts
+            cut = threading.Timer(self.CALL_DEADLINE_S, stream.close)   # closing the stream aborts a stalled read
+            cut.daemon = True
+            cut.start()
+            try:
+                return stream.get_final_message(), getattr(stream, "request_id", None)
+            finally:
+                cut.cancel()
 
     def complete(self, system: str, prompt: str, *, purpose: str) -> LLMResponse:
         self.guard.check(len(system) + len(prompt))
-        payload = {"model": self.model, "max_tokens": self.guard.budget.max_output_tokens_per_call,
-                   "system": system, "messages": [{"role": "user", "content": prompt}]}
-        req = urllib.request.Request(self.URL, data=json.dumps(payload).encode(), method="POST",
-                                     headers={"x-api-key": self.api_key, "anthropic-version": "2023-06-01",
-                                              "content-type": "application/json"})
         t0 = time.time()
-        try:
-            with urllib.request.urlopen(req, timeout=self.timeout_s) as resp:
-                body = json.load(resp)
-        except urllib.error.HTTPError as e:
-            self.ledger({"purpose": purpose, "model": self.model, "event": "http_error", "status": e.code})
-            raise
-        usage = body.get("usage", {})
-        r = LLMResponse("".join(c.get("text", "") for c in body.get("content", []) if c.get("type") == "text"),
-                        usage.get("input_tokens"), usage.get("output_tokens"), body.get("model"),
-                        body.get("stop_reason"), time.time() - t0)
+        kw = dict(model=self.model, max_tokens=self.guard.budget.max_output_tokens_per_call, system=system,
+                  output_config={"effort": self.effort}, messages=[{"role": "user", "content": prompt}])
+        for attempt in range(1, self.TRANSPORT_TRIES + 1):
+            try:
+                msg, request_id = self._call(kw)
+                break
+            except self.anthropic.APIStatusError as e:
+                self.ledger({"purpose": purpose, "model": self.model, "event": "http_error", "status": e.status_code})
+                raise
+            except Exception as e:  # dropped or stalled connection: retry once, then no candidate
+                self.ledger({"purpose": purpose, "model": self.model, "event": "transport_error", "attempt": attempt,
+                             "error": type(e).__name__})
+                if attempt == self.TRANSPORT_TRIES:
+                    return LLMResponse("", 0, 0, self.model, "transport_error", time.time() - t0)
+        text = "" if msg.stop_reason == "refusal" else "".join(b.text for b in msg.content if b.type == "text")
+        r = LLMResponse(text, msg.usage.input_tokens, msg.usage.output_tokens, msg.model, msg.stop_reason, time.time() - t0)
         self.guard.record(r)
-        self.ledger({"purpose": purpose, "model": self.model, "returned_model": r.model, "input_tokens": r.input_tokens,
-                     "output_tokens": r.output_tokens, "stop_reason": r.stop_reason, "latency_s": round(r.latency_s, 3),
+        self.ledger({"purpose": purpose, "model": self.model, "returned_model": r.model, "request_id": request_id,
+                     "input_tokens": r.input_tokens, "output_tokens": r.output_tokens, "stop_reason": r.stop_reason,
+                     "effort": self.effort, "latency_s": round(r.latency_s, 3),
                      "cost_usd": round(self.guard.cost(r.input_tokens or 0, r.output_tokens or 0), 6), "mock": False})
         return r

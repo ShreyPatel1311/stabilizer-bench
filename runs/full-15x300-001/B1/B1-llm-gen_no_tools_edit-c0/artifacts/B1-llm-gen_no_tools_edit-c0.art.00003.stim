@@ -1,0 +1,7 @@
+Goal: a state stabilized by XXXX and ZZZZ on qubits 0..3, starting from |0000>.
+ZZZZ is already +1 on |0000>. We need XXXX as well. Apply H on qubit 0, which gives |+>|000>, stabilized by X0, Z1, Z2, Z3 and therefore also by ZZZZ's partner structure. Then CNOT 0->1, 0->2, 0->3 gives the GHZ state, stabilized by XXXX and ZZ on each pair. ZZZZ is the product of Z0Z1 · Z2Z3, so it is also stabilized.
+Check: the GHZ state (|0000>+|1111>)/√2 has XXXX = +1 and ZZZZ = +1 (even parity on both branches). Good.
+H 0
+CNOT 0 1
+CNOT 0 2
+CNOT 0 3

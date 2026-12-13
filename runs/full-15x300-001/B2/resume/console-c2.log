@@ -1,0 +1,17 @@
+{
+  "arm": "gen_no_tools_edit",
+  "instances": 22,
+  "solved": 18,
+  "subset_max": 2174,
+  "S_cap": 1794,
+  "S_qual": 640.574,
+  "cost": {
+    "model_calls": 162,
+    "input_tokens": 3054861,
+    "output_tokens": 359208,
+    "cost_usd": 9.701802,
+    "complete": true,
+    "verifier_official": 18,
+    "verifier_diagnostic": 1396
+  }
+}

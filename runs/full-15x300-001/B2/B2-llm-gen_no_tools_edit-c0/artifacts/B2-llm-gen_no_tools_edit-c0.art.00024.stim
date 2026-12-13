@@ -1,0 +1,11 @@
+H 0 1 3 5
+CX 0 2 1 4 3 6 5 7
+CX 0 4 1 2 3 7 5 6
+I should check whether this actually works, since the stabilizer state must be fixed by XXXXXXXX and ZZZZZZZZ.
+A cheaper construction: the only requirement is a +1 eigenstate of both generators. Many states satisfy that, so I can choose one with a minimal circuit.
+Start from |0...0>, which already satisfies ZZZZZZZZ. I need a state that is also +1 under XXXXXXXX while keeping ZZZZZZZZ.
+Take pairs (0,1), (2,3), (4,5), (6,7), each prepared as a Bell state (|00>+|11>)/√2. This has stabilizers XX and ZZ on each pair. The product of all four XX terms is XXXXXXXX, and the product of all four ZZ terms is ZZZZZZZZ. So the state is a +1 eigenstate of both generators.
+That costs 4 CX gates at depth 2 (H on 0,2,4,6, then CX 0 1, 2 3, 4 5, 6 7).
+Fewer is possible: a pair (0,1) Bell state needs 1 CX, so 4 in total is already low. Another option is a GHZ-like state, but 4 is fine.
+H 0 2 4 6
+CX 0 1 2 3 4 5 6 7

@@ -1,0 +1,6 @@
+Goal: a state stabilized by XXXX and ZZZZ on qubits 0..3 starting from |0000>.
+ZZZZ is already +1 on |0000>. To get XXXX, apply H to qubit 0, then CX 0→1, 0→2, 0→3. This produces the GHZ state (|0000>+|1111>), which has XXXX = +1 and ZZZZ = +1, so it satisfies both generators.
+H 0
+CX 0 1
+CX 0 2
+CX 0 3

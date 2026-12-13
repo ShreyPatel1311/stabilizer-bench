@@ -1,0 +1,3 @@
+I could not produce a verified circuit for this task, and I won't present one as if it were. Designing a correct Stim circuit for these 84 generators needs a stabilizer-synthesis computation that I did not run here. A hand-written circuit would most likely fail verification again. My previous proposal already preserved only 76 of 84 generators.
+The only output I can give that is both honest and valid is a trivial circuit. It does not satisfy the task.
+H 0

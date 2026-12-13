@@ -1,0 +1,12 @@
+Goal: a state stabilized by XXXX and ZZZZ on qubits 0..3, starting from |0000>.
+ZZZZ is already +1 on |0000>. XXXX needs to be established. Apply H on qubit 0, then CNOT 0→1, 0→2, 0→3, which gives the GHZ state (|0000>+|1111>)/√2. Its stabilizers are XXXX and ZZZZ (plus ZZII and so on), so both generators are satisfied.
+Check: XXXX maps |0000> to |1111> and |1111> to |0000>, so the state is invariant. ZZZZ gives (+1) on both |0000> and |1111> because each has even parity.
+H 0
+CNOT 0 1
+CNOT 0 2
+CNOT 0 3
+The output format requires a raw circuit with no Markdown fences, so I write it as plain lines in Stim syntax, using CX.
+H 0
+CX 0 1
+CX 0 2
+CX 0 3

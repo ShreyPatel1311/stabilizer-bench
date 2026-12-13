@@ -1,0 +1,12 @@
+B3 Hypercube Code l=1: exit 0
+B3 (Iceberg Code m=2) * (Square Octagon Color Code d=3): exit 0
+B3 (4-Qubit Detector Code) * (Square Octagon Color Code d=3): exit 0
+B3 (Perfect 5-Qubit Code) * (Perfect 5-Qubit Code): exit 0
+B3 Rotated Surface Code d=5: exit 0
+B3 Square Octagon Color Code d=7: exit 0
+B3 (Iceberg Code m=2) * (Shor): exit 0
+B3 Golay: exit 0
+B3 (Hex Color Code d=3) * (Steane): exit 0
+B3 (Square Octagon Color Code d=3) * (Steane): exit 0
+B3 (Square Octagon Color Code d=3) * (Square Octagon Color Code d=3): exit 0
+B3 (Iceberg Code m=4) * (Steane): exit 0

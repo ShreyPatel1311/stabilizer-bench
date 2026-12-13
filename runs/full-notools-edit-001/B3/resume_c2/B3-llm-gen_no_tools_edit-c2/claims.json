@@ -1,0 +1,107 @@
+[
+  {
+    "claim_id": "claim-0001",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "family": "tensor_product"
+    },
+    "supporting": [],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c2.art.00002",
+      "B3-llm-gen_no_tools_edit-c2.art.00004",
+      "B3-llm-gen_no_tools_edit-c2.art.00006"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0002",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Shor"
+    },
+    "supporting": [],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c2.art.00002",
+      "B3-llm-gen_no_tools_edit-c2.art.00004"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0003",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Tetrahedral"
+    },
+    "supporting": [],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c2.art.00002",
+      "B3-llm-gen_no_tools_edit-c2.art.00004",
+      "B3-llm-gen_no_tools_edit-c2.art.00006"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0004",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Iceberg Code m=4"
+    },
+    "supporting": [],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c2.art.00006"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0005",
+    "statement": "action 'llm_propose' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "family": "tensor_product"
+    },
+    "supporting": [],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c2.art.00009",
+      "B3-llm-gen_no_tools_edit-c2.art.00010",
+      "B3-llm-gen_no_tools_edit-c2.art.00011",
+      "B3-llm-gen_no_tools_edit-c2.art.00012"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0006",
+    "statement": "action 'llm_propose' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Hex Color Code d=3"
+    },
+    "supporting": [],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c2.art.00009",
+      "B3-llm-gen_no_tools_edit-c2.art.00010",
+      "B3-llm-gen_no_tools_edit-c2.art.00011",
+      "B3-llm-gen_no_tools_edit-c2.art.00012"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0007",
+    "statement": "action 'llm_propose' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Rotated Surface Code d=3"
+    },
+    "supporting": [],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c2.art.00009",
+      "B3-llm-gen_no_tools_edit-c2.art.00010",
+      "B3-llm-gen_no_tools_edit-c2.art.00011",
+      "B3-llm-gen_no_tools_edit-c2.art.00012"
+    ],
+    "status": "invalidated"
+  }
+]

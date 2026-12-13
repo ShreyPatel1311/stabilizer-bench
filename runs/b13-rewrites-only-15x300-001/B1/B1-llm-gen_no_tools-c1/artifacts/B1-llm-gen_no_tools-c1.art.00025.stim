@@ -1,0 +1,6 @@
+Starting from |0000>, ZZZZ already has eigenvalue +1. To get XXXX = +1, apply H to qubit 0 and then CNOTs from qubit 0 to qubits 1, 2 and 3. This prepares the GHZ state (|0000>+|1111>)/√2.
+Check: XXXX on the GHZ state maps |0000> to |1111> and |1111> to |0000>, so the eigenvalue is +1. ZZZZ gives (+1) on both |0000> and |1111> because each has an even number of 1s, so the eigenvalue is +1.
+H 0
+CX 0 1
+CX 0 2
+CX 0 3

@@ -1,0 +1,8 @@
+We need a state stabilized by XXXX and ZZZZ, using fewer than 5 two-qubit gates.
+Check the current circuit: H0 gives |+>. CX 0 1, 0 2, 0 3 make a GHZ state with stabilizers XXXX, ZZII, IZZI, IIZZ. Then CX 2 1 and CX 3 1 change the Z-type stabilizers, so the state is stabilized by XXXX and ZZZZ, plus other generators.
+Target: any state stabilized by XXXX and ZZZZ, with 2 more stabilizer generators free. We need fewer than 5 two-qubit gates, so try 3.
+Construction: H 0, H 1, then CX 0 2, CX 1 3 gives stabilizers XIXI, IXIX, ZIZI, IZIZ (Bell pairs on 0-2 and 1-3 in the form of a state with XX and ZZ). Starting from |00>, H0 then CX 0 2 gives the Bell pair (XX, ZZ) on qubits 0,2. Likewise on 1,3. The stabilizer group then contains XXXX and ZZZZ as products, and 2 gates suffice.
+Check: the Bell pair on (0,2) has stabilizers XIXI and ZIZI, and the pair on (1,3) has IXIX and IZIZ. The products give XXXX and ZZZZ. Both are +1 eigenstates, so this is valid.
+This uses 2 two-qubit gates, with depth 2 (H layer, then the CXs in parallel).
+H 0 1
+CX 0 2 1 3

@@ -1,0 +1,16 @@
+The generators XXXXXX and ZZZZZZ commute (they overlap on 6 qubits, an even number). The target is a state stabilized by both.
+Start from |0...0>, which is already stabilized by ZZZZZZ. We then need XXXXXX to stabilize it as well, which a GHZ-like construction gives us.
+Apply H on qubit 0, then CNOT 0→1, 0→2, 0→3, 0→4, 0→5. This yields the GHZ state (|000000>+|111111>)/√2. Its stabilizers are XXXXXX and ZZ on adjacent pairs, so ZZZZZZ is the product of Z0Z1, Z2Z3 and Z4Z5, and it is also +1. Both generators are satisfied.
+H 0
+CNOT 0 1
+CNOT 0 2
+CNOT 0 3
+CNOT 0 4
+CNOT 0 5
+In Stim the instruction is CX, and CNOT is an alias that works too. I'll use CX.
+H 0
+CX 0 1
+CX 0 2
+CX 0 3
+CX 0 4
+CX 0 5

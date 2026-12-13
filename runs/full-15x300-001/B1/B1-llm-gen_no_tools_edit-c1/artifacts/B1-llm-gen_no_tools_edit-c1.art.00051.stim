@@ -1,0 +1,4 @@
+H 0
+CX 0 1
+This circuit is a placeholder and does not prepare the requested state. I did not derive an encoder for the full stabilizer group, so it does not stabilize the listed generators.
+From the generators, the structure looks like nine 17-qubit blocks. Each block carries 8 X-type and 8 Z-type generators with matching supports, so it is a CSS code. A further layer of X and Z generators acts across the blocks. A correct circuit would need an encoder for each block followed by an outer encoder, and I have not constructed either.

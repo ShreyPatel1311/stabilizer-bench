@@ -1,5 +1,6 @@
 """Offline tests: no network, no model calls. Not yet executed (see README)."""
 import json
+from pathlib import Path
 
 import pytest
 
@@ -70,3 +71,37 @@ def test_offline_pipeline_b1_steane(tmp_path):
     for name in ("run_manifest.json", "trace.jsonl", "artifacts.jsonl", "verifier.jsonl", "results.json", "cost_ledger.json"):
         assert (tmp_path / "test-b1" / name).exists()
     assert score(results)["instances"] == 1
+
+
+def test_first_completed_attempt_is_reported(tmp_path):
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "harness"))
+    from attempts import iris_attempts
+    for name, ts, gates in [("retry", "2026-11-01T20:30:00Z", 9), ("crashed/first", "2026-11-01T20:05:00Z", 7)]:
+        d = tmp_path / name
+        (d / "artifacts").mkdir(parents=True)
+        (d / "artifacts" / "a.stim").write_text("H 0\n")
+        (d / "artifacts.jsonl").write_text(json.dumps({"artifact_id": "a", "content": {"path": "artifacts/a.stim"},
+                                                       "lineage": {"derivation": "llm_generation"}}) + "\n")
+        (d / "verifier.jsonl").write_text(json.dumps({"kind": "official", "task_id": "StabilizerBench.B2.Steane", "attempt_id": "a",
+                                                      "timestamp": ts, "valid": True, "metrics": {"two_qubit_gates": gates}}) + "\n")
+    atts = iris_attempts(tmp_path, "B2")["Steane"]
+    assert [a["two_qubit_gates"] for a in atts] == [7, 9]       # time order, regardless of directory order
+
+
+def test_apply_model_edits():
+    from iris_qec.executor import apply_edits
+    ops = to_ops("H 0\nCX 0 1\nCX 0 1\nCX 1 2\n")
+    out = apply_edits(ops, '{"edits": [{"op": "delete", "lines": [1, 2]}, {"op": "replace", "line": 3, "with": ["CZ 1 2"]},'
+                           ' {"op": "insert_after", "line": 0, "gates": ["S 0"]}]}')
+    assert to_text(out) == "H 0\nS 0\nCZ 1 2\n"
+    assert apply_edits(ops, "not json") is None
+    assert apply_edits(ops, '{"edits": [{"op": "replace", "line": 0, "with": ["NOTAGATE 0"]}]}') is None
+
+
+def test_malformed_candidates_are_rejected_not_crashing():
+    task = bm.load_tasks("B1", ["Steane"])[0]
+    gw = VerifierGateway(task, attempt_budget=1)
+    for bad in ("CZ 0 3 6\n", "Target circuit:\nH 0\n", "H 0\nCX 0\n"):
+        v = gw.diagnose(bad)
+        assert not v.valid

@@ -1,0 +1,20 @@
+H 0
+H 8
+H 15
+H 30
+H 45
+H 60
+CX 0 1
+CX 0 2
+CX 0 3
+CX 0 4
+CX 0 5
+CX 0 6
+CX 0 7
+CX 8 9
+CX 8 10
+CX 8 11
+CX 8 12
+CX 8 13
+CX 8 14
+CX 8 15

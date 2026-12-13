@@ -1,0 +1,6 @@
+I could not design a verified flag-qubit construction for this circuit, so the circuit below is the original one, unchanged. It still prepares a +1 eigenstate of every generator, since it is the circuit you gave me. It adds no flags, so the score stays at 0.000.
+CX 1 0 0 1 1 0
+H 0 2
+CX 0 2 0 3 0 4 0 6
+H 1
+CX 1 0 1 2 1 4 2 3 2 4 2 5 3 5 4 5 6 4 6 5

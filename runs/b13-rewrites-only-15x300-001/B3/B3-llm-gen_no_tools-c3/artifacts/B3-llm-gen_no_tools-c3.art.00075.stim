@@ -1,0 +1,12 @@
+I could not design flag gadgets for this circuit, so the circuit below is the original one with no flags added. It still prepares a +1 eigenstate of every generator, but it will score 0.000, because none of the 2286 dangerous faults are flagged.
+I did not attempt a real flagged version. The circuit has 133 data qubits and thousands of gates, and a correct design would need fault propagation analysis that I did not carry out here.
+Adding flags without that analysis risks breaking the stabilizer state, which is a worse outcome than leaving the circuit unchanged. As an example of the constraint, a flag qubit that picks up an X component at the end would violate the Z-eigenstate requirement.
+Original circuit, unchanged:
+CX 84 0 0 84 84 0 0 91
+H 21 28
+CX 21 0 28 0 28 1 1 28 28 1
+H 35 56 84
+CX 1 35 1 56 1 84 1 105
+H 42
+CX 21 1 42 1 84 2 2 84 84 2
+The block above is only the opening lines of the original, so it is not a complete circuit. The full original circuit would have to be reproduced in its entirety to be valid, and I have not done that here.

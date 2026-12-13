@@ -1,0 +1,669 @@
+{
+ "note": "B3: all benchmark codes with an input circuit not in live-b2-001/subset.json bins 0-2, sorted by input two-qubit gates",
+ "codes": [
+  {
+   "code_name": "Iceberg Code m=2",
+   "bin": -1
+  },
+  {
+   "code_name": "4-Qubit Detector Code",
+   "bin": -1
+  },
+  {
+   "code_name": "Iceberg Code m=3",
+   "bin": -1
+  },
+  {
+   "code_name": "Iceberg Code m=4",
+   "bin": -1
+  },
+  {
+   "code_name": "Hex Color Code d=3",
+   "bin": -1
+  },
+  {
+   "code_name": "Perfect 5-Qubit Code",
+   "bin": -1
+  },
+  {
+   "code_name": "Square Octagon Color Code d=3",
+   "bin": -1
+  },
+  {
+   "code_name": "Rotated Surface Code d=3",
+   "bin": -1
+  },
+  {
+   "code_name": "Steane",
+   "bin": -1
+  },
+  {
+   "code_name": "Shor",
+   "bin": -1
+  },
+  {
+   "code_name": "Tetrahedral",
+   "bin": -1
+  },
+  {
+   "code_name": "Carbon",
+   "bin": -1
+  },
+  {
+   "code_name": "Hamming",
+   "bin": -1
+  },
+  {
+   "code_name": "Square Octagon Color Code d=5",
+   "bin": -1
+  },
+  {
+   "code_name": "Hex Color Code d=5",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=2) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=2) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=2) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Shor)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=2) * (Rotated Surface Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Rotated Surface Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Perfect 5-Qubit Code) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Perfect 5-Qubit Code) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "Hex Color Code d=7",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=3) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hypercube Code l=1) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=3) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hypercube Code l=1) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=3) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hypercube Code l=1) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Perfect 5-Qubit Code) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=3) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Perfect 5-Qubit Code) * (Shor)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hypercube Code l=1) * (Shor)",
+   "bin": -1
+  },
+  {
+   "code_name": "Hypercube Code l=2",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=3) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "Rotated Surface Code d=7",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=3) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=4) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Steane) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=3) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hypercube Code l=1) * (Rotated Surface Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Steane) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=3) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Steane) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Steane) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Perfect 5-Qubit Code) * (Rotated Surface Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=3) * (Shor)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Steane) * (Shor)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Shor) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=3) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=3) * (Shor)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=4) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=4) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=4) * (Shor)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Shor) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=3) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=3) * (Rotated Surface Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Shor) * (Shor)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=3) * (Rotated Surface Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Shor) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Steane) * (Rotated Surface Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Shor) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=3) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Shor) * (Rotated Surface Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=3) * (Rotated Surface Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=2) * (Square Octagon Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Square Octagon Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=2) * (Tetrahedral)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Tetrahedral)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=2) * (Hex Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Hex Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=2) * (Rotated Surface Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Rotated Surface Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Carbon) * (Shor)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Carbon) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Perfect 5-Qubit Code) * (Tetrahedral)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Perfect 5-Qubit Code) * (Square Octagon Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Carbon) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Perfect 5-Qubit Code) * (Hex Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hamming) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Tetrahedral) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hamming) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Carbon) * (Rotated Surface Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hypercube Code l=1) * (Square Octagon Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hamming) * (Shor)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hypercube Code l=1) * (Tetrahedral)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Perfect 5-Qubit Code) * (Rotated Surface Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Tetrahedral) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Tetrahedral) * (Shor)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=5) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=5) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=3) * (Square Octagon Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Tetrahedral) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=3) * (Square Octagon Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=5) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=5) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Steane) * (Square Octagon Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hamming) * (Rotated Surface Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Tetrahedral) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hamming) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=5) * (Shor)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=2) * (Golay)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Golay)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Tetrahedral) * (Rotated Surface Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=3) * (Rotated Surface Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hypercube Code l=1) * (Rotated Surface Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=4) * (Tetrahedral)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=3) * (Tetrahedral)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=5) * (Rotated Surface Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=3) * (Hex Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=4) * (Square Octagon Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hypercube Code l=1) * (Hex Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=3) * (Tetrahedral)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=5) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=5) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Steane) * (Tetrahedral)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=3) * (Hex Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=5) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=5) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=5) * (Shor)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Steane) * (Hex Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=2) * (Square Octagon Color Code d=7)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Square Octagon Color Code d=7)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Shor) * (Square Octagon Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Shor) * (Tetrahedral)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=3) * (Hex Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=5) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=5) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=3) * (Square Octagon Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Steane) * (Rotated Surface Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=3) * (Tetrahedral)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Perfect 5-Qubit Code) * (Golay)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=5) * (Rotated Surface Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=5) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=3) * (Rotated Surface Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=3) * (Rotated Surface Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Shor) * (Hex Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=2) * (Hex Color Code d=7)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Hex Color Code d=7)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=4) * (Hex Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=5) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=3) * (Golay)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hypercube Code l=1) * (Golay)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=2) * (Rotated Surface Code d=7)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Rotated Surface Code d=7)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Perfect 5-Qubit Code) * (Square Octagon Color Code d=7)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Golay) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=3) * (Hex Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Golay) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Golay) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=3) * (Square Octagon Color Code d=7)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hypercube Code l=1) * (Square Octagon Color Code d=7)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Steane) * (Golay)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Carbon) * (Tetrahedral)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=3) * (Golay)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=3) * (Golay)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Golay) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=4) * (Golay)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=7) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Perfect 5-Qubit Code) * (Hex Color Code d=7)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=7) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hypercube Code l=2) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  }
+ ]
+}

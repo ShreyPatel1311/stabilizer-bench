@@ -1,0 +1,165 @@
+{
+ "note": "B1 codes to run after stopping the stalled processes on 2026-11-14: never finished, or their 300 s window overlapped a laptop suspend (see b1_sleep_rerun.json); results here replace any earlier ones",
+ "codes": [
+  {
+   "code_name": "(4-Qubit Detector Code) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Steane) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Shor)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Rotated Surface Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=4) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=3) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=3) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Tetrahedral)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=3) * (Rotated Surface Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=3) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=3) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Square Octagon Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Tetrahedral) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Hex Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=3) * (Shor)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=3) * (Rotated Surface Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=5) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Golay)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=2) * (Rotated Surface Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Rotated Surface Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=5) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=5) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=5) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Square Octagon Color Code d=7)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=5) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Hex Color Code d=7)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Shor) * (Square Octagon Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=5) * (Shor)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=5) * (Rotated Surface Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=7) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Golay) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=3) * (Rotated Surface Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=5) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=5) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hypercube Code l=2) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=3) * (Square Octagon Color Code d=7)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Rotated Surface Code d=7)",
+   "bin": -1
+  }
+ ]
+}

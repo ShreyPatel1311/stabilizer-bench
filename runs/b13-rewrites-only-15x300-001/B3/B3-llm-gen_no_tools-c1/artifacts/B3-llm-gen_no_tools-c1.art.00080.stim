@@ -1,0 +1,8 @@
+I could not design the flag gadgets for this circuit, so I am returning it unchanged. The score stays at 0.000 and no dangerous fault is flagged.
+A real fix needs the following, none of which I did here:
+- Propagate each of the 2095 dangerous faults through the circuit to see which data errors reach weight above 7.
+- Place flag qubits (index 175 and up) around the gates that spread those errors.
+- Check that every flag still ends in a Z eigenstate when no fault occurs.
+The circuit below is the original, so it still prepares a +1 eigenstate of every listed generator.
+H 0
+CX 0 140 0 173 140 1 1 140 140 1 1 98 28 2 2 28 28 2

@@ -7,6 +7,14 @@ env/venv-dev/
 __pycache__/
 # per-run pristine exports of the benchmark (upstream has no license; never redistributed)
 runs/*/repo/
-# fetched by scripts/fetch_external.sh (not redistributed)
+# local copies of papers (not redistributed)
 third_party/paper/
 third_party/recovered/
+# outputs of reproduce.ipynb
+build/
+.venv/
+.ipynb_checkpoints/
+# manuscript sources are kept off GitHub
+docs/
+# per-worker benchmark copies of the stock harness
+runs/*/worker-*/

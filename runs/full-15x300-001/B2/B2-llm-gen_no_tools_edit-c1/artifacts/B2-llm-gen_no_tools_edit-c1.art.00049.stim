@@ -1,0 +1,14 @@
+Goal: a state stabilized by XXXX and ZZZZ, using fewer than 5 two-qubit gates.
+Check the current circuit: H 0 gives X0. CX 0 1, 0 2, 0 3 give the GHZ state with stabilizers XXXX, ZZII, IZZI, IIZZ. Then CX 2 1 and CX 3 1 change the Z-type stabilizers. ZZZZ is still in the group, so this is consistent.
+Try 3 CX gates. The stabilizer group needs XXXX and ZZZZ, plus two more independent generators. These can be anything commuting with both, for example ZZII and IZZI, which is the GHZ-like state. But ZZII, IZZI and ZZZZ generate IIZZ, so that group is the full GHZ one, whose X generator is XXXX. That is the 4-qubit GHZ state, which needs 3 CX gates.
+The circuit is H 0, CX 0 1, CX 1 2, CX 2 3. Its stabilizers are XXXX, ZZII, IZZI, IIZZ. These include ZZZZ (the product of ZZII and IIZZ), so both generators are preserved.
+Depth: H, then three sequential CX gates, so depth 4. Alternatively, H 0, CX 0 1, CX 0 2, CX 1 3 gives depth 1+1+1 for the H and the first CX, then CX 0 2 and CX 1 3 in parallel, so depth 3. Check: after CX 0 1 the state is a Bell pair on qubits 0 and 1. CX 0 2 copies the Z value of qubit 0 to qubit 2, and CX 1 3 copies the Z value of qubit 1 to qubit 3. All four qubits then have the same Z value, so this is GHZ.
+H 0
+CX 0 1
+CX 0 2
+CX 1 3
+That is 3 CX gates, which is fewer than 5, and the depth is 4 counting H (H, CX 0 1, then CX 0 2 and CX 1 3 in parallel is depth 3 only if those two gates share no qubit; they don't, so depth is 3). The circuit has depth 3.
+H 0
+CX 0 1
+CX 0 2
+CX 1 3

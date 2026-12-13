@@ -1,0 +1,11 @@
+The target is a state stabilized by XXXXXX and ZZZZZZ. Any state with these two stabilizers works, such as a GHZ-like state.
+The current circuit applies H on 0, then CX from 0 to each of qubits 1–5, which gives a GHZ state. The extra CX gates from 2, 3, 4 and 5 onto 1 cancel the Z-type parity relations. This leaves only two stabilizers, so many states qualify.
+I need a state with fewer than 9 two-qubit gates. A GHZ state needs 5 CX gates. GHZ has stabilizers XXXXXX and ZiZj, which includes ZZZZZZ as a product of the pairs. So a GHZ state on 6 qubits satisfies both generators: ZZZZZZ is the product of Z0Z1, Z2Z3 and Z4Z5, and XXXXXX is a stabilizer of GHZ.
+Fewer gates may be possible. Start from the state |+>^3 ⊗ |0>^3 and note that XXXXXX and ZZZZZZ commute (6 is even). A state with 4 stabilizer constraints from pairs would need fewer gates. For example, use Bell pairs: Bell pair (XX, ZZ) on each of (0,1), (2,3), (4,5). That state has XXXXXX and ZZZZZZ as stabilizer products, using 3 CX gates and a depth of 2 (H on 0, 2 and 4, then CX on each pair).
+Could it be done with 2 or fewer gates? Qubits would be unentangled in some places. XXXXXX would need a product state with X on single qubits, but then ZZZZZZ would be -1 or random in that case. A pure product state cannot have both, because single-qubit stabilizers X and Z anticommute on the same qubit. With 2 CX gates, some qubit would remain unentangled, and that qubit would be stabilized by a single Pauli, which conflicts with having both X and Z on it. So 3 is the minimum.
+Circuit:
+H 0 2 4
+CX 0 1 2 3 4 5
+Check: the Bell pairs are stabilized by XX and ZZ, so the products give XXXXXX and ZZZZZZ with +1. Depth is 2.
+H 0 2 4
+CX 0 1 2 3 4 5

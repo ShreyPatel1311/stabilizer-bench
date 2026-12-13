@@ -1,0 +1,14 @@
+I could not verify this circuit against the fault-tolerance checker, so the score is untested. The design below is a plausible attempt, not a confirmed improvement.
+The target state is the [[4,2,2]] code state stabilized by XXXX and ZZZZ.
+I used a simpler preparation. H 0, then CX 0 1, CX 2 3 would give a Bell-pair product, which does not satisfy both generators directly. A circuit that does: H 0, H 2, CX 0 1, CX 2 3 gives stabilizers XX on (0,1), XX on (2,3), ZZ on (0,1), ZZ on (2,3). The product gives XXXX and ZZZZ, so both generators are preserved. That is the state (Bell pair)⊗(Bell pair).
+For flags, I put one flag qubit between the two-qubit gates on each source qubit. For the pair (0,1), qubit 0 is the control, so an X fault on it after H spreads to qubit 1. To catch this, I wrap the CX in a flag check: CX 0 4, CX 0 1, CX 0 4. The flag 4 is a CX target, so it records the X component of qubit 0 and ends in a Z eigenstate. With no fault, qubit 0 is in |+>, so the two CX 0 4 gates cancel, and flag 4 returns to |0>. An X fault on qubit 0 between those gates is caught only if it flips the flag. Faults on qubit 0 that occur before the first CX 0 4 propagate to the data, though, and are not flagged.
+I'll do the same for qubit 2 with flag 5: CX 2 5, CX 2 3, CX 2 5. Finally I measure both flags.
+H 0
+H 2
+CX 0 4
+CX 0 1
+CX 0 4
+CX 2 5
+CX 2 3
+CX 2 5
+M 4 5

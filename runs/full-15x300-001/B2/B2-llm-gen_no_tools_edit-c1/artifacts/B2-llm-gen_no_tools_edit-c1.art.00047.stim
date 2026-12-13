@@ -1,0 +1,10 @@
+Goal: a state stabilized by XXXX and ZZZZ, using fewer than 5 two-qubit gates.
+The current circuit gives H0, then CX 0→1, 0→2, 0→3, then CX 2→1 and 3→1. After the first three CXs the state is GHZ, stabilized by XXXX, Z0Z1, Z0Z2, Z0Z3. The CX 2→1 and 3→1 gates then map Z1 to Z1Z2Z3 and so on. The final state is not needed in full, only some state with the two required stabilizers.
+Try 3 CX gates. Start with H on qubit 0 and CX 0→1, so the state is stabilized by XX on qubits 0,1 and ZZ on qubits 0,1. Qubits 2 and 3 are in |0>, so the stabilizers are Z2 and Z3. We need XXXX and ZZZZ.
+Alternative: prepare a Bell pair on qubits 0,1 (stabilizers XXII, ZZII) and a Bell pair on qubits 2,3 (IIXX, IIZZ). The products XXXX and ZZZZ are in the stabilizer group, so the state is +1 for both. This uses 2 CX gates, with H 0, CX 0 1, H 2, CX 2 3. The depth is 2 CX layers in parallel, so it is shallow.
+Check: the Bell pair (|00>+|11>)/√2 has XX=+1 and ZZ=+1. The product of the two pairs has XXXX=+1 and ZZZZ=+1. This works.
+Could 1 CX work? A 4-qubit state with two generators leaves a 2-dimensional stabilized space, and the state only has to be in it. One CX gives at most one entangled pair, but any single state with +1 on XXXX and ZZZZ is fine. Try product states: XXXX=+1 on a product state requires each qubit to have an X eigenvalue with product +1, while ZZZZ needs Z-eigenvalues, and a single qubit cannot be both. With 1 CX, at most 2 qubits are entangled and the other two are product single-qubit states. A single-qubit state with XXXX and ZZZZ both deterministic would need that qubit to be an eigenstate of both X and Z, which is impossible. Hence 2 is likely the minimum, and the 2-CX circuit is acceptable.
+H 0
+CX 0 1
+H 2
+CX 2 3

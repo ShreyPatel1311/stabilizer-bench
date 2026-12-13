@@ -1,0 +1,10 @@
+Target: a +1 eigenstate of XXXXXX and ZZZZZZ on 6 qubits. The two generators commute, since they overlap on 6 qubits, which is an even number.
+Construction: GHZ-like state (|000000> + |111111>)/√2. It is stabilized by XXXXXX and by ZZ on every pair, so ZZZZZZ is the product of three ZZ pairs and also has eigenvalue +1.
+Circuit: H 0, then CX 0 1, CX 0 2, CX 0 3, CX 0 4, CX 0 5.
+Check: the state is (|000000> + |111111>)/√2. XXXXXX swaps the two terms, giving +1. ZZZZZZ gives (+1) on |000000> and (-1)^6 = +1 on |111111>, so it is also +1.
+H 0
+CX 0 1
+CX 0 2
+CX 0 3
+CX 0 4
+CX 0 5

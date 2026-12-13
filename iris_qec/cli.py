@@ -12,7 +12,7 @@ from .pipeline import allowed_actions, run, score
 
 
 def build_config(a) -> RunConfig:
-    components = {c: True for c in COMPONENTS}
+    components = {c: c != "llm_edit" for c in COMPONENTS}
     for c in a.ablate or []:
         components[c] = False
     if a.provider == "none":

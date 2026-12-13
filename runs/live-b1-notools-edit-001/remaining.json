@@ -1,0 +1,106 @@
+{
+  "seed": 0,
+  "bins": 5,
+  "per_bin": 8,
+  "codes": [
+    {
+      "code_name": "Hypercube Code l=1",
+      "bin": 0,
+      "family": "Hypercube Code",
+      "n": 6,
+      "input_two_qubit_gates": 9
+    },
+    {
+      "code_name": "(Hex Color Code d=3) * (Steane)",
+      "bin": 1,
+      "family": "tensor_product",
+      "n": 49,
+      "input_two_qubit_gates": 273
+    },
+    {
+      "code_name": "(Rotated Surface Code d=3) * (Perfect 5-Qubit Code)",
+      "bin": 1,
+      "family": "tensor_product",
+      "n": 45,
+      "input_two_qubit_gates": 283
+    },
+    {
+      "code_name": "(Iceberg Code m=3) * (Rotated Surface Code d=3)",
+      "bin": 1,
+      "family": "tensor_product",
+      "n": 54,
+      "input_two_qubit_gates": 270
+    },
+    {
+      "code_name": "(Rotated Surface Code d=3) * (Square Octagon Color Code d=3)",
+      "bin": 2,
+      "family": "tensor_product",
+      "n": 63,
+      "input_two_qubit_gates": 364
+    },
+    {
+      "code_name": "(Iceberg Code m=4) * (Rotated Surface Code d=3)",
+      "bin": 2,
+      "family": "tensor_product",
+      "n": 72,
+      "input_two_qubit_gates": 375
+    },
+    {
+      "code_name": "(Carbon) * (Steane)",
+      "bin": 2,
+      "family": "tensor_product",
+      "n": 84,
+      "input_two_qubit_gates": 572
+    },
+    {
+      "code_name": "(Rotated Surface Code d=3) * (Shor)",
+      "bin": 2,
+      "family": "tensor_product",
+      "n": 81,
+      "input_two_qubit_gates": 354
+    },
+    {
+      "code_name": "(Hex Color Code d=3) * (Hex Color Code d=5)",
+      "bin": 3,
+      "family": "tensor_product",
+      "n": 133,
+      "input_two_qubit_gates": 945
+    },
+    {
+      "code_name": "(Iceberg Code m=2) * (Square Octagon Color Code d=7)",
+      "bin": 3,
+      "family": "tensor_product",
+      "n": 124,
+      "input_two_qubit_gates": 965
+    },
+    {
+      "code_name": "(Square Octagon Color Code d=5) * (Rotated Surface Code d=3)",
+      "bin": 3,
+      "family": "tensor_product",
+      "n": 153,
+      "input_two_qubit_gates": 906
+    },
+    {
+      "code_name": "(4-Qubit Detector Code) * (Hex Color Code d=7)",
+      "bin": 4,
+      "family": "tensor_product",
+      "n": 148,
+      "input_two_qubit_gates": 1220
+    },
+    {
+      "code_name": "(Rotated Surface Code d=5) * (Hex Color Code d=3)",
+      "bin": 4,
+      "family": "tensor_product",
+      "n": 175,
+      "input_two_qubit_gates": 1260
+    },
+    {
+      "code_name": "(Rotated Surface Code d=5) * (Square Octagon Color Code d=3)",
+      "bin": 4,
+      "family": "tensor_product",
+      "n": 175,
+      "input_two_qubit_gates": 1018
+    }
+  ],
+  "note": "B1 rerun after malformed-output crash: codes not finished"
+}

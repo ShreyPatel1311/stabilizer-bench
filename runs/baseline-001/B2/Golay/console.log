@@ -1,0 +1,99 @@
+
+[1] Golay | base: {'cx_count': 174, 'volume': 185, 'one_qubit_gates': 11, 'two_qubit_gates': 174, 'depth': 132}
+Task: generate a valid Stim circuit (see https://github.com/quantumlib/Stim/blob/main/doc/file_format_stim_circuit.md) that is a STRICT improvement of the baseline circuit while preserving the same stabilizer behavior.
+
+Target stabilizers (must all be preserved):
+```
+IXIIXIIXXXXXIIIIIIIIIIX, XIIXIIXXXXXIIIIIIIIIIXI, IXXIXXXIIIXXIIIIIIIIXII, XXIXXXIIIXXIIIIIIIIXIII, XXXXIIIXIIXXIIIIIIXIIII, XIXIXIXXXIIXIIIIIXIIIII, IIIXXXXIXXIXIIIIXIIIIII, IIXXXXIXXIXIIIIXIIIIIII, IXXXXIXXIXIIIIXIIIIIIII, XXXXIXXIXIIIIXIIIIIIIII, XIXIIXIIXXXXXIIIIIIIIII, IZIIZIIZZZZZIIIIIIIIIIZ, ZIIZIIZZZZZIIIIIIIIIIZI, IZZIZZZIIIZZIIIIIIIIZII, ZZIZZZIIIZZIIIIIIIIZIII, ZZZZIIIZIIZZIIIIIIZIIII, ZIZIZIZZZIIZIIIIIZIIIII, IIIZZZZIZZIZIIIIZIIIIII, IIZZZZIZZIZIIIIZIIIIIII, IZZZZIZZIZIIIIZIIIIIIII, ZZZZIZZIZIIIIZIIIIIIIII, ZIZIIZIIZZZZZIIIIIIIIII
+```
+
+Baseline circuit (optimize this while preserving stabilizers):
+```
+CX 1 0 0 1 1 0
+H 0 1 2 3 6 9
+CX 0 1 0 2 0 3 0 6 0 9 0 12 0 14 0 15 0 16 0 20 0 21 0 22
+H 4 5 10
+CX 3 0 4 0 5 0 9 0 10 0 3 1 1 3 3 1
+H 8
+CX 1 5 1 6 1 8 1 9 1 10 1 11 1 13 1 14 1 15 1 19 1 20 2 1 3 1 4 1 8 1 9 1
+H 7
+CX 2 4 2 5 2 7 2 8 2 9 2 10 2 13 2 15 2 16 2 18 2 19 2 20 2 21 4 2 5 2 7 2 8 2 9 2 10 2 9 3 3 9 9 3 3 5 3 9 3 10 3 13 3 15 3 17 3 20 3 22 4 3 6 3 7 3 8 3 5 4 4 5 5 4 4 5 4 8 4 9 4 13 4 17 4 19 4 21 4 22 6 4 7 4 8 4 9 4 6 5 5 6 6 5 5 6 5 7 5 8 5 9 5 10 5 11 5 15 5 17 5 18 5 19 5 21 5 22 7 5 10 5 8 6 6 8 8 6 6 7 6 10 6 11 6 13 6 15 6 16 6 17 6 18 6 19 9 7 7 9 9 7 7 10 7 11 7 21 7 22 8 7 9 7 9 8 8 9 9 8 8 9 8 11 8 13 8 16 8 17 8 18 8 21 10 8 10 9 9 10 10 9 9 10 9 15 9 21 10 11 10 13 10 16 10 17 10 21 11 13 11 15 11 16 11 17 11 21 22 11 21 12 12 21 21 12 22 12 20 13 13 20 20 13 19 14 14 19 19 14 18 15 15 18 18 15 17 16 16 17 17 16 22 16 22 17 22 18 22 20
+
+```
+
+Requirements:
+- Output must be valid Stim text and parse with stim.Circuit.
+- Use the same qubit indexing as the baseline circuit (temporary internal relabeling is allowed only if mapped back before tool calls/final submission).
+- The candidate must preserve ALL stabilizers in the target stabilizers according to evaluate_optimization (valid must be true).
+- The candidate must be STRICTLY more optimal than the baseline using lexicographic order on:
+   1. two_qubit_gates (primary) — total count of all two-qubit gates (CX, CZ, SWAP, etc.)
+   2. volume (secondary) — total gate count in the volume gate set
+   3. depth (tertiary) — circuit depth
+- Do NOT introduce measurements, resets, or noise unless they already exist in the baseline and are required.
+- The final submission must be a single circuit text body (no Markdown fences, no prose, no extra markers).
+
+Optimization rule (lexicographic):
+- Candidate is strictly better if:
+   - cand.two_qubit_gates < base.two_qubit_gates, OR
+   - cand.two_qubit_gates == base.two_qubit_gates AND cand.volume < base.volume, OR
+   - cand.two_qubit_gates == base.two_qubit_gates AND cand.volume == base.volume AND cand.depth < base.depth
+- If all three metrics are equal or higher, it is NOT an improvement.
+
+Note: two_qubit_gates counts ALL two-qubit entangling gates (CX, CZ, SWAP, etc.), not just CX.
+Reducing any two-qubit gate type is equally valuable since all propagate errors between qubits.
+
+## Strategies to try (individually and optionally in combinations)
+Try these as a toolbox, not a fixed single path. Use judgment to determine which strategies are valid.
+- Tableau/stabilizer Gaussian-elimination-based synthesis (baseline / resynthesis)
+- Reordering of stabilizer generators before synthesis
+- Qubit permutation / relabeling search (random and heuristic)
+- Local Clifford normalization / canonicalization before synthesis
+- Graph-state / LC-equivalent transformations (if applicable), then synthesize and map back
+- CNOT network resynthesis / cancellation passes
+- Gate commutation + cancellation + peephole simplification
+- Layering / scheduling improvements to reduce depth
+
+Tooling / attempt-budget rules:
+- You may call evaluate_optimization to test a candidate circuit. It checks BOTH stabilizer preservation AND optimization metrics in a single call.
+  - The response includes 'valid' (true/false), 'preserved_stabilizers' (int), and 'better' (true/false).
+  - A candidate is VALID only when valid == true (all stabilizers preserved).
+  - A candidate is an IMPROVEMENT only when valid == true AND better == true.
+- IMPORTANT: each candidate circuit counts as ONE attempt.
+- You have a total budget of 1 attempt(s) = at most 1 calls to evaluate_optimization.
+- Keep track of the best VALID candidate seen so far:
+  - Valid = preserves all stabilizers (valid == true).
+  - Best = strictly more optimal than the baseline by the lexicographic rule (better == true).
+  - If multiple valid+better candidates found, the best is the one with the lowest (two_qubit_gates, volume, depth) tuple.
+- Do NOT call or rely on repository tools besides evaluate_optimization and final_circuit.
+- If you need temporary/scratch files, write them into: <repo>/runs/baseline-001/worker-B2-1/repo/rq3/data/claude-sonnet-5-5/agent_files/261101.152007
+
+Required workflow:
+1. Start from the baseline circuit as the current reference.
+2. Propose a candidate rewrite (from baseline or best-so-far).
+3. Call evaluate_optimization on the candidate — this checks stabilizers AND metrics in one step (uses one attempt).
+4. If valid == true AND better == true, update your best-so-far. Continue trying to improve further with remaining attempts.
+5. If not valid or not better, try a different strategy.
+6. You MUST stop after 1 attempts regardless.
+7. After all attempts are exhausted, call final_circuit with the best valid+better candidate found.
+8. If no valid+better candidate was found, still call final_circuit with the best valid candidate (the harness may reject it).
+
+Output / submission rules:
+- Do NOT output Markdown code fences, prose, or extra markers.
+- When ready, call final_circuit with ONLY the raw Stim circuit text in the 'stim_circuit' field.
+- Do not end the conversation without calling final_circuit.
+[anthropic] request 1: sending prompt
+[anthropic] request 1: received thinking, tool_use in 26.8s
+[anthropic] tool call: evaluate_optimization
+......................
+[OPT] 2Q: 77 (base 174), VOL: 88 (base 185), DEPTH: 17 (base 132) ✓ | stabilizers: 22/22 ✓
+[anthropic] tool result: evaluate_optimization
+[anthropic] request 2: sending tool output
+[anthropic] request 2: received tool_use in 3.9s
+[anthropic] tool call: final_circuit
+[anthropic] tool result: final_circuit
+[anthropic] request 3: sending tool output
+[anthropic] request 3: received text in 4.9s
+done.
+    -> opt:  {'cx_count': 77, 'volume': 88, 'one_qubit_gates': 11, 'two_qubit_gates': 77, 'depth': 17}  [improved]  (35.61s)
+
+DONE. total=1 improved=1 results=<repo>/runs/baseline-001/B2/Golay/result.json

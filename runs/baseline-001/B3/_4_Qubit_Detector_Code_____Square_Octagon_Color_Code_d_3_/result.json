@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "benchmarks_path": "<repo>/runs/baseline-001/B3/_4_Qubit_Detector_Code_____Square_Octagon_Color_Code_d_3_/input.jsonl",
+        "prompt_path": "<repo>/runs/baseline-001/worker-B3-0/repo/B3/prompts/default_prompt.txt",
+        "model": "claude-sonnet-5-5",
+        "harness": "anthropic",
+        "attempts": 1,
+        "timeout": 300,
+        "started_at": "2026-11-01T15:18:12.666221",
+        "finished_at": "2026-11-01T15:19:22.288307"
+    },
+    "results": [
+        {
+            "code_name": "(4-Qubit Detector Code) * (Square Octagon Color Code d=3)",
+            "original_score": 0.0,
+            "start_time": "2026-11-01T15:18:20.893211",
+            "end_time": "2026-11-01T15:19:05.444451",
+            "runtime_seconds": 44.55124,
+            "best_output": {
+                "circuit": "CX 24 0 0 24 24 0\nH 0 2 3 5 10 11\nCX 0 28 0 2 0 3 0 5 0 10 0 11 0 20 0 25 0 26 0 27 0 28\nH 8\nCX 8 0 20 1 1 20 20 1 1 16 1 25\nH 4\nCX 4 1 8 1 8 2 2 8 8 2 2 4 2 12 2 25\nH 24\nCX 24 2 16 3 3 16 16 3 3 25 4 3 12 3 24 4 4 24 24 4 4 24 24 5 5 24 24 5 5 12 5 25 12 6 6 12 12 6 6 25 25 7 7 25 25 7 7 21\nH 9\nCX 9 7 18 7 19 7 22 7 23 7 26 7 27 7 9 8 8 9 9 8\nH 20\nCX 8 17 8 20 24 8 20 9 9 20 20 9 9 13 9 21 24 10 10 24 24 10 10 21 13 11 11 13 13 11 17 11 21 12 12 21 21 12 12 17 18 12 19 12 22 12 23 12 26 12 27 12 17 13 13 17 17 13 18 13 19 13 22 13 23 13 26 13 27 13 24 14 14 24 24 14\nH 21\nCX 14 20 14 21 14 22 21 15 15 21 21 15 15 18 15 22 15 26 20 16 16 20 20 16 16 22 16 24 16 26 18 17 17 18 18 17 22 17 26 17 24 18 18 24 24 18 22 18 26 18 22 19 19 22 22 19 26 20 20 26 26 20 24 21 21 24 24 21\nH 25\nCX 21 23 21 25 21 26 25 22 22 25 25 22 22 23 22 25 22 27 26 23 23 26 26 23 23 24 23 26 23 27 25 24 24 25 25 24 26 24 27 24 26 25 27 25\nM 28",
+                "ft_score": 0.030351437699680517,
+                "ft_check": false,
+                "all_stabilized": true,
+                "stabilizer_details": {
+                    "IIXIXXXIIIIIIIIIIIIIIIIIIIII": true,
+                    "IIIIIIIIIXIXXXIIIIIIIIIIIIII": true,
+                    "IIIIIIIIIIIIIIIIXIXXXIIIIIII": true,
+                    "IIIIIIIIIIIIIIIIIIIIIIIXIXXX": true,
+                    "IXIXIXXIIIIIIIIIIIIIIIIIIIII": true,
+                    "IIIIIIIIXIXIXXIIIIIIIIIIIIII": true,
+                    "IIIIIIIIIIIIIIIXIXIXXIIIIIII": true,
+                    "IIIIIIIIIIIIIIIIIIIIIIXIXIXX": true,
+                    "XXXIIXIIIIIIIIIIIIIIIIIIIIII": true,
+                    "IIIIIIIXXXIIXIIIIIIIIIIIIIII": true,
+                    "IIIIIIIIIIIIIIXXXIIXIIIIIIII": true,
+                    "IIIIIIIIIIIIIIIIIIIIIXXXIIXI": true,
+                    "IIZIZZZIIIIIIIIIIIIIIIIIIIII": true,
+                    "IIIIIIIIIZIZZZIIIIIIIIIIIIII": true,
+                    "IIIIIIIIIIIIIIIIZIZZZIIIIIII": true,
+                    "IIIIIIIIIIIIIIIIIIIIIIIZIZZZ": true,
+                    "IZIZIZZIIIIIIIIIIIIIIIIIIIII": true,
+                    "IIIIIIIIZIZIZZIIIIIIIIIIIIII": true,
+                    "IIIIIIIIIIIIIIIZIZIZZIIIIIII": true,
+                    "IIIIIIIIIIIIIIIIIIIIIIZIZIZZ": true,
+                    "ZZZIIZIIIIIIIIIIIIIIIIIIIIII": true,
+                    "IIIIIIIZZZIIZIIIIIIIIIIIIIII": true,
+                    "IIIIIIIIIIIIIIZZZIIZIIIIIIII": true,
+                    "IIIIIIIIIIIIIIIIIIIIIZZZIIZI": true,
+                    "XXIXIIIXXIXIIIXXIXIIIXXIXIII": true,
+                    "ZZIZIIIZZIZIIIZZIZIIIZZIZIII": true
+                },
+                "ALL TRUE": false
+            },
+            "generated_circuits": [
+                {
+                    "circuit": "CX 24 0 0 24 24 0\nH 0 2 3 5 10 11\nCX 0 28 0 2 0 3 0 5 0 10 0 11 0 20 0 25 0 26 0 27 0 28\nH 8\nCX 8 0 20 1 1 20 20 1 1 16 1 25\nH 4\nCX 4 1 8 1 8 2 2 8 8 2 2 4 2 12 2 25\nH 24\nCX 24 2 16 3 3 16 16 3 3 25 4 3 12 3 24 4 4 24 24 4 4 24 24 5 5 24 24 5 5 12 5 25 12 6 6 12 12 6 6 25 25 7 7 25 25 7 7 21\nH 9\nCX 9 7 18 7 19 7 22 7 23 7 26 7 27 7 9 8 8 9 9 8\nH 20\nCX 8 17 8 20 24 8 20 9 9 20 20 9 9 13 9 21 24 10 10 24 24 10 10 21 13 11 11 13 13 11 17 11 21 12 12 21 21 12 12 17 18 12 19 12 22 12 23 12 26 12 27 12 17 13 13 17 17 13 18 13 19 13 22 13 23 13 26 13 27 13 24 14 14 24 24 14\nH 21\nCX 14 20 14 21 14 22 21 15 15 21 21 15 15 18 15 22 15 26 20 16 16 20 20 16 16 22 16 24 16 26 18 17 17 18 18 17 22 17 26 17 24 18 18 24 24 18 22 18 26 18 22 19 19 22 22 19 26 20 20 26 26 20 24 21 21 24 24 21\nH 25\nCX 21 23 21 25 21 26 25 22 22 25 25 22 22 23 22 25 22 27 26 23 23 26 26 23 23 24 23 26 23 27 25 24 24 25 25 24 26 24 27 24 26 25 27 25\nM 28",
+                    "ft_score": 0.030351437699680517,
+                    "all_stabilized": true,
+                    "preserved_stabilizers": 26
+                }
+            ]
+        }
+    ]
+}

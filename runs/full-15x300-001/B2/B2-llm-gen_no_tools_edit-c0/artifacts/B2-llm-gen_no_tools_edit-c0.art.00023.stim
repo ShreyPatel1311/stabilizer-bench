@@ -1,0 +1,15 @@
+Goal: prepare a +1 eigenstate of XXXXXXXX and ZZZZZZZZ on 8 qubits with fewer than 13 two-qubit gates.
+The state must be stabilized by both generators. Starting from |0...0>, ZZZZZZZZ is already satisfied. Only XXXXXXXX needs to be created.
+One option is a GHZ-like construction. H on qubit 0 followed by a CX fan-out gives the GHZ state, stabilized by XXXXXXXX and ZZ on every pair, which includes ZZZZZZZZ. That takes 7 CX gates.
+A cheaper way to get XXXXXXXX is to apply H to every qubit and then build a state stabilized by ZZZZZZZZ, but that is no better. The existing circuit also contains redundant gates, so the GHZ fan-out is the clear improvement.
+Depth can be reduced with a log-depth tree:
+- H 0
+- CX 0 4
+- CX 0 2 4 6
+- CX 0 1 2 3 4 5 6 7
+This is still 7 CX gates (1 + 2 + 4) at depth 4 including the H. The tree is ordered so each control is already in the superposition before it is used.
+Check: after H 0 and CX 0 4, the state is (|00>+|11>) on qubits 0 and 4. CX 0 2 and CX 4 6 extend it to four qubits. CX 0 1, CX 2 3, CX 4 5, CX 6 7 extend it to all eight. The result is the full GHZ state, stabilized by XXXXXXXX and ZZZZZZZZ.
+H 0
+CX 0 4
+CX 0 2 4 6
+CX 0 1 2 3 4 5 6 7

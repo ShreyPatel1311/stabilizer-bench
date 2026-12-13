@@ -1,0 +1,5 @@
+CX 1 7 1 0 1 4 1 5 1 7 2 8 2 0 2 4 2 6 2 8 3 9 3 4 3 5 3 6 3 9
+H 1 2 3
+Wait, the Hadamards must come first; the correct circuit is:
+H 1 2 3
+CX 1 7 1 0 1 4 1 5 1 7 2 8 2 0 2 4 2 6 2 8 3 9 3 4 3 5 3 6 3 9

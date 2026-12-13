@@ -1,0 +1,13 @@
+Target: a +1 eigenstate of XXXXXX and ZZZZZZ on 6 qubits. The two generators commute because they overlap on 6 qubits, an even number.
+Start from |0...0>, which already satisfies ZZZZZZ = +1.
+Apply H on qubit 0, giving (|0>+|1>)/√2 on qubit 0. Then CNOT from 0 to each of qubits 1 through 5, which gives the GHZ state (|000000>+|111111>)/√2.
+Check the stabilizers of this GHZ state:
+- XXXXXX maps |000000> to |111111> and back, so its eigenvalue is +1.
+- ZZZZZZ gives (+1) on |000000> and (+1) on |111111>, since six flips give (-1)^6 = +1. So its eigenvalue is +1.
+Both generators are satisfied.
+H 0
+CNOT 0 1
+CNOT 0 2
+CNOT 0 3
+CNOT 0 4
+CNOT 0 5

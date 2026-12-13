@@ -12,6 +12,7 @@ from pathlib import Path
 
 from . import __version__
 from . import benchmark as bm
+from .provenance import code_state, env_state
 from .circuits import normalize_text
 
 SCHEMA_VERSION = "0.1.0-draft"
@@ -55,11 +56,13 @@ class RunRecorder:
                           "dataset_manifest_sha256": bm.dataset_hash(), "verifier_impl": bm.oracle_hashes()},
             "environment": {"os": platform.platform(), "python": sys.version.split()[0], "hardware": platform.machine(),
                             "packages": {"stim": stim.__version__, "iris_qec": __version__},
-                            "lock_ref": {"path": "env/requirements.lock"}, "env_vars_recorded": ["ANTHROPIC_API_KEY (name only)"]},
+                            "env_vars_recorded": ["ANTHROPIC_API_KEY (name only)"], **env_state()},
+            "code": {**code_state(), "entry_point": " ".join(sys.argv)},
             "pipeline": {"name": "IRIS-QEC", "version": __version__,
                          "components": [{"name": k, "enabled": bool(v)} for k, v in cfg.components.items()],
-                         "tools_disclosed": ["benchmark oracles (check_stabilizers, circuit_metric, check_error_propagation)",
-                                             "stim.Tableau.from_stabilizers / to_circuit", "peephole simplifier", "flag planner"]},
+                         "tools_disclosed": ["benchmark oracles (check_stabilizers, circuit_metric, check_error_propagation)"]
+                         + (["stim.Tableau.from_stabilizers / to_circuit", "peephole simplifier", "flag planner"]
+                            if cfg.enabled("classical_tools") else [])},
             "model": {"provider": cfg.model_provider, "model_id": cfg.model_id or "none"},
             "task_selection": {"fixture_ids": [], "task_ids": [t.task_id for t in tasks], "split": "explicit list", "seed": cfg.seed},
             "budget": {"attempt_budget": cfg.budget.attempt_budget, "timeout_seconds": cfg.budget.timeout_seconds,

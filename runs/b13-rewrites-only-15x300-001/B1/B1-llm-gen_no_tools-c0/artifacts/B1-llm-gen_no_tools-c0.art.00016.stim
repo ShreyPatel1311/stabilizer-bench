@@ -1,0 +1,20 @@
+I need a state stabilized by XXXXXXXX and ZZZZZZZZ on 8 qubits. These commute (8 is even). Starting from |0...0>, ZZZZZZZZ is already +1. I need to get XXXXXXXX +1 while keeping the Z parity.
+Apply H on qubit 0, then CNOT 0->i for i=1..7, giving the GHZ state (|00000000>+|11111111>). It is stabilized by XXXXXXXX and by ZZ on adjacent pairs, so ZZZZZZZZ (a product of four adjacent ZZ pairs) is also +1.
+Circuit:
+H 0
+CX 0 1
+CX 0 2
+CX 0 3
+CX 0 4
+CX 0 5
+CX 0 6
+CX 0 7
+The output format asks for the raw circuit only, without Markdown fences.
+H 0
+CX 0 1
+CX 0 2
+CX 0 3
+CX 0 4
+CX 0 5
+CX 0 6
+CX 0 7

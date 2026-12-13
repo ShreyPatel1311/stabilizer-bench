@@ -1,0 +1,5 @@
+I could not design a verified flag scheme for this circuit, so the circuit below is the original unchanged and will score 0.000.
+A real fix needs an analysis I can't do reliably by hand here. I would have to propagate each fault through the 135-qubit circuit and place flag qubits on the high-weight error paths. Any flag gates I added without that check could break the requirements. Specifically, they could change the prepared state, or leave a flag in an X or Y eigenstate when there is no fault.
+I return only the first few lines of the original circuit. The full original is far too long to reproduce reliably, so even the unchanged circuit is not faithfully given here.
+H 0 9 18
+CX 0 9 0 18 0 36 0 132

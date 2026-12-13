@@ -1,0 +1,7 @@
+The target is a state stabilized by XXXXXX and ZZZZZZ. The current circuit is H 0 followed by CX 0->1..5 (a GHZ-like state), then CX 2 1, 3 1, 4 1, 5 1.
+Since 9 two-qubit gates are used, I need a cheaper state. The state needs only these two stabilizers, but any +1 eigenstate of both is accepted. I can use a state with more stabilizers, as long as it is stabilized by both.
+Candidate: three Bell pairs, each stabilized by XX and ZZ. Then XXXXXX is the product of the three XX's, and ZZZZZZ is the product of the three ZZ's. This needs 3 CX gates and depth 2 (H on 0, 2, 4, then CX 0 1, 2 3, 4 5).
+Check: Bell pair (H 0; CX 0 1) is stabilized by XX and ZZ. The product over three pairs gives XXXXXX and ZZZZZZ, both +1. This works.
+Can we do fewer than 3? Two stabilizers that commute, with 6 qubits. A product state has no two-qubit gates, but a product state stabilized by ZZZZZZ and XXXXXX would need single-qubit stabilizers, and XXXXXX would require a state stabilized by X on each qubit, which conflicts with Z. A state with 2 CX gates touches at most 4 qubits entangled, while the remaining qubits would be in single-qubit stabilizer states, and those can't satisfy both X-type and Z-type full-weight operators. So 3 is the minimum.
+H 0 2 4
+CX 0 1 2 3 4 5

@@ -1,0 +1,643 @@
+[
+  {
+    "claim_id": "claim-0001",
+    "statement": "action 'llm_propose' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "family": "Perfect 5-Qubit Code"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00003",
+      "B3-llm-gen_no_tools_edit-c5.art.00005"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00002",
+      "B3-llm-gen_no_tools_edit-c5.art.00004",
+      "B3-llm-gen_no_tools_edit-c5.art.00006",
+      "B3-llm-gen_no_tools_edit-c5.art.00007",
+      "B3-llm-gen_no_tools_edit-c5.art.00010",
+      "B3-llm-gen_no_tools_edit-c5.art.00012"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0002",
+    "statement": "action 'llm_propose' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Perfect 5-Qubit Code"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00003",
+      "B3-llm-gen_no_tools_edit-c5.art.00005",
+      "B3-llm-gen_no_tools_edit-c5.art.00029"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00002",
+      "B3-llm-gen_no_tools_edit-c5.art.00004",
+      "B3-llm-gen_no_tools_edit-c5.art.00006",
+      "B3-llm-gen_no_tools_edit-c5.art.00007",
+      "B3-llm-gen_no_tools_edit-c5.art.00010",
+      "B3-llm-gen_no_tools_edit-c5.art.00012",
+      "B3-llm-gen_no_tools_edit-c5.art.00027",
+      "B3-llm-gen_no_tools_edit-c5.art.00028",
+      "B3-llm-gen_no_tools_edit-c5.art.00030",
+      "B3-llm-gen_no_tools_edit-c5.art.00074",
+      "B3-llm-gen_no_tools_edit-c5.art.00075",
+      "B3-llm-gen_no_tools_edit-c5.art.00076",
+      "B3-llm-gen_no_tools_edit-c5.art.00077"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0003",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "family": "Perfect 5-Qubit Code"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00009",
+      "B3-llm-gen_no_tools_edit-c5.art.00011",
+      "B3-llm-gen_no_tools_edit-c5.art.00013"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00008"
+    ],
+    "status": "qualified"
+  },
+  {
+    "claim_id": "claim-0004",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Perfect 5-Qubit Code"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00009",
+      "B3-llm-gen_no_tools_edit-c5.art.00011",
+      "B3-llm-gen_no_tools_edit-c5.art.00013",
+      "B3-llm-gen_no_tools_edit-c5.art.00045"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00008"
+    ],
+    "status": "qualified"
+  },
+  {
+    "claim_id": "claim-0005",
+    "statement": "action 'llm_propose' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "family": "Carbon"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00016"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00015",
+      "B3-llm-gen_no_tools_edit-c5.art.00017",
+      "B3-llm-gen_no_tools_edit-c5.art.00018",
+      "B3-llm-gen_no_tools_edit-c5.art.00019",
+      "B3-llm-gen_no_tools_edit-c5.art.00021"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0006",
+    "statement": "action 'llm_propose' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Carbon"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00016"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00015",
+      "B3-llm-gen_no_tools_edit-c5.art.00017",
+      "B3-llm-gen_no_tools_edit-c5.art.00018",
+      "B3-llm-gen_no_tools_edit-c5.art.00019",
+      "B3-llm-gen_no_tools_edit-c5.art.00021",
+      "B3-llm-gen_no_tools_edit-c5.art.00049"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0007",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "family": "Carbon"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00020"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00022",
+      "B3-llm-gen_no_tools_edit-c5.art.00023",
+      "B3-llm-gen_no_tools_edit-c5.art.00024",
+      "B3-llm-gen_no_tools_edit-c5.art.00025"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0008",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Carbon"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00020"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00022",
+      "B3-llm-gen_no_tools_edit-c5.art.00023",
+      "B3-llm-gen_no_tools_edit-c5.art.00024",
+      "B3-llm-gen_no_tools_edit-c5.art.00025"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0009",
+    "statement": "action 'llm_propose' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "family": "tensor_product"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00029",
+      "B3-llm-gen_no_tools_edit-c5.art.00035",
+      "B3-llm-gen_no_tools_edit-c5.art.00041",
+      "B3-llm-gen_no_tools_edit-c5.art.00057",
+      "B3-llm-gen_no_tools_edit-c5.art.00087",
+      "B3-llm-gen_no_tools_edit-c5.art.00093",
+      "B3-llm-gen_no_tools_edit-c5.art.00099"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00027",
+      "B3-llm-gen_no_tools_edit-c5.art.00028",
+      "B3-llm-gen_no_tools_edit-c5.art.00030",
+      "B3-llm-gen_no_tools_edit-c5.art.00036",
+      "B3-llm-gen_no_tools_edit-c5.art.00037",
+      "B3-llm-gen_no_tools_edit-c5.art.00038",
+      "B3-llm-gen_no_tools_edit-c5.art.00040",
+      "B3-llm-gen_no_tools_edit-c5.art.00049",
+      "B3-llm-gen_no_tools_edit-c5.art.00051",
+      "B3-llm-gen_no_tools_edit-c5.art.00052",
+      "B3-llm-gen_no_tools_edit-c5.art.00054",
+      "B3-llm-gen_no_tools_edit-c5.art.00055",
+      "B3-llm-gen_no_tools_edit-c5.art.00056",
+      "B3-llm-gen_no_tools_edit-c5.art.00058",
+      "B3-llm-gen_no_tools_edit-c5.art.00064",
+      "B3-llm-gen_no_tools_edit-c5.art.00065",
+      "B3-llm-gen_no_tools_edit-c5.art.00066",
+      "B3-llm-gen_no_tools_edit-c5.art.00067",
+      "B3-llm-gen_no_tools_edit-c5.art.00069",
+      "B3-llm-gen_no_tools_edit-c5.art.00074",
+      "B3-llm-gen_no_tools_edit-c5.art.00075",
+      "B3-llm-gen_no_tools_edit-c5.art.00076",
+      "B3-llm-gen_no_tools_edit-c5.art.00077",
+      "B3-llm-gen_no_tools_edit-c5.art.00086",
+      "B3-llm-gen_no_tools_edit-c5.art.00088",
+      "B3-llm-gen_no_tools_edit-c5.art.00089",
+      "B3-llm-gen_no_tools_edit-c5.art.00091",
+      "B3-llm-gen_no_tools_edit-c5.art.00092",
+      "B3-llm-gen_no_tools_edit-c5.art.00098",
+      "B3-llm-gen_no_tools_edit-c5.art.00100",
+      "B3-llm-gen_no_tools_edit-c5.art.00101",
+      "B3-llm-gen_no_tools_edit-c5.art.00102",
+      "B3-llm-gen_no_tools_edit-c5.art.00104",
+      "B3-llm-gen_no_tools_edit-c5.art.00107"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0010",
+    "statement": "action 'llm_propose' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Shor"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00029",
+      "B3-llm-gen_no_tools_edit-c5.art.00041"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00027",
+      "B3-llm-gen_no_tools_edit-c5.art.00028",
+      "B3-llm-gen_no_tools_edit-c5.art.00030",
+      "B3-llm-gen_no_tools_edit-c5.art.00040",
+      "B3-llm-gen_no_tools_edit-c5.art.00049"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0011",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "family": "tensor_product"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00045",
+      "B3-llm-gen_no_tools_edit-c5.art.00068",
+      "B3-llm-gen_no_tools_edit-c5.art.00103",
+      "B3-llm-gen_no_tools_edit-c5.art.00106"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00033",
+      "B3-llm-gen_no_tools_edit-c5.art.00043",
+      "B3-llm-gen_no_tools_edit-c5.art.00047",
+      "B3-llm-gen_no_tools_edit-c5.art.00059",
+      "B3-llm-gen_no_tools_edit-c5.art.00060",
+      "B3-llm-gen_no_tools_edit-c5.art.00061",
+      "B3-llm-gen_no_tools_edit-c5.art.00070",
+      "B3-llm-gen_no_tools_edit-c5.art.00072",
+      "B3-llm-gen_no_tools_edit-c5.art.00081",
+      "B3-llm-gen_no_tools_edit-c5.art.00084",
+      "B3-llm-gen_no_tools_edit-c5.art.00096",
+      "B3-llm-gen_no_tools_edit-c5.art.00105",
+      "B3-llm-gen_no_tools_edit-c5.art.00108",
+      "B3-llm-gen_no_tools_edit-c5.art.00109"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0012",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Steane"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00068"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00033",
+      "B3-llm-gen_no_tools_edit-c5.art.00070"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0013",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Tetrahedral"
+    },
+    "supporting": [],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00033",
+      "B3-llm-gen_no_tools_edit-c5.art.00043",
+      "B3-llm-gen_no_tools_edit-c5.art.00081"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0014",
+    "statement": "action 'llm_propose' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Steane"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00035",
+      "B3-llm-gen_no_tools_edit-c5.art.00093"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00036",
+      "B3-llm-gen_no_tools_edit-c5.art.00037",
+      "B3-llm-gen_no_tools_edit-c5.art.00038",
+      "B3-llm-gen_no_tools_edit-c5.art.00064",
+      "B3-llm-gen_no_tools_edit-c5.art.00065",
+      "B3-llm-gen_no_tools_edit-c5.art.00066",
+      "B3-llm-gen_no_tools_edit-c5.art.00067",
+      "B3-llm-gen_no_tools_edit-c5.art.00069",
+      "B3-llm-gen_no_tools_edit-c5.art.00091",
+      "B3-llm-gen_no_tools_edit-c5.art.00092"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0015",
+    "statement": "action 'llm_propose' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Hex Color Code d=3"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00035",
+      "B3-llm-gen_no_tools_edit-c5.art.00041",
+      "B3-llm-gen_no_tools_edit-c5.art.00057",
+      "B3-llm-gen_no_tools_edit-c5.art.00087"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00036",
+      "B3-llm-gen_no_tools_edit-c5.art.00037",
+      "B3-llm-gen_no_tools_edit-c5.art.00038",
+      "B3-llm-gen_no_tools_edit-c5.art.00040",
+      "B3-llm-gen_no_tools_edit-c5.art.00054",
+      "B3-llm-gen_no_tools_edit-c5.art.00055",
+      "B3-llm-gen_no_tools_edit-c5.art.00056",
+      "B3-llm-gen_no_tools_edit-c5.art.00058",
+      "B3-llm-gen_no_tools_edit-c5.art.00086",
+      "B3-llm-gen_no_tools_edit-c5.art.00088",
+      "B3-llm-gen_no_tools_edit-c5.art.00089"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0016",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Rotated Surface Code d=3"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00103",
+      "B3-llm-gen_no_tools_edit-c5.art.00106"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00043",
+      "B3-llm-gen_no_tools_edit-c5.art.00047",
+      "B3-llm-gen_no_tools_edit-c5.art.00105",
+      "B3-llm-gen_no_tools_edit-c5.art.00108",
+      "B3-llm-gen_no_tools_edit-c5.art.00109"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0017",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Hamming"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00045"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00047"
+    ],
+    "status": "qualified"
+  },
+  {
+    "claim_id": "claim-0018",
+    "statement": "action 'llm_propose' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Iceberg Code m=2"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00057"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00051",
+      "B3-llm-gen_no_tools_edit-c5.art.00052",
+      "B3-llm-gen_no_tools_edit-c5.art.00054",
+      "B3-llm-gen_no_tools_edit-c5.art.00055",
+      "B3-llm-gen_no_tools_edit-c5.art.00056",
+      "B3-llm-gen_no_tools_edit-c5.art.00058"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0019",
+    "statement": "action 'llm_propose' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Tetrahedral"
+    },
+    "supporting": [],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00051",
+      "B3-llm-gen_no_tools_edit-c5.art.00052"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0020",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Iceberg Code m=2"
+    },
+    "supporting": [],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00059",
+      "B3-llm-gen_no_tools_edit-c5.art.00060",
+      "B3-llm-gen_no_tools_edit-c5.art.00061"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0021",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Hex Color Code d=3"
+    },
+    "supporting": [],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00059",
+      "B3-llm-gen_no_tools_edit-c5.art.00060",
+      "B3-llm-gen_no_tools_edit-c5.art.00061",
+      "B3-llm-gen_no_tools_edit-c5.art.00084"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0022",
+    "statement": "action 'llm_propose' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Iceberg Code m=3"
+    },
+    "supporting": [],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00064",
+      "B3-llm-gen_no_tools_edit-c5.art.00065",
+      "B3-llm-gen_no_tools_edit-c5.art.00066",
+      "B3-llm-gen_no_tools_edit-c5.art.00067",
+      "B3-llm-gen_no_tools_edit-c5.art.00069"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0023",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Iceberg Code m=3"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00068"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00070",
+      "B3-llm-gen_no_tools_edit-c5.art.00072"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0024",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Hex Color Code d=5"
+    },
+    "supporting": [],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00072"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0025",
+    "statement": "action 'llm_propose' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Iceberg Code m=4"
+    },
+    "supporting": [],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00074",
+      "B3-llm-gen_no_tools_edit-c5.art.00075",
+      "B3-llm-gen_no_tools_edit-c5.art.00076",
+      "B3-llm-gen_no_tools_edit-c5.art.00077"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0026",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Hypercube Code l=1"
+    },
+    "supporting": [],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00081"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0027",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Square Octagon Color Code d=5"
+    },
+    "supporting": [],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00084"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0028",
+    "statement": "action 'llm_propose' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Square Octagon Color Code d=3"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00087"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00086",
+      "B3-llm-gen_no_tools_edit-c5.art.00088",
+      "B3-llm-gen_no_tools_edit-c5.art.00089"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0029",
+    "statement": "action 'llm_propose' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Rotated Surface Code d=3"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00093",
+      "B3-llm-gen_no_tools_edit-c5.art.00099"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00091",
+      "B3-llm-gen_no_tools_edit-c5.art.00092",
+      "B3-llm-gen_no_tools_edit-c5.art.00098",
+      "B3-llm-gen_no_tools_edit-c5.art.00100",
+      "B3-llm-gen_no_tools_edit-c5.art.00101",
+      "B3-llm-gen_no_tools_edit-c5.art.00102",
+      "B3-llm-gen_no_tools_edit-c5.art.00104",
+      "B3-llm-gen_no_tools_edit-c5.art.00107"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0030",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Rotated Surface Code d=5"
+    },
+    "supporting": [],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00096"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0031",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "Square Octagon Color Code d=3"
+    },
+    "supporting": [],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00096"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0032",
+    "statement": "action 'llm_propose' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "4-Qubit Detector Code"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00099"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00098",
+      "B3-llm-gen_no_tools_edit-c5.art.00100",
+      "B3-llm-gen_no_tools_edit-c5.art.00101",
+      "B3-llm-gen_no_tools_edit-c5.art.00102",
+      "B3-llm-gen_no_tools_edit-c5.art.00104",
+      "B3-llm-gen_no_tools_edit-c5.art.00107"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0033",
+    "statement": "action 'llm_edit' improves the B3 objective",
+    "scope": {
+      "task": "B3",
+      "base_code": "4-Qubit Detector Code"
+    },
+    "supporting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00103",
+      "B3-llm-gen_no_tools_edit-c5.art.00106"
+    ],
+    "refuting": [
+      "B3-llm-gen_no_tools_edit-c5.art.00105",
+      "B3-llm-gen_no_tools_edit-c5.art.00108",
+      "B3-llm-gen_no_tools_edit-c5.art.00109"
+    ],
+    "status": "qualified"
+  }
+]

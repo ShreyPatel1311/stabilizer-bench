@@ -1,0 +1,13 @@
+H 0 7 14
+CX 0 1 7 8 14 15
+CX 0 2 7 9 14 16
+I could not produce a verified circuit, and the circuit above will not pass. It is only a partial, unchecked attempt.
+The generators have a recognizable structure that I did not get to exploit. The 84 qubits split into 12 blocks of 7. Each block carries the 6 stabilizers of a Steane-type code. That accounts for 72 of the 82 generators. The other 10 act on the blocks' logical qubits: 5 X-type and 5 Z-type. For the X-type ones, I read off the block sets for all five:
+- A = blocks {0,1,2,6,7,8}
+- B = blocks {2,3,4,8,9,10}
+- C = blocks {0,4,5,6,10,11}
+- D = blocks {0,1,2,3,4,5}
+- E = blocks {6,7,8,9,10,11}
+I did not extract the Z-type block sets.
+The previous proposal encoded each block with 9 CX gates, 108 in total. It preserved 77 of 82 generators, so the 10 block-level generators were not all correct.
+The circuit I output covers only blocks 0, 1 and 2, and only partially. It does not encode the other blocks or the block-level state, so most generators will fail.

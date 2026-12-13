@@ -1,0 +1,12 @@
+Two generators, XXXXXXXX and ZZZZZZZZ, commute because they overlap on 8 qubits (an even number). So a joint +1 eigenstate exists.
+Start from |0...0>, which is already a +1 eigenstate of ZZZZZZZZ. Now make XXXXXXXX stabilize it while keeping ZZZZZZZZ.
+Apply H on qubit 0, then CNOT 0→i for i=1..7. This gives the GHZ state (|00000000> + |11111111>)/√2. Its stabilizers are XXXXXXXX and Z_iZ_j for all pairs. ZZZZZZZZ is a product of four ZZ pairs, so it stabilizes the state with +1. XXXXXXXX is also +1.
+Circuit:
+H 0
+CX 0 1
+CX 0 2
+CX 0 3
+CX 0 4
+CX 0 5
+CX 0 6
+CX 0 7

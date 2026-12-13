@@ -1,0 +1,234 @@
+RX 35
+CX 35 0
+CZ 35 1
+CZ 35 2
+CX 35 3
+MX 35
+CZ rec[-1] 0
+RX 35
+CX 35 1
+CZ 35 2
+CZ 35 3
+CX 35 4
+MX 35
+CZ rec[-1] 1
+RX 35
+CX 35 0
+CX 35 2
+CZ 35 3
+CZ 35 4
+MX 35
+CZ rec[-1] 2
+RX 35
+CZ 35 0
+CX 35 1
+CX 35 3
+CZ 35 4
+MX 35
+CZ rec[-1] 0
+CZ rec[-1] 2
+CZ rec[-1] 3
+RX 35
+CX 35 5
+CZ 35 6
+CZ 35 7
+CX 35 8
+MX 35
+CZ rec[-1] 5
+RX 35
+CX 35 6
+CZ 35 7
+CZ 35 8
+CX 35 9
+MX 35
+CZ rec[-1] 6
+RX 35
+CX 35 5
+CX 35 7
+CZ 35 8
+CZ 35 9
+MX 35
+CZ rec[-1] 7
+RX 35
+CZ 35 5
+CX 35 6
+CX 35 8
+CZ 35 9
+MX 35
+CZ rec[-1] 5
+CZ rec[-1] 7
+CZ rec[-1] 8
+RX 35
+CX 35 10
+CZ 35 11
+CZ 35 12
+CX 35 13
+MX 35
+CZ rec[-1] 10
+RX 35
+CX 35 11
+CZ 35 12
+CZ 35 13
+CX 35 14
+MX 35
+CZ rec[-1] 11
+RX 35
+CX 35 10
+CX 35 12
+CZ 35 13
+CZ 35 14
+MX 35
+CZ rec[-1] 12
+RX 35
+CZ 35 10
+CX 35 11
+CX 35 13
+CZ 35 14
+MX 35
+CZ rec[-1] 10
+CZ rec[-1] 12
+CZ rec[-1] 13
+RX 35
+CX 35 15
+CZ 35 16
+CZ 35 17
+CX 35 18
+MX 35
+CZ rec[-1] 15
+RX 35
+CX 35 16
+CZ 35 17
+CZ 35 18
+CX 35 19
+MX 35
+CZ rec[-1] 16
+RX 35
+CX 35 15
+CX 35 17
+CZ 35 18
+CZ 35 19
+MX 35
+CZ rec[-1] 17
+RX 35
+CZ 35 15
+CX 35 16
+CX 35 18
+CZ 35 19
+MX 35
+CZ rec[-1] 15
+CZ rec[-1] 17
+CZ rec[-1] 18
+RX 35
+CX 35 20
+CZ 35 21
+CZ 35 22
+CX 35 23
+MX 35
+CZ rec[-1] 20
+RX 35
+CX 35 21
+CZ 35 22
+CZ 35 23
+CX 35 24
+MX 35
+CZ rec[-1] 21
+RX 35
+CX 35 20
+CX 35 22
+CZ 35 23
+CZ 35 24
+MX 35
+CZ rec[-1] 22
+RX 35
+CZ 35 20
+CX 35 21
+CX 35 23
+CZ 35 24
+MX 35
+CZ rec[-1] 20
+CZ rec[-1] 22
+CZ rec[-1] 23
+RX 35
+CX 35 25
+CZ 35 26
+CZ 35 27
+CX 35 28
+MX 35
+CZ rec[-1] 25
+RX 35
+CX 35 26
+CZ 35 27
+CZ 35 28
+CX 35 29
+MX 35
+CZ rec[-1] 26
+RX 35
+CX 35 25
+CX 35 27
+CZ 35 28
+CZ 35 29
+MX 35
+CZ rec[-1] 27
+RX 35
+CZ 35 25
+CX 35 26
+CX 35 28
+CZ 35 29
+MX 35
+CZ rec[-1] 25
+CZ rec[-1] 27
+CZ rec[-1] 28
+RX 35
+CX 35 30
+CZ 35 31
+CZ 35 32
+CX 35 33
+MX 35
+CZ rec[-1] 30
+RX 35
+CX 35 31
+CZ 35 32
+CZ 35 33
+CX 35 34
+MX 35
+CZ rec[-1] 31
+RX 35
+CX 35 30
+CX 35 32
+CZ 35 33
+CZ 35 34
+MX 35
+CZ rec[-1] 32
+RX 35
+CZ 35 30
+CX 35 31
+CX 35 33
+CZ 35 34
+MX 35
+CZ rec[-1] 30
+CZ rec[-1] 32
+CZ rec[-1] 33
+RX 35
+CX 35 10 11 12 13 14 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34
+MX 35
+CZ rec[-1] 20
+CZ rec[-1] 21
+CZ rec[-1] 22
+CZ rec[-1] 23
+CZ rec[-1] 24
+RX 35
+CX 35 5 6 7 8 9 15 16 17 18 19 25 26 27 28 29 30 31 32 33 34
+MX 35
+CZ rec[-1] 15
+CZ rec[-1] 16
+CZ rec[-1] 17
+CZ rec[-1] 18
+CZ rec[-1] 19
+RX 35
+CX 35 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 25 26 27 28 29
+MX 35
+CZ rec[-1] 0
+CZ rec[-1] 1
+CZ rec[-1] 2
+CZ rec[-1] 3
+CZ rec[-1] 4

@@ -1,0 +1,224 @@
+{
+  "schema_version": "0.1.0-draft",
+  "run_id": "B2-llm-gen_no_tools_edit-c2",
+  "run_type": "pipeline_validation",
+  "created_at": "2026-11-02T01:27:35.453262Z",
+  "approval": {
+    "live_model_calls": true,
+    "approved_by": "user",
+    "approval_ref": "runs/live-b2-notools-edit-001/APPROVAL.md",
+    "max_cost_usd": 5.0
+  },
+  "benchmark": {
+    "repo_url": "https://github.com/uw-math-ai/quantum-ai",
+    "commit": "93208e3468d2aa217dfe645bead0fb963cd8b279",
+    "dataset_manifest_sha256": "883a1dd504cbd630ce227af777d7a7892b294fdacfb2395c8b2b8fe8f56c7011",
+    "verifier_impl": [
+      {
+        "path": "third_party/quantum-ai/tools/check_stabilizers.py",
+        "sha256": "32a3406df32f6776a16af3b63d0857f416761c70b85cd91a653bc628578d7a20"
+      },
+      {
+        "path": "third_party/quantum-ai/tools/circuit_metric.py",
+        "sha256": "35f28ac8e5ab22ecd42c576848624428748d4317046e613433c2c038e04447f8"
+      },
+      {
+        "path": "third_party/quantum-ai/tools/check_error_propagation.py",
+        "sha256": "19af2f08a3c9aa655f8a2620555bf4ce4e1b6230732baae4c5f8c7402bbc604b"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "hardware": "x86_64",
+    "packages": {
+      "stim": "1.15.0",
+      "anthropic": "2.3.0",
+      "numpy": "2.5.4",
+      "httpx2": "2.16.0",
+      "pydantic": "2.14.2"
+    },
+    "env_vars_recorded": [
+      "ANTHROPIC_API_KEY (name only)"
+    ],
+    "python_executable": "<repo>/env/venv-dev/bin/python",
+    "venv": "venv-dev",
+    "lock_ref": "env/requirements-dev.lock",
+    "cpu_count": 8,
+    "loadavg_1_5_15_at_start": [
+      4.32,
+      2.13,
+      1.64
+    ]
+  },
+  "code": {
+    "git_commit": "0b2f3af4d8dce7fc6b3ba37e9ca84493cbef7408",
+    "uncommitted_changes": true,
+    "source_sha256": "e2662870bb60fcb327936733f8f4ab8829be75c1bec4d489219de9d4d118e759",
+    "files": {
+      "harness/ablation.py": "80a15922cb7c2598ae9a2a7fdc818b416aacaf5f3bd6437e97795d201d5bdf95",
+      "harness/ablation_b3.py": "4aac50c072cf0ce313eec33d1f3ac6c65d2a2f95f07794ea7eb9a09339dd679d",
+      "harness/ablation_report.py": "1f8b7e530145e413d707be886af809a4c4648873e863cc5c7d1cbe9175159dab",
+      "harness/attempts.py": "072acc31bcf57c95e4643b9a4137aba5ed25cf894647613a1af780532422750c",
+      "harness/compare_b2.py": "b8e7af35c8a6d93100b8cc6dbc2a99b880c2c319ab5254576b0076e162ed8522",
+      "harness/compare_b3.py": "6d2063b2d590752b7bcf5812ab4da3dd9f2aed706df6265962a8f89806194464",
+      "harness/infra.py": "c0200fc4decd21816137e1255aa048de9b0b33f5580531f33db596d6096be694",
+      "harness/llm_pilot.py": "71e4d59f879af3ba4e6f0331b6fa97daf1b805a812e06140eb5f7066813bdde4",
+      "harness/prepare_run.sh": "a0e5000f6680c5e590ebb85730eee617295ccfb1c39923439d54a91f6397883e",
+      "harness/run_baseline.py": "4be503828a51eb73c2f49cda9679ab82d3915c7df140de3aba089c6ebeb24f7d",
+      "harness/run_smoke_series.py": "e0580dd88dee63d8382a4bee42bc851c6df2cc142dda4270927a509074019554",
+      "harness/select_subset.py": "6e2b9339fe79068f1b3f76a0bd66c863f822d46e01e2caea948a8498be79cd7a",
+      "harness/smoke_launcher.py": "11608eca6282ca4b7ef5dcb2cf92c7ac11c0496e35c5706690fc5b4ce51b15b9",
+      "iris_qec/__init__.py": "c9b1ff2f2f5ba64366cc3b4e12da01a6dc30a8e3cecc71b458cb6b756e7bcfaa",
+      "iris_qec/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+      "iris_qec/analyst.py": "db27c5dfc924209cade421ecbae2a8c10ef743158ac873a595fdde9adbde05fa",
+      "iris_qec/benchmark.py": "8926ad15faf3b3142ff65c71a818d39999600888dfc63e80115ae673f84417ad",
+      "iris_qec/circuits.py": "1648b3324efdc33a2ab30f0682774d6e6d20d158d1e1b0d1a3e6e1ef255445bd",
+      "iris_qec/claims.py": "d79a55a9ffc8b2bdad2f2c20a5bb6fdfe5b854fb6ddb87ecd8a75d6c645b3fc3",
+      "iris_qec/classical.py": "43f33a7f259c4387e89db17ac3cba613eb7cab6a66eb48ab6dd35b59048e4389",
+      "iris_qec/cli.py": "25103f80718dcd4d6bf9fa28e612af4998b293b06a3d246e9990215dcd6cfb6e",
+      "iris_qec/config.py": "dee17656b2164396272f71f4f51c4a86b0a8962a047496e4ed0c57781b106278",
+      "iris_qec/executor.py": "a85cb2c9850bfc50d904c18f616cb2c26b95f11ca4af5c9826c38090f3a7e613",
+      "iris_qec/flags.py": "bbb9da1b4e24f13525ee46ce60a3d7a306059843887741df28e34f134c4f3896",
+      "iris_qec/llm.py": "08104e0ac4fbb009e234cc14ea3e2d2ef8b724898b52ae487ed602e9c6d7ab37",
+      "iris_qec/pipeline.py": "46e7ea4948b514978820e13fb7f10d70ce2a32fa79bd34a24915515f57219c97",
+      "iris_qec/planner.py": "a993e20fc0708ca9c2f729de2eb7644725fa3f77b020e77e534adf74825bdd79",
+      "iris_qec/prompts.py": "4eef7070f4bfea23b41d53eea51e018e8e550afb2c650ceda9b47a19893b0cc0",
+      "iris_qec/provenance.py": "6dc9a0877ff64eb67a6aa789abbe9a5cdb2fc73f001ab4eed17141558bb6c6c7",
+      "iris_qec/records.py": "d58f57886d93103ccc8f4f5a62a2d46f8091bb80adf41dc5ba84045401b03628",
+      "iris_qec/summarizer.py": "6f963f9f08bbbd49704ff91558a350a28d191134950925882a16e54be3c4f5e3",
+      "iris_qec/verifier.py": "7370cf4d95c9be479bfb79b20db8edd8ddf227d8f42daa80a897b60d383970b9"
+    },
+    "entry_point": "harness/llm_pilot.py --arm gen_no_tools_edit --cap 5 --max-tokens 32000 --timeout 900 --codes-file runs/live-b2-001/subset.json --chunk 2 --chunks 6 --out runs/live-b2-notools-edit-001"
+  },
+  "pipeline": {
+    "name": "IRIS-QEC",
+    "version": "0.1.0",
+    "components": [
+      {
+        "name": "classical_seed",
+        "enabled": false
+      },
+      {
+        "name": "epistemic",
+        "enabled": true
+      },
+      {
+        "name": "claims",
+        "enabled": true
+      },
+      {
+        "name": "ablation_targeting",
+        "enabled": true
+      },
+      {
+        "name": "ensembling",
+        "enabled": true
+      },
+      {
+        "name": "llm",
+        "enabled": true
+      },
+      {
+        "name": "llm_planner",
+        "enabled": false
+      },
+      {
+        "name": "feedback",
+        "enabled": true
+      },
+      {
+        "name": "classical_tools",
+        "enabled": false
+      },
+      {
+        "name": "llm_edit",
+        "enabled": true
+      }
+    ],
+    "tools_disclosed": [
+      "benchmark oracles (check_stabilizers, circuit_metric, check_error_propagation)"
+    ]
+  },
+  "model": {
+    "provider": "anthropic",
+    "model_id": "claude-sonnet-5-5"
+  },
+  "task_selection": {
+    "fixture_ids": [],
+    "task_ids": [
+      "StabilizerBench.B2.Hypercube_Code_l=1",
+      "StabilizerBench.B2.(Carbon)_*_(Steane)",
+      "StabilizerBench.B2.(Iceberg_Code_m=2)_*_(Square_Octagon_Color_Code_d=7)",
+      "StabilizerBench.B2.(Iceberg_Code_m=3)_*_(Rotated_Surface_Code_d=3)",
+      "StabilizerBench.B2.(Hex_Color_Code_d=3)_*_(Steane)",
+      "StabilizerBench.B2.(Rotated_Surface_Code_d=5)_*_(Square_Octagon_Color_Code_d=3)",
+      "StabilizerBench.B2.(4-Qubit_Detector_Code)_*_(Hex_Color_Code_d=7)"
+    ],
+    "split": "explicit list",
+    "seed": 0
+  },
+  "budget": {
+    "attempt_budget": 1,
+    "timeout_seconds": 900,
+    "stopping_rule": "stop on planner 'stop', 3 non-improving steps, 12 steps, timeout, or attempt budget",
+    "max_model_calls": 200,
+    "max_cost_usd": 5.0
+  },
+  "outputs": {
+    "results_path": "results.json",
+    "trace_path": "trace.jsonl",
+    "cost_ledger_path": "cost_ledger.json"
+  },
+  "config": {
+    "run_id": "B2-llm-gen_no_tools_edit-c2",
+    "task": "B2",
+    "codes": [
+      "Hypercube Code l=1",
+      "(Hex Color Code d=3) * (Steane)",
+      "(Iceberg Code m=3) * (Rotated Surface Code d=3)",
+      "(Carbon) * (Steane)",
+      "(Iceberg Code m=2) * (Square Octagon Color Code d=7)",
+      "(4-Qubit Detector Code) * (Hex Color Code d=7)",
+      "(Rotated Surface Code d=5) * (Square Octagon Color Code d=3)"
+    ],
+    "limit": null,
+    "track": "augmented",
+    "components": {
+      "classical_seed": false,
+      "epistemic": true,
+      "claims": true,
+      "ablation_targeting": true,
+      "ensembling": true,
+      "llm": true,
+      "llm_planner": false,
+      "feedback": true,
+      "classical_tools": false,
+      "llm_edit": true
+    },
+    "budget": {
+      "attempt_budget": 1,
+      "timeout_seconds": 900,
+      "max_iterations": 12,
+      "patience": 3,
+      "max_model_calls": 200,
+      "max_output_tokens_per_call": 32000,
+      "max_cost_usd": 5.0
+    },
+    "model_provider": "anthropic",
+    "model_id": "claude-sonnet-5-5",
+    "pricing": {
+      "input_usd_per_mtok": 2.0,
+      "output_usd_per_mtok": 10.0,
+      "source": "claude-api skill model table (cached 2026-10-06): claude-sonnet-5-5 $2/$10 per MTok"
+    },
+    "segment_count": 6,
+    "max_flags": 6,
+    "flag_steps_with_llm": 4,
+    "edit_first_above_two_qubit": 600,
+    "llm_retries": 4,
+    "claims_path": null,
+    "seed": 0
+  }
+}

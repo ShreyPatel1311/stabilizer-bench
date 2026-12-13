@@ -1,0 +1,18 @@
+The generators are the Shor 9-qubit code stabilizers, so the target is a +1 eigenstate of all eight, which is a logical state of that code.
+Z-type generators: ZZ on pairs (0,1), (0,2), (3,4), (3,5), (6,7), (6,8). These force each block of three qubits to be in span{|000>,|111>}.
+X-type generators: X^6 on blocks 0 and 1 (qubits 0-5), and X^6 on blocks 0 and 2 (qubits 0-2 and 6-8).
+Since the eight generators leave one logical qubit free, I can prepare logical |0> by also fixing the logical Z, but that is not required. Preparing the state with the generators alone is enough.
+Construction: with the state starting at |0>, I use the GHZ-like encoding.
+1. H on qubit 0, then CX 0 1 and CX 0 2 give (|000>+|111>) on block 0.
+2. For the block-level X stabilizers, I want the state (|000>+|111>)^⊗3 for logical +, which has +1 eigenvalue of XXXXXX on any two blocks. The Z generators are satisfied too.
+Using a standard Shor encoding: put qubit 0 in the state, with CX 0 3 and CX 0 6, then H on 0, 3, 6, and then CX within each block.
+Check: start with |0>. CX 0 3 and CX 0 6 do nothing to |000> (control is 0). Apply H on 0, 3, 6, which gives a product (|0>+|1>)^⊗3 on qubits 0, 3, 6. Then CX 0 1, CX 0 2, CX 3 4, CX 3 5, CX 6 7, CX 6 8 give (|000>+|111>)^⊗3. This is the logical |+> state, which satisfies all the generators: each block has ZZ stabilizers, and the X on a block swaps |000> and |111>, so X^6 on two blocks gives +1. The CX 0 3 and CX 0 6 gates are not needed.
+H 0
+H 3
+H 6
+CX 0 1
+CX 0 2
+CX 3 4
+CX 3 5
+CX 6 7
+CX 6 8

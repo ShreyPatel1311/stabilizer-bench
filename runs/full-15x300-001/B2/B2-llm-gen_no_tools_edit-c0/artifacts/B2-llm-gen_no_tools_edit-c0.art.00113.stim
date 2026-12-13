@@ -1,0 +1,2 @@
+I could not produce a verified circuit for this task, so I am not submitting one. My previous proposal preserved only 55 of the 118 generators and was rejected, and I have no better candidate.
+Finding a valid replacement means synthesizing a stabilizer state-preparation circuit for all 118 generators. I cannot carry out that synthesis reliably here, and I won't guess at a circuit I have no way to check against the generators. Any circuit I wrote now would be an unverified guess, and it would likely fail again.

@@ -1,0 +1,15 @@
+Target: a +1 eigenstate of XXXXXX and ZZZZZZ on 6 qubits. These two generators commute, since they overlap on 6 qubits, which is an even number.
+A GHZ state has stabilizers XXXXXX and ZZ on adjacent pairs, so it satisfies both. Preparing it:
+H 0
+CX 0 1
+CX 1 2
+CX 2 3
+CX 3 4
+CX 4 5
+Check: the GHZ state (|000000> + |111111>)/√2 has ZZZZZZ = +1, since the parity of six bits is even in both branches. XXXXXX maps |000000> to |111111> and back, so it gives +1 as well.
+H 0
+CX 0 1
+CX 1 2
+CX 2 3
+CX 3 4
+CX 4 5

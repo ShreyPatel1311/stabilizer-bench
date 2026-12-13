@@ -1,0 +1,5 @@
+B1 full {"instances": 192, "solved": 192, "subset_max": 16340, "S_cap": 16340, "S_qual": 16340.0, "wall_clock_seconds": 96.6}
+B1 seeds_only {"instances": 192, "solved": 192, "subset_max": 16340, "S_cap": 16340, "S_qual": 16340.0, "wall_clock_seconds": 54.1}
+B2 full {"instances": 192, "solved": 190, "subset_max": 16340, "S_cap": 16178, "S_qual": 5665.599, "wall_clock_seconds": 182.2}
+B2 seeds_only {"instances": 192, "solved": 190, "subset_max": 16340, "S_cap": 16178, "S_qual": 5665.599, "wall_clock_seconds": 67.5}
+wrote <repo>/runs/full-001/summary.json

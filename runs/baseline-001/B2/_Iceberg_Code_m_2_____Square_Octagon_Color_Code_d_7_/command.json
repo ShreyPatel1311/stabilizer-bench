@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "<repo>/harness/smoke_launcher.py",
+    "--",
+    "--benchmarks",
+    "<repo>/runs/baseline-001/B2/_Iceberg_Code_m_2_____Square_Octagon_Color_Code_d_7_/input.jsonl",
+    "--model",
+    "claude-sonnet-5-5",
+    "--harness",
+    "anthropic",
+    "--attempts",
+    "1",
+    "--timeout",
+    "900",
+    "--output",
+    "<repo>/runs/baseline-001/B2/_Iceberg_Code_m_2_____Square_Octagon_Color_Code_d_7_/result.json"
+  ],
+  "worker": 0
+}

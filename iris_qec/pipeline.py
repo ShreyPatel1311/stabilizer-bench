@@ -15,18 +15,23 @@ from .records import RunRecorder
 from .summarizer import summarize, summarize_claims
 from .verifier import AttemptBudgetExhausted, Verdict, VerifierGateway
 
-ALL_ACTIONS = {"peephole", "resynthesize", "delete_segments", "targeted_rewrite", "llm_propose", "add_flags"}
+ALL_ACTIONS = {"peephole", "resynthesize", "delete_segments", "targeted_rewrite", "llm_propose", "llm_edit", "add_flags"}
+MODEL_ACTIONS = ("llm_propose", "llm_edit")
 CLASSICAL_ACTIONS = {"peephole", "resynthesize", "delete_segments", "targeted_rewrite", "add_flags"}
 
 
 def allowed_actions(cfg: RunConfig) -> set[str]:
     acts = set(ALL_ACTIONS)
     if not cfg.enabled("llm") or cfg.model_provider == "none":
-        acts.discard("llm_propose")
+        acts -= set(MODEL_ACTIONS)
+    if not cfg.enabled("llm_edit"):
+        acts.discard("llm_edit")
     if cfg.track == "faithful":
         acts &= {"llm_propose"}           # only model-written circuits, checked by the official verifier
     if not cfg.enabled("classical_seed"):
         acts -= {"resynthesize"}
+    if not cfg.enabled("classical_tools"):
+        acts &= set(MODEL_ACTIONS)           # no circuit-producing algorithm: every candidate is model-written
     if not cfg.enabled("epistemic"):
         acts -= {"delete_segments"}        # needs segment ablation evidence
     return acts
@@ -37,7 +42,7 @@ class TaskRun:
         self.task, self.cfg, self.llm, self.km, self.rec = task, cfg, llm, km, rec
         self.gw = VerifierGateway(task, cfg.budget.attempt_budget, rec)
         use_llm = cfg.enabled("llm") and cfg.model_provider != "none"
-        self.planner = Planner(llm, use_llm, allowed_actions(cfg))
+        self.planner = Planner(llm, use_llm and cfg.enabled("llm_planner"), allowed_actions(cfg))
         self.executor = Executor(task, llm, use_llm, cfg.segment_count, cfg.max_flags, cfg.enabled("ablation_targeting"))
         self.pool: list[tuple[str, str, Verdict]] = []   # (artifact_id, text, verdict) in creation order
         self.best: tuple[str, str, Verdict] | None = None
@@ -54,7 +59,7 @@ class TaskRun:
         else:
             v = self.gw.diagnose(text, attempt_id=aid)
         self.pool.append((aid, text, v))
-        improved = self.best is None or self._key(v) > self._key(self.best[2])
+        improved = v.parse_ok and (self.best is None or self._key(v) > self._key(self.best[2]))  # never adopt unparsable text
         if improved:
             self.best = (aid, text, v)
         return aid, improved
@@ -69,6 +74,7 @@ class TaskRun:
             d["segments"] = analyst.segment_ablation(self.gw, text, self.cfg.segment_count)
         if self.task.category == "B3":
             d["dangerous"] = analyst.dangerous_faults(self.task, text)
+            d["ft_score"] = v.ft_score
         self.rec.event("action", component="analyst", action_class="epistemic", duration=time.time() - t0,
                        payload={"message": f"diagnostics: {sorted(d)}"})
         return d
@@ -90,12 +96,15 @@ class TaskRun:
         if t.baseline_circuit is not None and cfg.track == "augmented":
             aid, _ = self.consider("input_baseline", t.baseline_circuit, [], "root_input", "input")
             root = [aid]
-        if cfg.enabled("classical_seed"):
+        if cfg.enabled("classical_seed") and cfg.enabled("classical_tools"):
             for label, text in classical.seeds(t.category, t.generators, t.n, t.baseline_circuit):
                 self.consider(label, text, root, "classical_synthesis", "executor.tier1")
 
         tried: list[str] = []
-        stale = steps = 0
+        stale = steps = flag_steps = 0
+        model_failures = {a: 0 for a in MODEL_ACTIONS}
+        n_model = len(set(MODEL_ACTIONS) & self.planner.allowed)
+        use_llm = cfg.enabled("llm") and cfg.model_provider != "none"
         while steps < cfg.budget.max_iterations and time.time() < deadline:
             steps += 1
             diag = self.diagnostics()
@@ -103,6 +112,8 @@ class TaskRun:
             summary = summarize(t.category, self.best[2] if self.best else None, diag)
             claims = self.km.relevant(t.category, t.family, t.base_codes)
             ctx = {"code": t.code_name, "n": t.n, "d": t.distance, "k": len(t.generators),
+                   "two_qubit": (self.best[2].metrics or {}).get("two_qubit_gates", 0) if self.best else 0,
+                   "edit_first_above": cfg.edit_first_above_two_qubit,
                    "summary": summary, "claims": summarize_claims(claims)}
             action = self.planner.plan(t.category, ctx, tried, bool(self.best and self.best[2].valid))
             self.rec.event("action", component="planner", action_class="epistemic",
@@ -117,6 +128,15 @@ class TaskRun:
                 aid, improved = self.consider(c.label, c.text, parent, c.derivation, f"executor.{action.name}", c.info)
                 evidence = aid
                 improved_any |= bool(improved)
+                if action.name in MODEL_ACTIONS and cfg.enabled("feedback") and self.pool and self.pool[-1][0] == aid:
+                    v = self.pool[-1][2]
+                    m = v.metrics or {}
+                    self.executor.feedback = (f"parse_ok={v.parse_ok}, generators preserved {v.preserved}/{v.total}, "
+                                              f"two-qubit gates={m.get('two_qubit_gates')}, depth={m.get('depth')}, "
+                                              + (f"FT score={v.ft_score:.3f}, " if v.ft_score is not None else "")
+                                              + f"accepted={v.valid}" + (f", error={v.error}" if v.error else "")
+                                              + (f"; generators NOT preserved: {', '.join(g for g, ok in v.per_generator.items() if not ok)[:600]}"
+                                                 if cfg.enabled("llm_edit") and v.per_generator and not all(v.per_generator.values()) else ""))
             for p in action.proposed_claims:          # LLM-proposed claims start with one supporting observation
                 if isinstance(p, dict) and p.get("statement"):
                     self.km.record(str(p["statement"])[:300], p.get("scope") or {"task": t.category, "family": t.family},
@@ -126,11 +146,22 @@ class TaskRun:
             for base in t.base_codes:
                 self.km.record(f"action '{action.name}' improves the {t.category} objective",
                                {"task": t.category, "base_code": base}, evidence, improved_any, self.rec)
+            if action.name == "add_flags":
+                flag_steps += 1
             if improved_any:
                 tried, stale = [], 0
+                if use_llm and flag_steps >= cfg.flag_steps_with_llm and "add_flags" not in tried:
+                    tried.append("add_flags")      # hand the model its turn instead of flagging forever
+            elif action.name in MODEL_ACTIONS and model_failures[action.name] + 1 < cfg.llm_retries:
+                model_failures[action.name] += 1   # retry with the verifier's feedback; not yet counted as tried
+                stale += 1
+                if stale >= cfg.budget.patience + cfg.llm_retries * max(1, n_model):
+                    break
             else:
                 tried.append(action.name)
                 stale += 1
+                if action.name in MODEL_ACTIONS and any(a in self.planner.allowed and a not in tried for a in MODEL_ACTIONS):
+                    stale = 0                      # the other model action still gets its own turn
                 if stale >= cfg.budget.patience:
                     break
 

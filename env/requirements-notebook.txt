@@ -1,0 +1,5 @@
+# Offline reproduction (reproduce.ipynb and the harness analysis scripts). No model client is needed.
+stim==1.15.0
+numpy
+matplotlib
+jupyter

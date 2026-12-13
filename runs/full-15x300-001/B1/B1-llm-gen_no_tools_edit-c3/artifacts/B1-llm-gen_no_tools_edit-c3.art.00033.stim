@@ -1,0 +1,153 @@
+I could not derive and check a correct 5-qubit encoder by hand, so this circuit is unverified and the inner-code block encoding is probably wrong. The outer-code step is derived from the generators. The circuit applies a Hadamard on one pivot logical qubit per X-type outer row, then CNOTs from that pivot to the other blocks in the row. The pivots are blocks 0, 8, 10 and 14, each of which appears in only one X row.
+H 0
+CX 0 5
+CX 0 10
+CX 0 15
+CX 0 20
+CX 0 25
+CX 0 30
+CX 0 35
+H 40
+CX 40 5
+CX 40 10
+CX 40 20
+CX 40 25
+CX 40 45
+CX 40 55
+CX 40 60
+H 50
+CX 50 10
+CX 50 15
+CX 50 25
+CX 50 30
+CX 50 45
+CX 50 55
+CX 50 65
+H 70
+CX 70 20
+CX 70 25
+CX 70 30
+CX 70 35
+CX 70 55
+CX 70 60
+CX 70 65
+H 1
+H 2
+H 3
+H 4
+CX 1 0
+CX 2 0
+CX 3 0
+CX 4 0
+H 6
+H 7
+H 8
+H 9
+CX 6 5
+CX 7 5
+CX 8 5
+CX 9 5
+H 11
+H 12
+H 13
+H 14
+CX 11 10
+CX 12 10
+CX 13 10
+CX 14 10
+H 16
+H 17
+H 18
+H 19
+CX 16 15
+CX 17 15
+CX 18 15
+CX 19 15
+H 21
+H 22
+H 23
+H 24
+CX 21 20
+CX 22 20
+CX 23 20
+CX 24 20
+H 26
+H 27
+H 28
+H 29
+CX 26 25
+CX 27 25
+CX 28 25
+CX 29 25
+H 31
+H 32
+H 33
+H 34
+CX 31 30
+CX 32 30
+CX 33 30
+CX 34 30
+H 36
+H 37
+H 38
+H 39
+CX 36 35
+CX 37 35
+CX 38 35
+CX 39 35
+H 41
+H 42
+H 43
+H 44
+CX 41 40
+CX 42 40
+CX 43 40
+CX 44 40
+H 46
+H 47
+H 48
+H 49
+CX 46 45
+CX 47 45
+CX 48 45
+CX 49 45
+H 51
+H 52
+H 53
+H 54
+CX 51 50
+CX 52 50
+CX 53 50
+CX 54 50
+H 56
+H 57
+H 58
+H 59
+CX 56 55
+CX 57 55
+CX 58 55
+CX 59 55
+H 61
+H 62
+H 63
+H 64
+CX 61 60
+CX 62 60
+CX 63 60
+CX 64 60
+H 66
+H 67
+H 68
+H 69
+CX 66 65
+CX 67 65
+CX 68 65
+CX 69 65
+H 71
+H 72
+H 73
+H 74
+CX 71 70
+CX 72 70
+CX 73 70
+CX 74 70

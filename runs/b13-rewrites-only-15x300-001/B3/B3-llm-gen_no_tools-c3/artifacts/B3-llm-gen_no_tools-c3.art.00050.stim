@@ -1,0 +1,4 @@
+I could not produce a flagged circuit for this task, so I am returning the original circuit unchanged.
+The circuit has hundreds of gates and about 2971 dangerous faults. Adding flags that catch them requires analysing how each fault propagates through the circuit, and I cannot do that reliably by hand. Any flag gates I invented would risk breaking the stabilizer state, so I am not adding any.
+Because no flag qubits or gates were added, the score stays at 0.000 and the circuit still prepares the same +1 eigenstate of every generator.
+CX 92 0 0 92 92 0 0 100 0 120

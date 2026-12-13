@@ -1,0 +1,30 @@
+{
+    "metadata": {
+        "benchmarks_path": "<repo>/runs/baseline-001/B3/_Square_Octagon_Color_Code_d_3_____Square_Octagon_Color_Code_d_3_/input.jsonl",
+        "prompt_path": "<repo>/runs/baseline-001/worker-B3-2/repo/B3/prompts/default_prompt.txt",
+        "model": "claude-sonnet-5-5",
+        "harness": "anthropic",
+        "attempts": 1,
+        "timeout": 300,
+        "started_at": "2026-11-01T15:22:38.966864",
+        "finished_at": "2026-11-01T15:23:09.692415"
+    },
+    "results": [
+        {
+            "code_name": "(Square Octagon Color Code d=3) * (Square Octagon Color Code d=3)",
+            "original_score": 0.0,
+            "start_time": "2026-11-01T15:22:58.692669",
+            "end_time": "2026-11-01T15:23:09.692203",
+            "runtime_seconds": 10.999534,
+            "best_output": {
+                "circuit": null,
+                "ft_score": null,
+                "ft_check": null,
+                "all_stabilized": null,
+                "stabilizer_details": null,
+                "ALL TRUE": null
+            },
+            "generated_circuits": []
+        }
+    ]
+}

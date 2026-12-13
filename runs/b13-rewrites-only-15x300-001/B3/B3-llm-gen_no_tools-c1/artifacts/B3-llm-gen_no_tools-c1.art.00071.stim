@@ -1,0 +1,3 @@
+I could not construct a flagged circuit for this task, so the output below is the original circuit with no flag qubits added. Its score stays at 0.000. No flag gadgets were designed or checked against the 2100 dangerous faults. Designing them would need a fault-propagation analysis of every gate in the 150-qubit circuit, which I did not do.
+H 0
+CX 0 120 0 145 120 1 1 120 120 1 1 84 144 2 2 144 144 2

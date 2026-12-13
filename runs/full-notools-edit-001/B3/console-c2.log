@@ -1,0 +1,35 @@
+Traceback (most recent call last):
+  File "<repo>/harness/llm_pilot.py", line 60, in <module>
+    main()
+  File "<repo>/harness/llm_pilot.py", line 54, in main
+    results = run(cfg, out, allow_live=True, approval_ref=str((out / "APPROVAL.md").relative_to(REPO)))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/iris_qec/pipeline.py", line 228, in run
+    results.append(TaskRun(task, cfg, llm, km, rec).run())
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/iris_qec/pipeline.py", line 124, in run
+    cands = self.executor.run(action, self.best[1] if self.best else None, diag, summary)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/iris_qec/executor.py", line 73, in run
+    return handler(action, best_text, diagnostics, summary)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/iris_qec/executor.py", line 178, in _llm_propose
+    text = _strip_fences(self.llm.complete(SYSTEM, prompt, purpose="propose").text)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/iris_qec/llm.py", line 124, in complete
+    msg, request_id = self._call(kw)
+                      ^^^^^^^^^^^^^^
+  File "<repo>/iris_qec/llm.py", line 108, in _call
+    with self.client.messages.stream(**kw) as stream:      # long outputs stream to avoid HTTP timeouts
+  File "<repo>/env/venv-dev/lib/python3.12/site-packages/anthropic/lib/streaming/_messages.py", line 185, in __enter__
+    raw_stream = self.__api_request()
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/env/venv-dev/lib/python3.12/site-packages/anthropic/_base_client.py", line 1679, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/env/venv-dev/lib/python3.12/site-packages/anthropic/_base_client.py", line 1230, in request
+    return self._request(cast_to, options, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/env/venv-dev/lib/python3.12/site-packages/anthropic/_base_client.py", line 1333, in _request
+    raise self._make_status_error_from_response(response) from None
+anthropic.InternalServerError: credential validation failed

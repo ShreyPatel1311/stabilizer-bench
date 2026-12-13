@@ -1,0 +1,16 @@
+Goal: a state stabilized by XXXX and ZZZZ, using fewer than 5 two-qubit gates.
+The original circuit gives:
+- H 0 gives X0.
+- CX 0 1, CX 0 2, CX 0 3 give XXXX and Z0Z1, Z0Z2, Z0Z3.
+- CX 2 1 and CX 3 1 then fold the parities into qubit 1.
+Stabilizers of the final state need only include XXXX and ZZZZ, so the state is not unique. Two generators on 4 qubits leave a 4-dimensional stabilizer space, and any state in it works.
+Try a 3-gate construction. Start with H 0 and H 1 so qubits 0 and 1 hold X0 and X1. Apply CX 0 2 and CX 1 3.
+- Stabilizers: X0X2, X1X3, Z0Z2, Z1Z3.
+- This is two Bell pairs, (0,2) and (1,3), and it uses 2 CX gates.
+- XXXX = (X0X2)(X1X3) is satisfied.
+- ZZZZ = (Z0Z2)(Z1Z3) is satisfied.
+So 2 two-qubit gates suffice.
+Can it be done with fewer? With 1 CX, H 0 and CX 0 1 give a Bell pair on qubits 0,1 while qubits 2,3 stay in |0>. Then ZZZZ = (Z0Z1)(Z2Z3) with Z2Z3 = +1 holds. XXXX would need X2X3, but |00> is not an X2X3 eigenstate, so this fails. Two gates is therefore the minimum.
+Circuit with depth 2 (H layer, then two parallel CX): H 0 1, then CX 0 2 and CX 1 3.
+H 0 1
+CX 0 2 1 3

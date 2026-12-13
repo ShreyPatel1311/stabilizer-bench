@@ -1,0 +1,11 @@
+Goal: a state stabilized by XXXX and ZZZZ on qubits 0..3, starting from |0000>.
+ZZZZ is already +1 on |0000>. To get XXXX, put qubit 0 in |+> and copy it with CNOTs:
+H 0
+CX 0 1
+CX 0 2
+CX 0 3
+This produces the GHZ state (|0000>+|1111>)/√2, which is stabilized by XXXX (+1) and ZZZZ (+1). It is a valid +1 eigenstate of both generators.
+H 0
+CX 0 1
+CX 0 2
+CX 0 3

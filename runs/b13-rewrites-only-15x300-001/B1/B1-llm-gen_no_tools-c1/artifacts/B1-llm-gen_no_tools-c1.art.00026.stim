@@ -1,0 +1,12 @@
+Goal: a state stabilized by XXXX and ZZZZ on qubits 0..3, starting from |0000>.
+ZZZZ is already +1 on |0000>. To make XXXX +1, put qubit 0 in |+> and use CNOTs to spread it:
+H 0
+CX 0 1
+CX 0 2
+CX 0 3
+This gives the GHZ state (|0000>+|1111>)/√2.
+Check XXXX: X^⊗4 maps |0000> to |1111> and |1111> to |0000>, so the state is +1. Check ZZZZ: both 0000 and 1111 have even parity, so ZZZZ gives +1. Both generators are satisfied.
+H 0
+CX 0 1
+CX 0 2
+CX 0 3

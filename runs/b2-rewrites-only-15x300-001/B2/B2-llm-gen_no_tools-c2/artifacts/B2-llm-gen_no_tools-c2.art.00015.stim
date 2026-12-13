@@ -1,0 +1,12 @@
+We need a state stabilized by XXXXXX and ZZZZZZ, using fewer than 9 two-qubit gates.
+The 6-qubit state needs 2 stabilizer generators and is otherwise free, so we can pick any state in the code space. The simplest choice is a GHZ-like state, which needs only 5 CX gates. GHZ has stabilizers ZZ on adjacent pairs and XXXXXX. ZZZZZZ is the product of the ZZ pairs (Z0Z1·Z2Z3·Z4Z5), so it is included.
+Circuit: H 0, then CX 0 1, CX 0 2, ... CX 0 5. This is 5 CX gates with depth 6. A shallower option is a tree: CX 0 1, then CX 0 2 and CX 1 3, then CX 0 4 and CX 1 5, which gives depth 1+1+1+1 (H) = 4. The tree CNOT layout:
+- H 0
+- CX 0 1 (GHZ on 0,1)
+- CX 0 2, CX 1 3 (4 qubits)
+- CX 0 4, CX 1 5 (6 qubits)
+Each CX copies the Z-basis value onto a new qubit, so the result is (|000000>+|111111>)/√2. This is stabilized by XXXXXX and ZZZZZZ, and the count is 5 two-qubit gates with depth 4.
+Could fewer gates work? Any state with both stabilizers could be a product of smaller states, for example two 3-qubit GHZ states, which would need 4 CX gates, but the generators must be +1 on the product. Check this: GHZ3 ⊗ GHZ3 has X^3⊗X^3 = XXXXXX with +1, and Z-parity: Z^3 on GHZ3 is not a stabilizer, since the state is a superposition of 000 and 111 with Z^3 eigenvalues +1 and −1. So ZZZZZZ would have eigenvalue −1 on the cross terms, which fails. A Bell pair on 2 qubits has ZZ=+1 and XX=+1, so three Bell pairs use 3 CX gates. XXXXXX = (XX)(XX)(XX) = +1 and ZZZZZZ = +1. That works.
+Bell pairs: H 0, CX 0 1; H 2, CX 2 3; H 4, CX 4 5. This has 3 two-qubit gates and depth 2.
+H 0 2 4
+CX 0 1 2 3 4 5

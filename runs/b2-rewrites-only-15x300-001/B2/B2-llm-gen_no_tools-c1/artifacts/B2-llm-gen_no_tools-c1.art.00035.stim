@@ -1,0 +1,14 @@
+We need a state stabilized by XXXX and ZZZZ, using fewer than 5 two-qubit gates.
+Check the current circuit: H 0 gives X0. CX 0 1, 0 2, 0 3 give the GHZ state with stabilizers XXXX, ZZII, IZZI, IIZZ. Then CX 2 1 and CX 3 1 change the Z stabilizers, but the state still satisfies ZZZZ and XXXX. The Z stabilizers become products of Z's, and the state is any common +1 eigenstate.
+Target: a state with XXXX and ZZZZ, plus two more stabilizers of our choice. A 3-gate construction is possible:
+- H 0, H 2.
+- CX 0 1 gives X0X1 and Z0Z1.
+- CX 2 3 gives X2X3 and Z2Z3.
+- The stabilizers are XXII, ZZII, IIXX, IIZZ. These contain XXXX (the product of XXII and IIXX) and ZZZZ (the product of ZZII and IIZZ).
+That uses only 2 two-qubit gates, at depth 2 for the CX layer plus the H layer. Check the details:
+- H 0 gives X on qubit 0, and CX 0 1 gives the Bell state with XX and ZZ.
+- H 2 followed by CX 2 3 gives the Bell state with XX and ZZ on qubits 2 and 3.
+Both stabilizers are satisfied, so this works with 2 two-qubit gates.
+Could 1 gate work? One CX can entangle only one pair, so qubits 2 and 3 would stay in product states. XXXX would then require X-type stabilizers on every qubit, which is impossible for a product state with ZZZZ. So 2 is the minimum.
+H 0 2
+CX 0 1 2 3

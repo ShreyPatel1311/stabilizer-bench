@@ -1,0 +1,2 @@
+I could not construct a valid circuit with fewer than 852 two-qubit gates for this code, so I am not submitting one. Any circuit I wrote out would be a guess, and my previous attempt already failed verification: it preserved only 37 of 90 generators with 4 two-qubit gates.
+A real answer needs a full stabilizer-tableau synthesis. I would row-reduce the 90 generators, then build the circuit with a standard graph-state or Gaussian-elimination method. I cannot run that computation reliably in this reply.

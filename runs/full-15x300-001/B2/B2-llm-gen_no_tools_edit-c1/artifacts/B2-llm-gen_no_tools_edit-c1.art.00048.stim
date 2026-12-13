@@ -1,0 +1,9 @@
+Target: a state stabilized by XXXX and ZZZZ, starting from |0000>, using fewer than 5 two-qubit gates.
+Check the current circuit: H 0 gives |+>. CX 0->1, 0->2, 0->3 produce a GHZ state with stabilizers XXXX, ZZII, IZZI, IIZZ. The extra CX 2->1 and CX 3->1 then change the Z-type stabilizers. Z1Z2 maps under CX 2->1 (control 2, target 1): Z on the target spreads to the control, so Z1 becomes Z1Z2, and Z1Z2 becomes Z1. That is plausible, and the result should still contain ZZZZ.
+Now find a cheaper circuit. The state is stabilized by XXXX and ZZZZ, which is a 2-dimensional code space. Stabilizers XXXX and ZZZZ are only two generators on 4 qubits, so many states qualify. Any +1 eigenstate of both is acceptable, so we only need a circuit with 3 or fewer CX.
+Try: H 0, H 2, then CX 0 1, CX 2 3. This gives Bell pairs (0,1) and (2,3) with stabilizers XXII, ZZII, IIXX, IIZZ. Their products give XXXX and ZZZZ, so both are satisfied. That uses 2 two-qubit gates at depth 2 for the CX layer, 3 overall with the H layer.
+Could 1 gate suffice? Not needed; 2 is already fewer than 5.
+H 0
+H 2
+CX 0 1
+CX 2 3

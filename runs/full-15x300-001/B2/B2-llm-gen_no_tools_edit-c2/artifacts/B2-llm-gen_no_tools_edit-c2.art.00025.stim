@@ -1,0 +1,16 @@
+The target is a state stabilized by XXXXXX and ZZZZZZ, so I need a circuit with fewer than 9 two-qubit gates.
+The current circuit makes a GHZ state with 5 CX gates from qubit 0. It then applies 4 more CX gates onto qubit 1, which adds the stabilizer ZZZZZZ-like structure. A GHZ state on 6 qubits is stabilized by XXXXXX and by Z_iZ_j pairs. Its stabilizer group has 6 generators, so it is fully determined. The listed generators are only 2, so many states qualify.
+A cheaper state: I need a +1 eigenstate of XXXXXX and ZZZZZZ. These commute because 6 is even.
+Construction with 2-qubit gates:
+- Start with H on qubit 0, then CX 0→1 to make a Bell pair. That gives XX and ZZ on qubits 0,1.
+- Repeat for pairs (2,3) and (4,5). That gives XX and ZZ on each pair, with 3 CX in total.
+- The product of the three XX terms is XXXXXX, and the product of the three ZZ terms is ZZZZZZ. Both generators are satisfied.
+This uses 3 two-qubit gates at depth 2 (H, then CX).
+H 0
+H 2
+H 4
+CX 0 1 2 3 4 5
+Fewer gates is possible still. For example, use qubit 0 in |+> with CX to spread X, and then fix Z parity. Z parity of |0>^6 is already +1, so ZZZZZZ holds initially. For XXXXXX, I need X-type stabilizer support on all 6 qubits.
+Using 2 H gates plus a CX per pair is not needed with fewer than 3 CX. Try: H on 0, 2, 4 and CX 0→1, 2→3, 4→5 gives 3 CX. Alternatively, start with |+> states on 0, 2, 4 and use CX gates to make XXXXXX with 3 CX. A lower count would need the X-support to spread across 6 qubits, and each CX can add at most one qubit to the support, so 5 CX would be needed that way. The Bell-pair approach reaches support through three independent pairs, so 3 is good.
+H 0 2 4
+CX 0 1 2 3 4 5

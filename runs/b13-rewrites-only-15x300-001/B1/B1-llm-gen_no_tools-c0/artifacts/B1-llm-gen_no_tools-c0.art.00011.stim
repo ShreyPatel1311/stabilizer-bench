@@ -1,0 +1,12 @@
+Goal: a state stabilized by XXXX and ZZZZ on qubits 0..3, starting from |0000>.
+Start with ZZZZ. The state |0000> already has ZZZZ = +1, so it only remains to prepare XXXX = +1 while preserving ZZZZ.
+Apply H on qubit 0, then CX 0 1, CX 0 2, CX 0 3. This gives the GHZ state (|0000>+|1111>)/√2. XXXX = +1 holds, because XXXX swaps |0000> and |1111>. ZZZZ is +1 on both terms, since each has an even number of ones.
+Circuit:
+H 0
+CX 0 1
+CX 0 2
+CX 0 3
+H 0
+CX 0 1
+CX 0 2
+CX 0 3

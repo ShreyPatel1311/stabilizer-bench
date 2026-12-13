@@ -1,0 +1,3 @@
+I could not derive a full preparation circuit for these 132 generators, so this circuit is only a partial attempt. It leaves the state as |0...0>, which should satisfy the 66 Z-type generators but not the X-type ones. That matches the previous best candidate, which preserved 66 of 132 generators.
+I did not work out the structure of the X-type generators well enough to add the entangling gates they need. I have not simulated this circuit.
+I 0

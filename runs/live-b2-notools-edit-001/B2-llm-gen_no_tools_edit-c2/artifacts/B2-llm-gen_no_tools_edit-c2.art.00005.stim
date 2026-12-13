@@ -1,0 +1,13 @@
+Goal: a state stabilized by XXXXXX and ZZZZZZ. Any such state works, with fewer than 9 two-qubit gates.
+Try a GHZ-like construction: H 0, then CX 0→1, 0→2, ... 0→5 gives GHZ with stabilizers XXXXXX and ZiZj. This uses 5 CX gates, and ZZZZZZ is the product of the ZZ pairs (the number of Z's is even), so it is satisfied. XXXXXX is satisfied too.
+Depth can be reduced with a tree: H 0; CX 0 1; CX 0 2, CX 1 3; CX 2 4... That is still 5 CX gates at a lower depth.
+- Layer 1: H 0
+- Layer 2: CX 0 3
+- Layer 3: CX 0 1, CX 3 4
+- Layer 4: CX 1 2, CX 4 5
+Check: after H 0 and CX 0 3, qubits 0 and 3 are a Bell pair. CX 0 1 gives 0, 1, 3 GHZ, and CX 3 4 adds 4. Then CX 1 2 adds 2 and CX 4 5 adds 5. All six are GHZ. The depth is 4.
+Fewer than 5 CX gates is impossible, since a 6-qubit state with XXXXXX and ZZZZZZ needs only... a connected entangled structure would need at least 5 gates for GHZ, but this state is not necessarily GHZ. Only two generators are required, so the state is not fully specified. A state stabilized by just those two is allowed, with 4 free stabilizers chosen by us.
+Try fewer gates: pair up qubits as Bell pairs with 3 CX gates, so each pair has XX and ZZ. Then XXXXXX is the product of the three XX stabilizers, and ZZZZZZ is the product of the three ZZ stabilizers. This is a valid +1 eigenstate with 3 CX gates at depth 2 (H on 0, 2, 4, then CX 0 1, 2 3, 4 5).
+Could 2 do? Using H and CX only, with 2 two-qubit gates, at least two qubits would remain unentangled product states, e.g. |0>. A qubit left in |0> would have X acting on it giving a non-eigenstate, so that fails. With 3 gates, all six qubits are covered. So 3 is the minimum.
+H 0 2 4
+CX 0 1 2 3 4 5

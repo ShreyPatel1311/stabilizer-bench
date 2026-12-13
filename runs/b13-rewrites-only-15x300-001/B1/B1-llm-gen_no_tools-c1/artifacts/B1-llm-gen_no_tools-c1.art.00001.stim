@@ -1,0 +1,28 @@
+This is the Steane code: the X generators are XXIIXXI, XIXIXIX, IIIXXXX, and the Z generators have the same supports. The task is to prepare the logical |0> state, which is a +1 eigenstate of all six generators (the logical Z is not required).
+Check commutation: XXIIXXI and ZZIIZZI overlap on 4 positions, which is even. The others also overlap evenly, so the generators commute.
+Label the qubits 0..6 and the supports with 1-indexed positions:
+- g1 = positions 1,2,5,6 → qubits 0,1,4,5
+- g2 = positions 1,3,5,7 → qubits 0,2,4,6
+- g3 = positions 4,5,6,7 → qubits 3,4,5,6
+The state is the uniform superposition over the codewords of the classical Hamming code's dual, which is spanned by these three vectors. Each generator needs a pivot qubit that appears in no other generator: qubit 1 is only in g1, qubit 2 only in g2, and qubit 3 only in g3.
+Construction:
+- Apply H to the pivots 1, 2, 3.
+- Pivot 1 (g1) CNOTs to qubits 0, 4, 5.
+- Pivot 2 (g2) CNOTs to qubits 0, 4, 6.
+- Pivot 3 (g3) CNOTs to qubits 4, 5, 6.
+Check the result: with the pivots in |+>, the state is the sum over a,b,c of |a,b,c> on qubits 1,2,3, with the other qubits determined by the parities.
+- q0 = a⊕b
+- q4 = a⊕b⊕c
+- q5 = a⊕c
+- q6 = b⊕c
+The codeword is therefore a·g1 + b·g2 + c·g3, where g1 = {0,1,4,5}, g2 = {0,2,4,6}, g3 = {3,4,5,6}. Qubit 1 gets a, qubit 2 gets b, and qubit 3 gets c, which matches the pivots. This is a superposition of the X-generator span, so it is stabilized by the X generators. All codewords have even overlap with the Z-type checks, so the Z generators are satisfied as well.
+H 1 2 3
+CX 1 0
+CX 1 4
+CX 1 5
+CX 2 0
+CX 2 4
+CX 2 6
+CX 3 4
+CX 3 5
+CX 3 6

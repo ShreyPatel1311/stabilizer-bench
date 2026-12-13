@@ -1,0 +1,10 @@
+Goal: a state stabilized by XXXX and ZZZZ on qubits 0..3, starting from |0000>.
+ZZZZ is already +1 on |0000>. XXXX needs to be established with a GHZ-like construction: H on qubit 0 gives |+>, and CNOTs from 0 to 1, 2, 3 give (|0000>+|1111>)/√2.
+Checking the stabilizers of this state:
+- ZZZZ: both |0000> and |1111> have an even number of 1s, so the eigenvalue is +1.
+- XXXX: it maps |0000> to |1111> and back, so the state is a +1 eigenstate.
+Circuit:
+H 0
+CX 0 1
+CX 0 2
+CX 0 3

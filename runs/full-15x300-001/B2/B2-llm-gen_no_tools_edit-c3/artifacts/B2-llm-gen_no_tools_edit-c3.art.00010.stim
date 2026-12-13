@@ -1,0 +1,16 @@
+The state must be stabilized by XXXXXX and ZZZZZZ, starting from |0...0>.
+Plan: the state needs +1 eigenvalue for both generators. A GHZ-like state is not required, so I looked for a cheaper construction.
+Work with a 6-qubit state stabilized by ZZZZZZ and XXXXXX. A fan-out from a single qubit uses 5 CX gates, which gives the GHZ state with ZZ on every pair. That state has XXXXXX and ZZZZZZ (even weight), so it works at 5 CX gates.
+GHZ circuit: H 0, then CX 0 1, CX 0 2, CX 0 3, CX 0 4, CX 0 5. Its stabilizers are XXXXXX and Z_iZ_j, so ZZZZZZ is included. This uses 5 two-qubit gates, but its depth is 6 (1 H plus 5 CX in sequence).
+A shallower option is a tree:
+H 0, CX 0 1, then CX 0 2 and CX 1 3 in parallel, then CX 2 4 and CX 3 5 would also be in parallel. This has 5 CX gates at depth 1+1+1+1 = 4 for the H plus 3 CX layers. Check the layers:
+- Layer 1: H 0.
+- Layer 2: CX 0 1.
+- Layer 3: CX 0 2, CX 1 3.
+- Layer 4: CX 2 4, CX 3 5.
+That is correct: qubits 0,1,2,3,4,5 each get a copy of the Z value. The depth is 4 with 5 CX gates.
+Could fewer than 5 two-qubit gates work? Each of the 6 qubits must be entangled with the others, and the state requires a connected entanglement structure, so at least 5 gates are needed. 5 is optimal.
+H 0
+CX 0 1
+CX 0 2 1 3
+CX 2 4 3 5

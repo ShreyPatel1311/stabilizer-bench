@@ -1,0 +1,67 @@
+{
+ "note": "B1 codes whose 300 s window overlapped a laptop suspend; rerun with the same settings, the rerun replaces them",
+ "suspends": [
+  [
+   "2026-11-13T22:47:59.471179+00:00",
+   "2026-11-14T01:55:53.765654+00:00"
+  ],
+  [
+   "2026-11-14T02:14:10.422138+00:00",
+   "2026-11-14T02:16:01.733528+00:00"
+  ],
+  [
+   "2026-11-14T03:01:38.519385+00:00",
+   "2026-11-14T11:33:26.931684+00:00"
+  ]
+ ],
+ "codes": [
+  {
+   "code_name": "(4-Qubit Detector Code) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Golay) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=3) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hypercube Code l=2) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=2) * (Rotated Surface Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=3) * (Square Octagon Color Code d=7)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=4) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Shor) * (Square Octagon Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=3) * (Rotated Surface Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=5) * (Shor)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Steane) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Tetrahedral) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  }
+ ]
+}

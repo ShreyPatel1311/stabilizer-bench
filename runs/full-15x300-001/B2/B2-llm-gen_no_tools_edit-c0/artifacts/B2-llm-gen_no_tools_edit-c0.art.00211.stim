@@ -1,0 +1,2 @@
+I could not produce a valid circuit for this task, so I am not giving one. The generator list covers 161 qubits and I could not derive a correct state-preparation circuit for it by hand.
+My previous proposal preserved only 78 of 160 generators, so it was rejected. Writing out a new circuit without working out the stabilizer structure would most likely fail the verifier again. I would rather say that than hand over another circuit that fails.

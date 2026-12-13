@@ -1,0 +1,28 @@
+26 codes to run
+B2 (Rotated Surface Code d=3) * (Square Octagon Color Code d=3): exit 0
+B2 (Iceberg Code m=4) * (Rotated Surface Code d=3): exit 0
+B2 (Rotated Surface Code d=3) * (Shor): exit 0
+B2 (Hypercube Code l=1) * (Hex Color Code d=3): exit 0
+B2 (Iceberg Code m=3) * (Rotated Surface Code d=3): exit 0
+B2 (Hex Color Code d=3) * (Hex Color Code d=5): exit 0
+B2 (Iceberg Code m=3) * (Square Octagon Color Code d=5): exit 0
+B2 (Carbon) * (Square Octagon Color Code d=3): exit 0
+B2 (Square Octagon Color Code d=5) * (Rotated Surface Code d=3): exit 0
+B2 (Carbon) * (Steane): exit 0
+B2 (Iceberg Code m=3) * (Tetrahedral): exit 0
+B2 (Hamming) * (Steane): exit 0
+B2 (Square Octagon Color Code d=3) * (Tetrahedral): exit 0
+B2 (Iceberg Code m=3) * (Rotated Surface Code d=5): exit 0
+B2 (Tetrahedral) * (Perfect 5-Qubit Code): exit 0
+B2 (Iceberg Code m=2) * (Square Octagon Color Code d=7): exit 0
+B2 (Hex Color Code d=3) * (Golay): exit 0
+B2 (Iceberg Code m=4) * (Tetrahedral): exit 0
+B2 (Hex Color Code d=5) * (Steane): exit 0
+B2 (Rotated Surface Code d=5) * (Hex Color Code d=3): exit 0
+B2 (Perfect 5-Qubit Code) * (Hex Color Code d=7): exit 0
+B2 (4-Qubit Detector Code) * (Hex Color Code d=7): exit 0
+B2 (Steane) * (Golay): exit 0
+B2 (Iceberg Code m=4) * (Golay): exit 0
+B2 (Rotated Surface Code d=5) * (Square Octagon Color Code d=3): exit 0
+B2 (Golay) * (Hex Color Code d=3): exit 0
+spend: {"spent": 11.743420000000006, "reserved": 0.3407066666666658}

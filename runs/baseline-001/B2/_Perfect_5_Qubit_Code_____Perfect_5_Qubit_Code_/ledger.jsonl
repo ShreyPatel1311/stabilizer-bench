@@ -1,0 +1,1 @@
+{"request": 1, "event": "response", "model": "claude-sonnet-5-5", "returned_model": "claude-sonnet-5-5", "max_tokens_sent": 16000, "input_tokens": 5512, "output_tokens": 16000, "cache_read_input_tokens": 0, "stop_reason": "max_tokens", "content_types": ["thinking"], "latency_s": 125.329, "mock": false}

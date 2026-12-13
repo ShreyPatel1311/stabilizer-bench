@@ -5,11 +5,11 @@ import re
 from dataclasses import dataclass, field
 
 from . import classical, flags
-from .benchmark import Task
+from .benchmark import Task, compute_metrics
 from .circuits import (Op, is_unitary, normalize_text, peephole, relabel, same_unitary, split_segments, to_ops,
                        to_text, two_qubit_count, unrelabel)
 from .llm import BudgetExceeded, LLMClient
-from .prompts import PROPOSE_B1, REWRITE_SEGMENT, SYSTEM
+from .prompts import EDIT_B1, EDIT_B2, EDIT_B3, PROPOSE_B1, PROPOSE_B2, PROPOSE_B3, REWRITE_SEGMENT, SYSTEM
 
 
 @dataclass
@@ -18,6 +18,41 @@ class Candidate:
     text: str
     derivation: str                 # matches pipeline_artifact.lineage.derivation
     info: dict = field(default_factory=dict)
+
+
+def apply_edits(ops: list[Op], reply: str) -> list[Op] | None:
+    """Apply {"edits": [...]} from the model to a one-gate-per-line op list. Line numbers refer to the original listing.
+    Returns None if the reply is not usable JSON or names an unknown gate."""
+    import json
+    m = re.search(r"\{.*\}", reply, re.S)
+    try:
+        edits = json.loads(m.group(0))["edits"] if m else None
+    except (json.JSONDecodeError, KeyError, TypeError):
+        edits = None
+    if not isinstance(edits, list):
+        return None
+    delete: set[int] = set()
+    replace: dict[int, list[Op]] = {}
+    insert: dict[int, list[Op]] = {}
+    try:
+        for e in edits:
+            op = e.get("op")
+            if op == "delete":
+                delete |= {int(i) for i in e.get("lines", []) if 0 <= int(i) < len(ops)}
+            elif op == "replace" and 0 <= int(e["line"]) < len(ops):
+                replace[int(e["line"])] = to_ops("\n".join(e.get("with", [])))
+            elif op == "insert_after" and -1 <= int(e["line"]) < len(ops):
+                insert.setdefault(int(e["line"]), []).extend(to_ops("\n".join(e.get("gates", []))))
+    except Exception:
+        return None
+    out = list(insert.get(-1, []))
+    for i, o in enumerate(ops):
+        if i in replace:
+            out += replace[i]
+        elif i not in delete:
+            out.append(o)
+        out += insert.get(i, [])
+    return out
 
 
 def _strip_fences(text: str) -> str:
@@ -29,6 +64,7 @@ class Executor:
                  ablation_targeting: bool):
         self.task, self.llm, self.use_llm = task, llm, use_llm
         self.segment_count, self.max_flags, self.ablation_targeting = segment_count, max_flags, ablation_targeting
+        self.feedback = "none yet"      # verifier verdict on the last model-written circuit, set by the pipeline
 
     def run(self, action, best_text: str | None, diagnostics: dict, summary: str) -> list[Candidate]:
         handler = getattr(self, f"_{action.name}", None)
@@ -114,15 +150,67 @@ class Executor:
 
     # --- LLM generation (B1) ---------------------------------------------------------------
     def _llm_propose(self, action, best, diag, summary):
-        if not (self.use_llm and self.llm) or self.task.category != "B1":
-            return []
         t = self.task
-        prompt = PROPOSE_B1.format(n=t.n, n_minus_1=t.n - 1, generators=", ".join(t.generators), summary=summary)
+        if not (self.use_llm and self.llm):
+            return []
+        if t.category == "B1":
+            prompt = PROPOSE_B1.format(n=t.n, n_minus_1=t.n - 1, generators=", ".join(t.generators), summary=summary)
+        elif t.category == "B3":
+            if not best:
+                return []
+            from .analyst import dangerous_faults
+            df = diag.get("dangerous")
+            if df is None:
+                df = dangerous_faults(t, best)
+            k = 40
+            faults = "\n".join(f"{f['loc']}, {f['gate']}, q{f['qubit']}, {f['pauli']}, w{f['data_weight']}" for f in df[:k])
+            ft = diag.get("ft_score") or 0.0
+            prompt = PROPOSE_B3.format(n_minus_1=t.n - 1, n=t.n, d=t.distance, t=(t.distance - 1) // 2, ft=ft,
+                                       generators=", ".join(t.generators), k=min(k, len(df)), total=len(df),
+                                       faults=faults or "(none)", circuit=normalize_text(best), feedback=self.feedback)
+        else:
+            if not best:
+                return []
+            ops = to_ops(best)
+            prompt = PROPOSE_B2.format(n_minus_1=t.n - 1, n2q=two_qubit_count(ops), depth=compute_metrics(normalize_text(best)).as_dict()["depth"],
+                                       generators=", ".join(t.generators), circuit=normalize_text(best), feedback=self.feedback)
         try:
             text = _strip_fences(self.llm.complete(SYSTEM, prompt, purpose="propose").text)
         except BudgetExceeded:
             return []
         return [Candidate("llm_propose", normalize_text(text), "llm_generation")]
+
+    # --- model-proposed gate edits (B2) ---------------------------------------------------
+    def _llm_edit(self, action, best, diag, summary):
+        t = self.task
+        if not (self.use_llm and self.llm) or not best:
+            return []
+        ops = to_ops(best)
+        listing = "".join(f"{i}: {name} {' '.join(map(str, qs))}\n" for i, (name, qs) in enumerate(ops))
+        if t.category == "B1":
+            prompt = EDIT_B1.format(n_minus_1=t.n - 1, n=t.n, failing=", ".join(diag.get("failing") or []) or "(see feedback)",
+                                    generators=", ".join(t.generators), listing=listing, feedback=self.feedback)
+        elif t.category == "B2":
+            prompt = EDIT_B2.format(n_minus_1=t.n - 1, n2q=two_qubit_count(ops), depth=compute_metrics(normalize_text(best)).as_dict()["depth"],
+                                    generators=", ".join(t.generators), listing=listing, feedback=self.feedback)
+        else:
+            from .analyst import dangerous_faults
+            df = diag.get("dangerous")
+            if df is None:
+                df = dangerous_faults(t, best)
+            k = 40
+            faults = "\n".join(f"{f['loc']}, {f['gate']}, q{f['qubit']}, {f['pauli']}, w{f['data_weight']}" for f in df[:k])
+            prompt = EDIT_B3.format(n_minus_1=t.n - 1, n=t.n, d=t.distance, t=(t.distance - 1) // 2, ft=diag.get("ft_score") or 0.0,
+                                    generators=", ".join(t.generators), k=min(k, len(df)), total=len(df),
+                                    faults=faults or "(none)", listing=listing, feedback=self.feedback)
+        try:
+            text = self.llm.complete(SYSTEM, prompt, purpose="edit").text
+        except BudgetExceeded:
+            return []
+        edited = apply_edits(ops, text)
+        if edited is None:
+            return [Candidate("llm_edit_unparsable", "", "llm_edit", {"raw": text[:300]})]
+        return [Candidate("llm_edit", to_text(edited), "llm_edit")]
 
     # --- B3 flag planner -------------------------------------------------------------------
     def _add_flags(self, action, best, diag, summary):

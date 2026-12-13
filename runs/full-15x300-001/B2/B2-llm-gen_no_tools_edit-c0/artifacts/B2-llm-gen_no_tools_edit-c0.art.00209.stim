@@ -1,0 +1,4 @@
+I could not produce a valid circuit for this task, so I am not giving one. A circuit written without actually working out the stabilizer state would almost certainly fail verification again.
+My previous proposal preserved only 79 of the 160 generators. Writing the same kind of guess again would repeat that failure.
+A valid answer needs a real synthesis. I would have to row-reduce the 160 generators, then build a Clifford encoding circuit from the reduced tableau. That is a large computation I cannot do reliably here without running code.
+The generators have a recognisable structure: blocks of X-type and Z-type checks on 7-qubit and 4-qubit patterns that repeat. A circuit that exploits this repetition could plausibly come in well under 1376 two-qubit gates. I have not derived one.

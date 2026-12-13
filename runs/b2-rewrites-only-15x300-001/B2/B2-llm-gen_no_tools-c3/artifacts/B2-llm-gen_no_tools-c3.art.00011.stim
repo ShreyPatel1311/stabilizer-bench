@@ -1,0 +1,7 @@
+H 0
+CX 0 1 0 2 0 3 0 4 0 5
+Wait, that is a GHZ state with ZZ stabilizers between neighbors, but XXXXXX and ZZZZZZ must both be +1. The GHZ state is stabilized by XXXXXX, and ZZZZZZ is a product of the ZZ pairs, so it is +1 as well. That uses 5 two-qubit gates, which is fewer than 9.
+Could it be fewer? The generators XXXXXX and ZZZZZZ define a 4-dimensional stabilizer code space, so a state stabilized by both needs only a 2-qubit-gate-light preparation. A cheaper state: pairs of Bell states. Bell pairs (0,1), (2,3), (4,5) give XX and ZZ on each pair, so XXXXXX is the product of the three XX stabilizers and ZZZZZZ is the product of the three ZZ stabilizers. That needs only 3 CX gates at depth 2, so it is better than the 5-gate GHZ.
+Fewer than 3 is not possible: with 2 gates, at most 4 qubits become entangled and the others stay product states, so XXXXXX would fail on a qubit left in |0>.
+H 0 2 4
+CX 0 1 2 3 4 5

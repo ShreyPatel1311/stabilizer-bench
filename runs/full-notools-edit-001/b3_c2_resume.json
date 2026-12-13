@@ -1,0 +1,77 @@
+{
+ "note": "B3 chunk 2 codes left after the API 500 'credential validation failed' crash (2026-11-13)",
+ "codes": [
+  {
+   "code_name": "Hex Color Code d=7",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=4) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=3) * (Rotated Surface Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Hex Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Carbon) * (Rotated Surface Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Tetrahedral) * (Shor)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=5) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=5) * (Shor)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Iceberg Code m=4) * (Tetrahedral)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=3) * (Tetrahedral)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=5) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Shor) * (Tetrahedral)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=3) * (Tetrahedral)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Shor) * (Hex Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hypercube Code l=1) * (Golay)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Golay) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=3) * (Golay)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Hex Color Code d=7) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  }
+ ]
+}

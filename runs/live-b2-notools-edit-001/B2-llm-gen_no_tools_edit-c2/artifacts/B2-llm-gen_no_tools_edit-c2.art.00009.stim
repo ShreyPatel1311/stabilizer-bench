@@ -1,0 +1,17 @@
+The target is a state stabilized by XXXXXX and ZZZZZZ. Any state that satisfies both is acceptable, so I looked for a cheaper preparation.
+The current circuit makes a GHZ-like state on 6 qubits using 5 CX gates, and that state is stabilized by XXXXXX and ZZZZZZ.
+Fewer than 5 two-qubit gates is likely impossible if the state is fully connected. Only 2 generators are required, so the state can be less entangled. Consider a product of 3 Bell pairs:
+- Pairs (0,1), (2,3), (4,5) each have stabilizers XX and ZZ.
+- Then XXXXXX is the product of the three XX terms, and ZZZZZZ is the product of the three ZZ terms.
+- This costs 3 CX gates.
+Circuit: H 0, CX 0 1, H 2, CX 2 3, H 4, CX 4 5. The depth is 2 for the H and CX layers, which is fewer than 4.
+Going lower:
+- Two CX gates would leave at least two qubits unentangled. With 2 CX gates, the state could be a Bell pair plus a Bell pair plus 2 single-qubit states. The single-qubit states are stabilized by a single-qubit Pauli, which would need to satisfy XXXXXX, so those qubits would need X and Z stabilizers at once. That fails.
+- Alternatively, qubits 4 and 5 could be |+> and |0>, but then ZZZZZZ has an X-type qubit with no Z support, so it fails.
+So 3 CX gates it is. All H gates are in layer 1, then the CX gates are in layer 2, so the depth is 2.
+H 0
+H 2
+H 4
+CX 0 1
+CX 2 3
+CX 4 5

@@ -1,0 +1,7 @@
+Goal: a state stabilized by XXXX and ZZZZ on qubits 0..3, starting from |0000>.
+ZZZZ is already +1 on |0000>. To get XXXX, apply H on qubit 0 and then CNOT from 0 to 1, 2 and 3. This gives the GHZ state (|0000>+|1111>)/√2.
+Check: XXXX stabilizes the GHZ state, since it maps |0000> to |1111> and back. ZZZZ gives +1 on both |0000> and |1111>, because 4 is even. Both generators are satisfied.
+H 0
+CX 0 1
+CX 0 2
+CX 0 3

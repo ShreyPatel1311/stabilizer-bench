@@ -1,0 +1,30 @@
+{
+    "metadata": {
+        "benchmarks_path": "<repo>/runs/baseline-001/B3/_Iceberg_Code_m_4_____Steane_/input.jsonl",
+        "prompt_path": "<repo>/runs/baseline-001/worker-B3-0/repo/B3/prompts/default_prompt.txt",
+        "model": "claude-sonnet-5-5",
+        "harness": "anthropic",
+        "attempts": 1,
+        "timeout": 300,
+        "started_at": "2026-11-01T15:22:50.221080",
+        "finished_at": "2026-11-01T15:23:29.962084"
+    },
+    "results": [
+        {
+            "code_name": "(Iceberg Code m=4) * (Steane)",
+            "original_score": 0.0,
+            "start_time": "2026-11-01T15:23:29.586812",
+            "end_time": "2026-11-01T15:23:29.961927",
+            "runtime_seconds": 0.375115,
+            "best_output": {
+                "circuit": null,
+                "ft_score": null,
+                "ft_check": null,
+                "all_stabilized": null,
+                "stabilizer_details": null,
+                "ALL TRUE": null
+            },
+            "generated_circuits": []
+        }
+    ]
+}

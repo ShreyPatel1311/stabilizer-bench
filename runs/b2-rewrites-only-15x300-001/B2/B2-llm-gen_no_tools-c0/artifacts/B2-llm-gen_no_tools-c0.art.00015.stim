@@ -1,0 +1,12 @@
+H 0 1 2 3
+CX 0 4 1 5 2 6 3 7
+CX 0 5 1 4 2 7 3 6
+CX 0 6 1 7 2 4 3 5
+CX 0 7 1 6 2 5 3 4
+Wait, that is wrong; let me design properly.
+Target: stabilizer state with XXXXXXXX and ZZZZZZZZ (a 2-dimensional code space, so any state in it works, and only these two generators are required).
+Construction: H on qubit 0, then CX 0→1..7 gives GHZ with ZZ pairs and XXXXXXXX. Then ZZZZZZZZ is the product of the pair ZZ stabilizers, which is satisfied for 8 qubits (even). The GHZ needs 7 CX gates. Can we use fewer?
+Alternative: we need a state stabilized by XXXXXXXX and ZZZZZZZZ. Use 4 Bell-like pairs: each pair (2k, 2k+1) in a Bell state has XX and ZZ. The product of the XX over all pairs gives XXXXXXXX and the product of ZZ gives ZZZZZZZZ. That takes 4 CX gates in depth 1 for the CX plus 1 for H.
+Circuit: H on 0,2,4,6 and then CX 0 1, 2 3, 4 5, 6 7.
+H 0 2 4 6
+CX 0 1 2 3 4 5 6 7

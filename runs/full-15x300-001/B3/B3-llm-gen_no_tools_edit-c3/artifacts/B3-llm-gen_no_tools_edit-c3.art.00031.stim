@@ -1,0 +1,38 @@
+H 0
+CX 0 8
+CX 0 9
+CX 0 1
+CX 0 2
+CX 0 3
+CX 0 4
+CX 0 5
+CX 0 9
+CX 0 8
+CX 2 1
+CX 3 1
+CX 4 1
+CX 5 1
+CX 0 8
+CX 2 8
+H 6
+H 7
+CZ 6 0
+CZ 6 1
+CZ 6 2
+CZ 6 3
+CZ 6 4
+CZ 6 5
+CX 7 0
+CX 7 1
+CX 7 2
+CX 7 3
+CX 7 4
+CX 7 5
+CX 0 10
+CX 1 10
+CX 2 10
+CX 3 10
+CX 4 10
+CX 5 10
+H 6
+H 7

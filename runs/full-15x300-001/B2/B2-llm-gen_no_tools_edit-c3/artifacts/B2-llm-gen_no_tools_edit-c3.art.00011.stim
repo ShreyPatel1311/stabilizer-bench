@@ -1,0 +1,19 @@
+Goal: prepare a +1 eigenstate of XXXXXX and ZZZZZZ on 6 qubits, using fewer than 9 two-qubit gates.
+Stabilizers: XXXXXX and ZZZZZZ commute, since they overlap on 6 qubits, which is even. Any state stabilized by both works, so a 4-qubit-style GHZ-like state is not needed.
+Construction: the state has 2 independent generators, so 4 free qubits remain and the state is not unique. Start with H on qubit 0 and CX 0 to each of 1..5, giving a GHZ state with 5 CX. That state is stabilized by ZZ on pairs and XXXXXX. Its ZZZZZZ is the product of 3 pair ZZ stabilizers, so it is stabilized too. This uses 5 two-qubit gates, fewer than 9.
+Depth can be reduced further, but only the two-qubit gate count has to go down. A chain reaches depth 6, while a tree reaches lower depth:
+H 0
+CX 0 1
+CX 0 2
+CX 1 3
+CX 2 4
+CX 3 5
+Check: after H 0 and CX 0 1, the state is Bell on 0,1. CX 0 2 makes GHZ on 0,1,2. CX 1 3 adds 3, CX 2 4 adds 4, CX 3 5 adds 5. All six qubits form a GHZ state, which gives XXXXXX = +1 and ZZZZZZ = +1 (even number of qubits, parity of 0s and 1s each even in the branches 000000 and 111111). Gates: 5 CX, and the depth is H, then CX01, then CX02 together with CX13 (they use different qubits: 0,2 and 1,3), then CX24 together with CX35. That is depth 1+1+1+1 = 4 layers.
+CX 0 1
+CX 0 2 and CX 1 3 are parallel.
+CX 2 4 and CX 3 5 are parallel.
+Total depth is 4.
+H 0
+CX 0 1
+CX 0 2 1 3
+CX 2 4 3 5

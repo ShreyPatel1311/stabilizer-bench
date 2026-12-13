@@ -1,0 +1,308 @@
+{
+  "schema_version": "0.1.0-draft",
+  "run_id": "B2-llm-gen_no_tools_edit-c2",
+  "run_type": "pipeline_validation",
+  "created_at": "2026-11-13T22:17:41.249852Z",
+  "approval": {
+    "live_model_calls": true,
+    "approved_by": "user",
+    "approval_ref": "runs/full-15x300-001/B2/APPROVAL.md",
+    "max_cost_usd": 18.75
+  },
+  "benchmark": {
+    "repo_url": "https://github.com/uw-math-ai/quantum-ai",
+    "commit": "93208e3468d2aa217dfe645bead0fb963cd8b279",
+    "dataset_manifest_sha256": "883a1dd504cbd630ce227af777d7a7892b294fdacfb2395c8b2b8fe8f56c7011",
+    "verifier_impl": [
+      {
+        "path": "third_party/quantum-ai/tools/check_stabilizers.py",
+        "sha256": "32a3406df32f6776a16af3b63d0857f416761c70b85cd91a653bc628578d7a20"
+      },
+      {
+        "path": "third_party/quantum-ai/tools/circuit_metric.py",
+        "sha256": "35f28ac8e5ab22ecd42c576848624428748d4317046e613433c2c038e04447f8"
+      },
+      {
+        "path": "third_party/quantum-ai/tools/check_error_propagation.py",
+        "sha256": "19af2f08a3c9aa655f8a2620555bf4ce4e1b6230732baae4c5f8c7402bbc604b"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-7.0.0-42-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "hardware": "x86_64",
+    "packages": {
+      "stim": "1.15.0",
+      "anthropic": "2.3.0",
+      "numpy": "2.5.4",
+      "httpx2": "2.16.0",
+      "pydantic": "2.14.2"
+    },
+    "env_vars_recorded": [
+      "ANTHROPIC_API_KEY (name only)"
+    ],
+    "python_executable": "<repo>/env/venv-dev/bin/python",
+    "venv": "venv-dev",
+    "lock_ref": "env/requirements-dev.lock",
+    "cpu_count": 8,
+    "loadavg_1_5_15_at_start": [
+      1.19,
+      1.14,
+      1.21
+    ]
+  },
+  "code": {
+    "git_commit": "0b2f3af4d8dce7fc6b3ba37e9ca84493cbef7408",
+    "uncommitted_changes": true,
+    "source_sha256": "f5d7ec84168949a71b28e8bb61494865eee8e8b02fc257e71f4c1c1d4870acc9",
+    "files": {
+      "harness/ablation.py": "80a15922cb7c2598ae9a2a7fdc818b416aacaf5f3bd6437e97795d201d5bdf95",
+      "harness/ablation_b3.py": "4aac50c072cf0ce313eec33d1f3ac6c65d2a2f95f07794ea7eb9a09339dd679d",
+      "harness/ablation_report.py": "1f8b7e530145e413d707be886af809a4c4648873e863cc5c7d1cbe9175159dab",
+      "harness/attempts.py": "072acc31bcf57c95e4643b9a4137aba5ed25cf894647613a1af780532422750c",
+      "harness/compare_b2.py": "a49966cf1ba1a94b4a6a28e523349102bae71ce59713ef386edb28aff752c0fd",
+      "harness/compare_b3.py": "7c02b8d3d93886cc9a18a09e450b563d062c4879a6f56d948e87dba97fa480c1",
+      "harness/infra.py": "c0200fc4decd21816137e1255aa048de9b0b33f5580531f33db596d6096be694",
+      "harness/llm_pilot.py": "51eb273ede756a686c300bea8247431d31adc5b71e738a93296dc8c02a5ddae2",
+      "harness/paper_tables.py": "72e63ff5937e7c004209c679857285d93a22e3a2f44e5000afd687d3b5e2035e",
+      "harness/paper_tables_b3_full.py": "227111c482e50541a83e62ce5baa9a93b70c7aaddd263185732b33ed6dbb1c60",
+      "harness/paper_tables_full.py": "1ec4f0bcfe7c810fd7c6a5561943685834b2f941615f0890340ff2e73eac321e",
+      "harness/prepare_run.sh": "a0e5000f6680c5e590ebb85730eee617295ccfb1c39923439d54a91f6397883e",
+      "harness/reproduce_baseline.py": "6f49d0cf729d4720b7207ec38d7f9c7b7daba3c2c701d5fe5c31c194e23a0fe3",
+      "harness/run_baseline.py": "4be503828a51eb73c2f49cda9679ab82d3915c7df140de3aba089c6ebeb24f7d",
+      "harness/run_smoke_series.py": "e0580dd88dee63d8382a4bee42bc851c6df2cc142dda4270927a509074019554",
+      "harness/select_subset.py": "6e2b9339fe79068f1b3f76a0bd66c863f822d46e01e2caea948a8498be79cd7a",
+      "harness/smoke_launcher.py": "11608eca6282ca4b7ef5dcb2cf92c7ac11c0496e35c5706690fc5b4ce51b15b9",
+      "iris_qec/__init__.py": "c9b1ff2f2f5ba64366cc3b4e12da01a6dc30a8e3cecc71b458cb6b756e7bcfaa",
+      "iris_qec/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+      "iris_qec/analyst.py": "db27c5dfc924209cade421ecbae2a8c10ef743158ac873a595fdde9adbde05fa",
+      "iris_qec/benchmark.py": "8926ad15faf3b3142ff65c71a818d39999600888dfc63e80115ae673f84417ad",
+      "iris_qec/circuits.py": "1648b3324efdc33a2ab30f0682774d6e6d20d158d1e1b0d1a3e6e1ef255445bd",
+      "iris_qec/claims.py": "d79a55a9ffc8b2bdad2f2c20a5bb6fdfe5b854fb6ddb87ecd8a75d6c645b3fc3",
+      "iris_qec/classical.py": "43f33a7f259c4387e89db17ac3cba613eb7cab6a66eb48ab6dd35b59048e4389",
+      "iris_qec/cli.py": "25103f80718dcd4d6bf9fa28e612af4998b293b06a3d246e9990215dcd6cfb6e",
+      "iris_qec/config.py": "dee17656b2164396272f71f4f51c4a86b0a8962a047496e4ed0c57781b106278",
+      "iris_qec/executor.py": "e20381dbda8f0c21fcb9e6fd88609806806dacea1d3782ec7e22b8cac50f7e77",
+      "iris_qec/flags.py": "bbb9da1b4e24f13525ee46ce60a3d7a306059843887741df28e34f134c4f3896",
+      "iris_qec/llm.py": "e8a06d265c9ca07705d90ab676c768d9e95818040c1587b450f0831bbbff28ae",
+      "iris_qec/pipeline.py": "9dcc583a844042bf731765323d9361b064baa0e3bce3d8818a0654f736255dbe",
+      "iris_qec/planner.py": "d45b9f3ad96397a16b5736bdb96b2ee4b9e52675f75798aa972ad836cbabe5f2",
+      "iris_qec/prompts.py": "9f438177cf738331b0b9d653ac3782ec0fee3b136b464f9cfec0a644dfa1a5d2",
+      "iris_qec/provenance.py": "6dc9a0877ff64eb67a6aa789abbe9a5cdb2fc73f001ab4eed17141558bb6c6c7",
+      "iris_qec/records.py": "d58f57886d93103ccc8f4f5a62a2d46f8091bb80adf41dc5ba84045401b03628",
+      "iris_qec/summarizer.py": "6f963f9f08bbbd49704ff91558a350a28d191134950925882a16e54be3c4f5e3",
+      "iris_qec/verifier.py": "c7b0f0e681ac405ad00e7e75121e8d5a35e6dd46ee509557e1a4dba8435f763f"
+    },
+    "entry_point": "harness/llm_pilot.py --task B2 --arm gen_no_tools_edit --max-iterations 15 --timeout 300 --max-calls 1000 --max-tokens 32000 --cap 18.75 --codes-file runs/full-15x300-001/b2_codes.json --chunk 2 --chunks 4 --out runs/full-15x300-001/B2"
+  },
+  "pipeline": {
+    "name": "IRIS-QEC",
+    "version": "0.1.0",
+    "components": [
+      {
+        "name": "classical_seed",
+        "enabled": false
+      },
+      {
+        "name": "epistemic",
+        "enabled": true
+      },
+      {
+        "name": "claims",
+        "enabled": true
+      },
+      {
+        "name": "ablation_targeting",
+        "enabled": true
+      },
+      {
+        "name": "ensembling",
+        "enabled": true
+      },
+      {
+        "name": "llm",
+        "enabled": true
+      },
+      {
+        "name": "llm_planner",
+        "enabled": false
+      },
+      {
+        "name": "feedback",
+        "enabled": true
+      },
+      {
+        "name": "classical_tools",
+        "enabled": false
+      },
+      {
+        "name": "llm_edit",
+        "enabled": true
+      }
+    ],
+    "tools_disclosed": [
+      "benchmark oracles (check_stabilizers, circuit_metric, check_error_propagation)"
+    ]
+  },
+  "model": {
+    "provider": "anthropic",
+    "model_id": "claude-sonnet-5-5"
+  },
+  "task_selection": {
+    "fixture_ids": [],
+    "task_ids": [
+      "StabilizerBench.B2.Perfect_5-Qubit_Code",
+      "StabilizerBench.B2.Shor",
+      "StabilizerBench.B2.Iceberg_Code_m=3",
+      "StabilizerBench.B2.Hex_Color_Code_d=7",
+      "StabilizerBench.B2.Square_Octagon_Color_Code_d=5",
+      "StabilizerBench.B2.(Perfect_5-Qubit_Code)_*_(Square_Octagon_Color_Code_d=3)",
+      "StabilizerBench.B2.(Perfect_5-Qubit_Code)_*_(Rotated_Surface_Code_d=5)",
+      "StabilizerBench.B2.(Steane)_*_(Square_Octagon_Color_Code_d=3)",
+      "StabilizerBench.B2.(Shor)_*_(Perfect_5-Qubit_Code)",
+      "StabilizerBench.B2.(Shor)_*_(Steane)",
+      "StabilizerBench.B2.(Shor)_*_(Rotated_Surface_Code_d=3)",
+      "StabilizerBench.B2.(Tetrahedral)_*_(Steane)",
+      "StabilizerBench.B2.(Tetrahedral)_*_(Hex_Color_Code_d=3)",
+      "StabilizerBench.B2.(Carbon)_*_(Perfect_5-Qubit_Code)",
+      "StabilizerBench.B2.(Carbon)_*_(Shor)",
+      "StabilizerBench.B2.(Golay)_*_(Steane)",
+      "StabilizerBench.B2.(Iceberg_Code_m=2)_*_(Tetrahedral)",
+      "StabilizerBench.B2.(Iceberg_Code_m=3)_*_(Hex_Color_Code_d=3)",
+      "StabilizerBench.B2.(Iceberg_Code_m=3)_*_(Square_Octagon_Color_Code_d=7)",
+      "StabilizerBench.B2.(Iceberg_Code_m=4)_*_(Steane)",
+      "StabilizerBench.B2.(Iceberg_Code_m=4)_*_(Tetrahedral)",
+      "StabilizerBench.B2.(Iceberg_Code_m=4)_*_(Square_Octagon_Color_Code_d=5)",
+      "StabilizerBench.B2.(Hypercube_Code_l=1)_*_(Steane)",
+      "StabilizerBench.B2.(Hypercube_Code_l=1)_*_(Shor)",
+      "StabilizerBench.B2.(Hypercube_Code_l=1)_*_(Golay)",
+      "StabilizerBench.B2.(Hypercube_Code_l=1)_*_(Square_Octagon_Color_Code_d=5)",
+      "StabilizerBench.B2.(Hex_Color_Code_d=3)_*_(Perfect_5-Qubit_Code)",
+      "StabilizerBench.B2.(Hex_Color_Code_d=3)_*_(Steane)",
+      "StabilizerBench.B2.(Hex_Color_Code_d=3)_*_(Golay)",
+      "StabilizerBench.B2.(Hex_Color_Code_d=3)_*_(Square_Octagon_Color_Code_d=3)",
+      "StabilizerBench.B2.(Hex_Color_Code_d=3)_*_(Rotated_Surface_Code_d=3)",
+      "StabilizerBench.B2.(Hex_Color_Code_d=3)_*_(Rotated_Surface_Code_d=5)",
+      "StabilizerBench.B2.(Hex_Color_Code_d=5)_*_(Perfect_5-Qubit_Code)",
+      "StabilizerBench.B2.(Hex_Color_Code_d=5)_*_(Hex_Color_Code_d=3)",
+      "StabilizerBench.B2.(Square_Octagon_Color_Code_d=5)_*_(Perfect_5-Qubit_Code)",
+      "StabilizerBench.B2.(Square_Octagon_Color_Code_d=5)_*_(Hex_Color_Code_d=3)",
+      "StabilizerBench.B2.(Square_Octagon_Color_Code_d=7)_*_(Perfect_5-Qubit_Code)",
+      "StabilizerBench.B2.(Rotated_Surface_Code_d=3)_*_(Tetrahedral)",
+      "StabilizerBench.B2.(Rotated_Surface_Code_d=3)_*_(Square_Octagon_Color_Code_d=3)",
+      "StabilizerBench.B2.(Rotated_Surface_Code_d=5)_*_(Steane)",
+      "StabilizerBench.B2.(4-Qubit_Detector_Code)_*_(Perfect_5-Qubit_Code)",
+      "StabilizerBench.B2.(4-Qubit_Detector_Code)_*_(Steane)",
+      "StabilizerBench.B2.(4-Qubit_Detector_Code)_*_(Golay)",
+      "StabilizerBench.B2.(4-Qubit_Detector_Code)_*_(Hex_Color_Code_d=5)",
+      "StabilizerBench.B2.(4-Qubit_Detector_Code)_*_(Hex_Color_Code_d=7)",
+      "StabilizerBench.B2.(4-Qubit_Detector_Code)_*_(Square_Octagon_Color_Code_d=3)",
+      "StabilizerBench.B2.(4-Qubit_Detector_Code)_*_(Square_Octagon_Color_Code_d=7)"
+    ],
+    "split": "explicit list",
+    "seed": 0
+  },
+  "budget": {
+    "attempt_budget": 1,
+    "timeout_seconds": 300,
+    "stopping_rule": "stop on planner 'stop', 3 non-improving steps, 15 steps, timeout, or attempt budget",
+    "max_model_calls": 1000,
+    "max_cost_usd": 18.75
+  },
+  "outputs": {
+    "results_path": "results.json",
+    "trace_path": "trace.jsonl",
+    "cost_ledger_path": "cost_ledger.json"
+  },
+  "config": {
+    "run_id": "B2-llm-gen_no_tools_edit-c2",
+    "task": "B2",
+    "codes": [
+      "Iceberg Code m=3",
+      "Perfect 5-Qubit Code",
+      "Shor",
+      "Square Octagon Color Code d=5",
+      "(4-Qubit Detector Code) * (Perfect 5-Qubit Code)",
+      "(4-Qubit Detector Code) * (Steane)",
+      "(4-Qubit Detector Code) * (Square Octagon Color Code d=3)",
+      "(Perfect 5-Qubit Code) * (Square Octagon Color Code d=3)",
+      "Hex Color Code d=7",
+      "(Hypercube Code l=1) * (Steane)",
+      "(Iceberg Code m=3) * (Hex Color Code d=3)",
+      "(Hypercube Code l=1) * (Shor)",
+      "(Hex Color Code d=3) * (Perfect 5-Qubit Code)",
+      "(Hex Color Code d=3) * (Square Octagon Color Code d=3)",
+      "(Hex Color Code d=3) * (Steane)",
+      "(Steane) * (Square Octagon Color Code d=3)",
+      "(Shor) * (Perfect 5-Qubit Code)",
+      "(Iceberg Code m=4) * (Steane)",
+      "(Shor) * (Steane)",
+      "(Hex Color Code d=3) * (Rotated Surface Code d=3)",
+      "(Rotated Surface Code d=3) * (Square Octagon Color Code d=3)",
+      "(Shor) * (Rotated Surface Code d=3)",
+      "(Iceberg Code m=2) * (Tetrahedral)",
+      "(4-Qubit Detector Code) * (Hex Color Code d=5)",
+      "(Carbon) * (Shor)",
+      "(Carbon) * (Perfect 5-Qubit Code)",
+      "(Tetrahedral) * (Steane)",
+      "(Hypercube Code l=1) * (Square Octagon Color Code d=5)",
+      "(Perfect 5-Qubit Code) * (Rotated Surface Code d=5)",
+      "(Square Octagon Color Code d=5) * (Perfect 5-Qubit Code)",
+      "(Square Octagon Color Code d=5) * (Hex Color Code d=3)",
+      "(Tetrahedral) * (Hex Color Code d=3)",
+      "(4-Qubit Detector Code) * (Golay)",
+      "(Iceberg Code m=4) * (Tetrahedral)",
+      "(Iceberg Code m=4) * (Square Octagon Color Code d=5)",
+      "(Hex Color Code d=5) * (Hex Color Code d=3)",
+      "(Hex Color Code d=5) * (Perfect 5-Qubit Code)",
+      "(4-Qubit Detector Code) * (Square Octagon Color Code d=7)",
+      "(Rotated Surface Code d=5) * (Steane)",
+      "(Rotated Surface Code d=3) * (Tetrahedral)",
+      "(Hex Color Code d=3) * (Rotated Surface Code d=5)",
+      "(4-Qubit Detector Code) * (Hex Color Code d=7)",
+      "(Hypercube Code l=1) * (Golay)",
+      "(Golay) * (Steane)",
+      "(Iceberg Code m=3) * (Square Octagon Color Code d=7)",
+      "(Hex Color Code d=3) * (Golay)",
+      "(Square Octagon Color Code d=7) * (Perfect 5-Qubit Code)"
+    ],
+    "limit": null,
+    "track": "augmented",
+    "components": {
+      "classical_seed": false,
+      "epistemic": true,
+      "claims": true,
+      "ablation_targeting": true,
+      "ensembling": true,
+      "llm": true,
+      "llm_planner": false,
+      "feedback": true,
+      "classical_tools": false,
+      "llm_edit": true
+    },
+    "budget": {
+      "attempt_budget": 1,
+      "timeout_seconds": 300,
+      "max_iterations": 15,
+      "patience": 3,
+      "max_model_calls": 1000,
+      "max_output_tokens_per_call": 32000,
+      "max_cost_usd": 18.75
+    },
+    "model_provider": "anthropic",
+    "model_id": "claude-sonnet-5-5",
+    "pricing": {
+      "input_usd_per_mtok": 2.0,
+      "output_usd_per_mtok": 10.0,
+      "source": "claude-api skill model table (cached 2026-10-06): claude-sonnet-5-5 $2/$10 per MTok"
+    },
+    "segment_count": 6,
+    "max_flags": 6,
+    "flag_steps_with_llm": 4,
+    "edit_first_above_two_qubit": 600,
+    "llm_retries": 4,
+    "claims_path": null,
+    "seed": 0
+  }
+}

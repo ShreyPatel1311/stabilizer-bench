@@ -1,0 +1,10 @@
+Starting from |0000>, the state is already a +1 eigenstate of ZZZZ. The remaining task is to make it a +1 eigenstate of XXXX as well.
+Apply H to qubit 0, which gives (|0>+|1>)|000>. Then CNOT 0→1, 0→2 and 0→3 produces the GHZ state (|0000>+|1111>)/√2.
+Check the generators on the GHZ state:
+- XXXX maps |0000> to |1111> and back, so the eigenvalue is +1.
+- ZZZZ gives +1 on both |0000> and |1111>, since each has an even number of ones.
+Both generators are satisfied.
+H 0
+CNOT 0 1
+CNOT 0 2
+CNOT 0 3

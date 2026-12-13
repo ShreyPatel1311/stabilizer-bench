@@ -1,0 +1,307 @@
+{
+ "(Iceberg Code m=4) * (Steane)|828f4e6975e18565": {
+  "valid": true,
+  "ft": 0.8109000825763831,
+  "note": ""
+ },
+ "(Perfect 5-Qubit Code) * (Hex Color Code d=5)|28c9c9b4047cfa47": {
+  "valid": true,
+  "ft": 0.001446131597975464,
+  "note": ""
+ },
+ "(Iceberg Code m=4) * (Square Octagon Color Code d=3)|492720a2f4fcd0cf": {
+  "valid": true,
+  "ft": 0.8110944527736133,
+  "note": ""
+ },
+ "(Tetrahedral) * (Shor)|b0467e948be69005": {
+  "valid": true,
+  "ft": 0.00045269352648258376,
+  "note": ""
+ },
+ "(Tetrahedral) * (Square Octagon Color Code d=3)|6488a8893b19607e": {
+  "valid": true,
+  "ft": 0.0004030632809350898,
+  "note": ""
+ },
+ "(Hex Color Code d=3) * (Square Octagon Color Code d=5)|e69a8505ceb9ebd8": {
+  "valid": true,
+  "ft": 0.004992867332382356,
+  "note": ""
+ },
+ "(Iceberg Code m=4) * (Perfect 5-Qubit Code)|8276e73464b37c94": {
+  "valid": true,
+  "ft": 0.491898898250162,
+  "note": ""
+ },
+ "(Tetrahedral) * (Rotated Surface Code d=3)|ba6884af70f5a006": {
+  "valid": true,
+  "ft": 0.0007593014426727773,
+  "note": ""
+ },
+ "(Iceberg Code m=3) * (Hex Color Code d=3)|934b2ef216bd0394": {
+  "valid": true,
+  "ft": 0.8524752475247525,
+  "note": ""
+ },
+ "(Iceberg Code m=2) * (Square Octagon Color Code d=5)|9cb27e12a1ed51f5": {
+  "valid": true,
+  "ft": 0.2694512694512694,
+  "note": ""
+ },
+ "(Shor) * (Perfect 5-Qubit Code)|b78ee24c7da01361": {
+  "valid": true,
+  "ft": 0.7457627118644068,
+  "note": ""
+ },
+ "(Square Octagon Color Code d=3) * (Steane)|27a54501406f877d": {
+  "valid": true,
+  "ft": 0.012228260869565188,
+  "note": ""
+ },
+ "(4-Qubit Detector Code) * (Tetrahedral)|38fea5d98292a96d": {
+  "valid": true,
+  "ft": 0.11092896174863387,
+  "note": ""
+ },
+ "(Hypercube Code l=1) * (Rotated Surface Code d=3)|b88898a53a8298c4": {
+  "valid": true,
+  "ft": 0.0010638297872340718,
+  "note": ""
+ },
+ "(Iceberg Code m=4) * (Square Octagon Color Code d=5)|e063bdb1086184c0": {
+  "valid": true,
+  "ft": 0.004864207539521659,
+  "note": ""
+ },
+ "(Iceberg Code m=3) * (Perfect 5-Qubit Code)|9b95abb0d4a08f7f": {
+  "valid": true,
+  "ft": 0.00692041522491349,
+  "note": ""
+ },
+ "(Square Octagon Color Code d=3) * (Square Octagon Color Code d=3)|7677da786e66a56c": {
+  "valid": true,
+  "ft": 0.011513157894736836,
+  "note": ""
+ },
+ "(Hypercube Code l=1) * (Steane)|bf731587295e6c00": {
+  "valid": true,
+  "ft": 0.3766968325791855,
+  "note": ""
+ },
+ "(Perfect 5-Qubit Code) * (Hex Color Code d=3)|604b3053238a44bd": {
+  "valid": true,
+  "ft": 0.026950354609929117,
+  "note": ""
+ },
+ "(Iceberg Code m=3) * (Shor)|eafaac7d86846d61": {
+  "valid": true,
+  "ft": 0.01195219123505975,
+  "note": ""
+ },
+ "Hypercube Code l=2|f13f30e45b0b7368": {
+  "valid": true,
+  "ft": 0.008532423208191142,
+  "note": ""
+ },
+ "(Perfect 5-Qubit Code) * (Steane)|3ff003b987585177": {
+  "valid": true,
+  "ft": 0.00366300366300365,
+  "note": ""
+ },
+ "(4-Qubit Detector Code) * (Square Octagon Color Code d=5)|0317c92c0e507f57": {
+  "valid": true,
+  "ft": 0.008994276369582943,
+  "note": ""
+ },
+ "(Iceberg Code m=3) * (Steane)|2cb720af3c9afab7": {
+  "valid": true,
+  "ft": 0.0011261261261261701,
+  "note": ""
+ },
+ "(Shor) * (Square Octagon Color Code d=3)|0721d3a3fa1e2250": {
+  "valid": true,
+  "ft": 0.004884004884004867,
+  "note": ""
+ },
+ "(Hypercube Code l=1) * (Hex Color Code d=3)|cd8db0e6c7597335": {
+  "valid": true,
+  "ft": 0.4475247524752475,
+  "note": ""
+ },
+ "(Perfect 5-Qubit Code) * (Square Octagon Color Code d=3)|b0a5e27ab3857cf8": {
+  "valid": true,
+  "ft": 0.1051502145922747,
+  "note": ""
+ },
+ "Hex Color Code d=7|9f58234dc15639e9": {
+  "valid": true,
+  "ft": 0.017241379310344862,
+  "note": ""
+ },
+ "(4-Qubit Detector Code) * (Shor)|1cb8274c0ff7a203": {
+  "valid": true,
+  "ft": 0.42666666666666664,
+  "note": ""
+ },
+ "Square Octagon Color Code d=7|4b33d3eed442e5d4": {
+  "valid": true,
+  "ft": 0.021052631578947323,
+  "note": ""
+ },
+ "(Hypercube Code l=1) * (Square Octagon Color Code d=3)|d46ca8a52e61a785": {
+  "valid": true,
+  "ft": 0.4559643255295429,
+  "note": ""
+ },
+ "(Perfect 5-Qubit Code) * (Shor)|09698ec7fbcc633c": {
+  "valid": true,
+  "ft": 0.19880418535127053,
+  "note": ""
+ },
+ "(Hex Color Code d=3) * (Shor)|1ae5cdfbf8e5201c": {
+  "valid": true,
+  "ft": 0.0691114245416079,
+  "note": ""
+ },
+ "(Steane) * (Square Octagon Color Code d=3)|a562949df02ad2f5": {
+  "valid": true,
+  "ft": 0.00557880055788007,
+  "note": ""
+ },
+ "(Hypercube Code l=1) * (Perfect 5-Qubit Code)|3a4aa5db42a75286": {
+  "valid": true,
+  "ft": 0.00692041522491349,
+  "note": ""
+ },
+ "(Iceberg Code m=2) * (Square Octagon Color Code d=3)|25db99e3eaa81d7f": {
+  "valid": true,
+  "ft": 0.09890109890109888,
+  "note": ""
+ },
+ "(Iceberg Code m=2) * (Shor)|cde4069f7035eb51": {
+  "valid": true,
+  "ft": 0.0635964912280702,
+  "note": ""
+ },
+ "Rotated Surface Code d=5|55dd3cf9806e5207": {
+  "valid": true,
+  "ft": 0.43823529411764706,
+  "note": ""
+ },
+ "(Hex Color Code d=3) * (Hex Color Code d=3)|f07047341ebcb73b": {
+  "valid": true,
+  "ft": 0.03964757709251099,
+  "note": ""
+ },
+ "(4-Qubit Detector Code) * (Steane)|57f800d52ce90831": {
+  "valid": true,
+  "ft": 0.799645390070922,
+  "note": ""
+ },
+ "(4-Qubit Detector Code) * (Hex Color Code d=3)|b78f71efc879429d": {
+  "valid": true,
+  "ft": 0.8348623853211009,
+  "note": ""
+ },
+ "Hamming|032d7e44cdac5081": {
+  "valid": true,
+  "ft": 0.8798586572438163,
+  "note": ""
+ },
+ "(Iceberg Code m=2) * (Perfect 5-Qubit Code)|9ccd63d801224e17": {
+  "valid": true,
+  "ft": 0.530690537084399,
+  "note": ""
+ },
+ "(Iceberg Code m=2) * (Steane)|e72e6fd71709b3d7": {
+  "valid": true,
+  "ft": 0.02086956521739125,
+  "note": ""
+ },
+ "Iceberg Code m=4|84408c1b1a9ce9a0": {
+  "valid": true,
+  "ft": 0.8651685393258427,
+  "note": ""
+ },
+ "(Iceberg Code m=2) * (Hex Color Code d=3)|e8669a2fe99e1f68": {
+  "valid": true,
+  "ft": 0.062385321100917435,
+  "note": ""
+ },
+ "Perfect 5-Qubit Code|79e091029e47b513": {
+  "valid": true,
+  "ft": 0.7753623188405797,
+  "note": ""
+ },
+ "Shor|5e0bee8e2654ff0e": {
+  "valid": true,
+  "ft": 0.34513274336283184,
+  "note": ""
+ },
+ "Hypercube Code l=1|0b0649e107d72df8": {
+  "valid": true,
+  "ft": 0.8181818181818181,
+  "note": ""
+ },
+ "Hex Color Code d=5|36bbfd0c6d84bc91": {
+  "valid": true,
+  "ft": 0.39312039312039315,
+  "note": ""
+ },
+ "Steane|b9804b22880039ff": {
+  "valid": true,
+  "ft": 0.5333333333333333,
+  "note": ""
+ },
+ "Hex Color Code d=3|5af4d301abe20cd8": {
+  "valid": true,
+  "ft": 0.4301075268817204,
+  "note": ""
+ },
+ "(4-Qubit Detector Code) * (Perfect 5-Qubit Code)|16ff2a06bc8b8090": {
+  "valid": true,
+  "ft": 0.5431937172774869,
+  "note": ""
+ },
+ "Square Octagon Color Code d=3|d33ea12eb25936f6": {
+  "valid": true,
+  "ft": 0.3563218390804598,
+  "note": ""
+ },
+ "4-Qubit Detector Code|4e3fd548623cbe90": {
+  "valid": true,
+  "ft": 0.7586206896551724,
+  "note": ""
+ },
+ "Iceberg Code m=2|6faf8a7a8c25cb87": {
+  "valid": true,
+  "ft": 0.7101449275362319,
+  "note": ""
+ },
+ "Iceberg Code m=3|e2b66a87c696c320": {
+  "valid": true,
+  "ft": 0.7207207207207207,
+  "note": ""
+ },
+ "Tetrahedral|73fff7bdefc52c79": {
+  "valid": true,
+  "ft": 0.42396313364055305,
+  "note": ""
+ },
+ "Rotated Surface Code d=3|af83edbd23023141": {
+  "valid": true,
+  "ft": 0.4545454545454546,
+  "note": ""
+ },
+ "Square Octagon Color Code d=5|7f7e88ddbb8cce73": {
+  "valid": true,
+  "ft": 0.1043689320388349,
+  "note": ""
+ },
+ "(Iceberg Code m=3) * (Square Octagon Color Code d=3)|fef8b5b8255ac7fa": {
+  "valid": true,
+  "ft": 0.01320132013201325,
+  "note": ""
+ }
+}

@@ -1,0 +1,7 @@
+I could not verify this circuit with a simulator, so I am submitting the current circuit unchanged rather than an untested redesign. Its verified FT score is 0.667, which is below what a better design might reach.
+H 0
+CX 0 1 0 2 0 3 0 4 0 5 2 1 3 1 4 1 5 1
+CX 0 6 1 6 2 6 3 6 4 6 5 6
+H 7
+CX 7 0 7 1 7 2 7 3 7 4 7 5
+H 7

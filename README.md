@@ -1,87 +1,81 @@
-# stabilizer-bench — IRIS-QEC on StabilizerBench
+# IRIS-QEC on StabilizerBench
 
-Goal: build and evaluate an AI-agent pipeline for **quantum error-correction (QEC) circuit synthesis** on the existing [StabilizerBench](https://github.com/uw-math-ai/quantum-ai) benchmark (Paz et al., arXiv:2604.21287), and find out what LLM agents add beyond classical synthesis tools.
+IRIS-QEC is a verifier guided search scaffold for quantum error correction circuits. A language model (Claude Sonnet 5.5)
+proposes whole circuits or exact JSON gate edits; every proposal is graded by the oracles of
+[StabilizerBench](https://github.com/uw-math-ai/quantum-ai) (Paz et al., arXiv:2604.21287); an incumbent circuit is
+replaced only when a task specific key improves; and at most one official submission is made per code.
 
-## What the benchmark is
+This repository holds the code, the run records behind every number of the manuscript, and a notebook that reproduces
+them offline.
 
-Stabilizer codes protect quantum information by spreading it across many qubits. A code is defined by Pauli *stabilizer generators* (e.g. `XXIIXXI`); a correct encoded state is left unchanged by every generator. Stabilizer circuits can be simulated in polynomial time (Gottesman–Knill), so the benchmark grades every answer exactly with the [Stim](https://github.com/quantumlib/Stim) simulator.
+## Results (main campaign, up to 15 verified proposals and 300 s per code)
 
-| Task | Agent receives | Agent must return |
-|---|---|---|
-| **B1** state preparation | generators | Stim circuit preparing the code state |
-| **B2** optimization | a correct circuit | an equivalent circuit with fewer two-qubit gates / lower depth |
-| **B3** fault tolerance | a non-FT circuit + distance | circuit with flag qubits that catch dangerous faults |
+Scores are percentages of their maximum, the sum of generator counts over the dataset (16,340 for B1, 16,178 for B2 and B3).
 
-192 codes (24 base codes + 168 tensor products), 4–196 qubits, distance 2–21. Scores are weighted by generator count; maximum 16,340 per task. Published best (paper): B1 ≈ 10,772 (single config), B2 9,186 capability / 2,911 quality, B3 2,830 capability. Full explanation: [`docs/benchmark_overview.md`](docs/benchmark_overview.md).
+| Task | Codes | IRIS-QEC | Best published agent |
+|---|---|---|---|
+| B1 state preparation | 192 | 166 solved (86.5%), S_cap 82.5% | 80.2% solved |
+| B2 circuit optimization | 190 | 186 successes (97.9%), S_qual 37.8% | S_qual 18.0% |
+| B3 fault tolerance, paper rule | 190 | S_cap 23.5%, S_qual 2.5% | S_cap 17.5%, S_qual 1.6% |
+| B3 fault tolerance, strict rule | 190 | 61 valid circuits, S_cap 14.7% | 29 valid circuits, S_cap 5.2% |
 
-## Project approach
+Classical synthesis with Stim (no model) solves every B1 code and reaches S_qual 35.0% on B2. A planning ablation with
+gate edits switched off lowers B2 successes from 186 to 136 and valid B3 circuits from 61 to 29.
 
-- **IRIS-QEC** (the project's midterm design): planner / executor / analyst roles, epistemic vs interventional actions, revisable claims, ablation-targeted refinement, verifier-selected ensembles. Implemented in [`iris_qec/`](iris_qec/); see below.
+## Reproducing the results
+
+Everything below runs offline. No model is called and no API key is needed.
+
+```bash
+git clone https://github.com/ShreyPatel1311/stabilizer-bench.git
+cd stabilizer-bench
+git submodule update --init third_party/quantum-ai     # benchmark oracles and the authors' result files, commit 93208e3
+python -m venv .venv && . .venv/bin/activate
+pip install -r env/requirements-notebook.txt
+jupyter notebook reproduce.ipynb                       # or: jupyter nbconvert --to notebook --execute reproduce.ipynb
+```
+
+[`reproduce.ipynb`](reproduce.ipynb) re-grades every stored circuit with the benchmark's oracles, rebuilds the tables and
+figures of the manuscript (written to `build/`), converts the scores to percentages and checks 22 reported numbers
+against the manuscript. The committed copy is executed, so its outputs can be read without running it.
+
+The individual analysis scripts can also be run directly, for example `python harness/paper_tables_15x300.py --out build/tables.md`.
+
+| Script | Produces |
+|---|---|
+| `harness/paper_tables_15x300.py` | Tables B1, B2, B3 of the main campaign, with the published rows recomputed |
+| `harness/b3_paper_rule.py` | B3 under the paper's scoring rule (`--check-published` recomputes the published rows) |
+| `harness/mechanistic_b1b2.py` | Revise loop ablation, results by code size, comparison with Stim, failure analysis |
+| `harness/planning_ablation.py` | Planning ablation: rewrites only against the final configuration |
+| `harness/paper_tables.py`, `harness/paper_tables_b3_full.py` | Appendix: development runs |
 
 ## Repository layout
 
 | Path | Content |
 |---|---|
-| `docs/roadmap.md` | Next steps; runs that need approval |
-| `iris_qec/` | IRIS-QEC pipeline (implemented, not yet executed) |
-| `tests/` | Offline tests for `iris_qec` (written, not yet run) |
-| `inventory/` | Benchmark/environment inventory, provenance records |
-| `env/` | Environment-lock spec, hash-locked `requirements.lock`, host package freeze |
-| `fixtures/` | Baseline fixture candidates (selected: `F-B1-STEANE-001`), archived circuits and verifier evidence |
-| `schemas/` | Draft JSON Schemas: task fixture, artifact, verifier exchange, attempt, provenance, run manifest, trace, cost ledger |
-| `metrics/` | Metric dictionary (22 metrics) |
-| `runs/` | Executed runs with manifests, token ledgers and results |
-| `scripts/` | Generators for schemas/fixtures/metrics/provenance; `fetch_external.sh` |
+| `iris_qec/` | The IRIS-QEC pipeline: verifier gateway, analyst, planner, executor, prompts, claim store, run records |
+| `harness/` | Run driver (`llm_pilot.py`), stock harness baseline (`run_baseline.py`) and the analysis scripts above |
+| `runs/` | Run records used in the manuscript; see [`runs/README.md`](runs/README.md) |
+| `reproduce.ipynb` | Offline reproduction of all tables and figures |
+| `tests/` | Offline tests for `iris_qec` (`pytest`) |
+| `schemas/` | JSON Schemas of the run records |
+| `env/` | Locked requirements of the benchmark and of the development environment, notebook requirements |
+| `third_party/quantum-ai` | StabilizerBench, pinned as a git submodule (not redistributed here) |
 
-## IRIS-QEC code
+## Running new searches (uses the Anthropic API)
 
-| Module | Role |
-|---|---|
-| `benchmark.py` | Loads tasks from the pinned submodule; imports the benchmark's own oracles (`check_stabilizers`, `circuit_metric`, `check_error_propagation`) so grading is identical |
-| `verifier.py` | Verifier gateway. `diagnose` = local check used during search (logged as diagnostic); `submit` = official submission, consumes the benchmark attempt budget. B2 records both the repo and paper improvement rules |
-| `classical.py` | Tier 1: Stim `Tableau.from_stabilizers` + `to_circuit` (elimination / graph-state) seeds, state re-synthesis for B2 |
-| `circuits.py` | Flat gate lists, peephole simplification (inverse cancellation, gates that are trivial on \|0>), segment split, exact Clifford equality |
-| `analyst.py` | Epistemic actions: failing generators, gate profile, segment ablation, dangerous-fault enumeration |
-| `executor.py` | Interventional actions: peephole, re-synthesis, removable-segment deletion, targeted segment rewrite (classical and LLM, accepted only if the segment unitary is exactly equal), LLM proposal (B1), flag insertion (B3) |
-| `flags.py` | B3 flag planner: Z-/X-check gadgets placed only over windows that cover undetected dangerous faults |
-| `planner.py` | Chooses the next action (LLM when configured, deterministic heuristic otherwise) |
-| `claims.py` | Knowledge manager: claims with scope, supporting/refuting evidence, status active/qualified/invalidated; persisted for cross-task memory |
-| `summarizer.py`, `prompts.py` | Evidence summaries and prompt templates |
-| `llm.py` | `NoLLM` (default), `MockLLM`, `AnthropicClient` behind a spend guard (call cap, per-call token cap, worst-case cost check) |
-| `records.py` | Run manifest, trace, artifacts with lineage, verifier exchanges, attempts, cost ledger |
-| `pipeline.py`, `cli.py` | Orchestration loop and command line |
-
-Components can be switched off one at a time for the ablations (`--ablate epistemic claims ablation_targeting ensembling classical_seed llm`). Two tracks: `augmented` (local tools, disclosed) and `faithful` (only the official verifier; B1 only).
-
-Intended commands (not yet run):
+New runs call the model and cost money, so they are disabled unless `IRIS_QEC_ALLOW_LIVE=1` is set. The launch scripts
+in `runs/launch_*.sh` show the exact commands used for each run. They read the API key from a `.env` file whose path is
+given in `IRIS_ENV_FILE`; keep that file outside the repository (`.env` files are ignored by git). Example:
 
 ```bash
-python -m iris_qec plan --task B1 --codes Steane                     # prints config, actions, tasks; executes nothing
-python -m iris_qec run  --task B1 --codes Steane --run-id dev-001    # classical + heuristic only, no model
-python -m pytest tests                                               # offline tests, no network
+export IRIS_ENV_FILE=~/secrets/anthropic.env    # contains ANTHROPIC_API_KEY=...
+bash runs/launch_full_15x300.sh
 ```
 
-## Code executed so far
+## Notes
 
-| What | Command / file | Model calls |
-|---|---|---|
-| Inventory, hashing, stored-score re-aggregation | `scripts/build_*.py` (read stored JSON; no benchmark code executed) | none |
-| Environment | `uv venv --python 3.12 env/venv`; `uv pip compile third_party/quantum-ai/requirements.txt --generate-hashes -o env/requirements.lock`; install with `--require-hashes` | none |
-| Mock harness self-test | `runs/smoke-000-mock` via `harness/smoke_launcher.py` with `SMOKE_MOCK=1` | none |
-| Smoke test | `runs/smoke-001-b1-steane/RUN_COMMAND.sh` (stock `B1/run.py` + spend guard) | 3 requests to `claude-sonnet-4-5` |
-| IRIS-QEC | syntax check only (`python -m py_compile`) | none |
-
-## Reproduce the setup
-
-```bash
-git clone --recurse-submodules <this repo> && cd stabilizer-bench
-scripts/fetch_external.sh            # paper PDF + recovered prompt (not redistributed); verifies hashes
-uv venv --python 3.12 env/venv && VIRTUAL_ENV=$PWD/env/venv uv pip install --require-hashes -r env/requirements.lock
-python3 scripts/build_schemas.py && python3 scripts/build_fixtures.py && python3 scripts/build_metrics.py \
-  && python3 scripts/build_provenance.py && python3 scripts/build_fixture_table.py   # needs jsonschema
-sha256sum -c MANIFEST.sha256
-```
-
-## Licensing and redistribution
-
-The upstream benchmark repository has **no license file**, so its code and data are not copied here: it is referenced as a pinned submodule, and fixture archives contain only short excerpts (individual circuits and verifier records) with source paths and hashes. The paper PDF is fetched, not committed.
+- Published agent rows come from the authors' result files in the submodule. They use other model versions, prompts and
+  harnesses, so they give context rather than a controlled comparison.
+- All results are single runs of each configuration.
+- Absolute local paths in the run records were replaced by `<repo>` and `<workspace>` before publication.

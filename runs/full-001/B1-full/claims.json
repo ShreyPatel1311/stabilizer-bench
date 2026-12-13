@@ -1,0 +1,2042 @@
+[
+  {
+    "claim_id": "claim-0001",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Perfect 5-Qubit Code"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00005"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0002",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Perfect 5-Qubit Code"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00005",
+      "B1-full.art.00125",
+      "B1-full.art.00125",
+      "B1-full.art.00130",
+      "B1-full.art.00135",
+      "B1-full.art.00140",
+      "B1-full.art.00145",
+      "B1-full.art.00150",
+      "B1-full.art.00155",
+      "B1-full.art.00160",
+      "B1-full.art.00165",
+      "B1-full.art.00170",
+      "B1-full.art.00175",
+      "B1-full.art.00180",
+      "B1-full.art.00185",
+      "B1-full.art.00190",
+      "B1-full.art.00245",
+      "B1-full.art.00290",
+      "B1-full.art.00320",
+      "B1-full.art.00350",
+      "B1-full.art.00385",
+      "B1-full.art.00405",
+      "B1-full.art.00475",
+      "B1-full.art.00535",
+      "B1-full.art.00585",
+      "B1-full.art.00645",
+      "B1-full.art.00650",
+      "B1-full.art.00705",
+      "B1-full.art.00735",
+      "B1-full.art.00740",
+      "B1-full.art.00795",
+      "B1-full.art.00825",
+      "B1-full.art.00830",
+      "B1-full.art.00875",
+      "B1-full.art.00895"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0003",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Perfect 5-Qubit Code"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00003"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0004",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Perfect 5-Qubit Code"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00003",
+      "B1-full.art.00124",
+      "B1-full.art.00124",
+      "B1-full.art.00129",
+      "B1-full.art.00133",
+      "B1-full.art.00138",
+      "B1-full.art.00142",
+      "B1-full.art.00149",
+      "B1-full.art.00152",
+      "B1-full.art.00159",
+      "B1-full.art.00164",
+      "B1-full.art.00169",
+      "B1-full.art.00174",
+      "B1-full.art.00179",
+      "B1-full.art.00184",
+      "B1-full.art.00189",
+      "B1-full.art.00244",
+      "B1-full.art.00289",
+      "B1-full.art.00319",
+      "B1-full.art.00349",
+      "B1-full.art.00384",
+      "B1-full.art.00404",
+      "B1-full.art.00474",
+      "B1-full.art.00534",
+      "B1-full.art.00584",
+      "B1-full.art.00644",
+      "B1-full.art.00649",
+      "B1-full.art.00704",
+      "B1-full.art.00732",
+      "B1-full.art.00739",
+      "B1-full.art.00794",
+      "B1-full.art.00824",
+      "B1-full.art.00829",
+      "B1-full.art.00872",
+      "B1-full.art.00894"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0005",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Steane"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00010"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0006",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Steane"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00010",
+      "B1-full.art.00130",
+      "B1-full.art.00190",
+      "B1-full.art.00195",
+      "B1-full.art.00195",
+      "B1-full.art.00200",
+      "B1-full.art.00205",
+      "B1-full.art.00210",
+      "B1-full.art.00215",
+      "B1-full.art.00220",
+      "B1-full.art.00225",
+      "B1-full.art.00230",
+      "B1-full.art.00235",
+      "B1-full.art.00240",
+      "B1-full.art.00250",
+      "B1-full.art.00295",
+      "B1-full.art.00325",
+      "B1-full.art.00355",
+      "B1-full.art.00390",
+      "B1-full.art.00410",
+      "B1-full.art.00480",
+      "B1-full.art.00540",
+      "B1-full.art.00590",
+      "B1-full.art.00655",
+      "B1-full.art.00710",
+      "B1-full.art.00745",
+      "B1-full.art.00800",
+      "B1-full.art.00835",
+      "B1-full.art.00880",
+      "B1-full.art.00900"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0007",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Steane"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00008"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0008",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Steane"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00008",
+      "B1-full.art.00129",
+      "B1-full.art.00189",
+      "B1-full.art.00194",
+      "B1-full.art.00194",
+      "B1-full.art.00199",
+      "B1-full.art.00204",
+      "B1-full.art.00207",
+      "B1-full.art.00214",
+      "B1-full.art.00217",
+      "B1-full.art.00223",
+      "B1-full.art.00229",
+      "B1-full.art.00234",
+      "B1-full.art.00239",
+      "B1-full.art.00248",
+      "B1-full.art.00294",
+      "B1-full.art.00322",
+      "B1-full.art.00354",
+      "B1-full.art.00387",
+      "B1-full.art.00409",
+      "B1-full.art.00479",
+      "B1-full.art.00539",
+      "B1-full.art.00589",
+      "B1-full.art.00654",
+      "B1-full.art.00707",
+      "B1-full.art.00744",
+      "B1-full.art.00797",
+      "B1-full.art.00832",
+      "B1-full.art.00879",
+      "B1-full.art.00899"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0009",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Shor"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00015"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0010",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Shor"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00015",
+      "B1-full.art.00135",
+      "B1-full.art.00200",
+      "B1-full.art.00245",
+      "B1-full.art.00250",
+      "B1-full.art.00255",
+      "B1-full.art.00255",
+      "B1-full.art.00260",
+      "B1-full.art.00265",
+      "B1-full.art.00270",
+      "B1-full.art.00275",
+      "B1-full.art.00280",
+      "B1-full.art.00285",
+      "B1-full.art.00300",
+      "B1-full.art.00330",
+      "B1-full.art.00360",
+      "B1-full.art.00415",
+      "B1-full.art.00485",
+      "B1-full.art.00545",
+      "B1-full.art.00595",
+      "B1-full.art.00660",
+      "B1-full.art.00715",
+      "B1-full.art.00750",
+      "B1-full.art.00805",
+      "B1-full.art.00840",
+      "B1-full.art.00905"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0011",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Shor"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00014"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0012",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Shor"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00014",
+      "B1-full.art.00133",
+      "B1-full.art.00199",
+      "B1-full.art.00244",
+      "B1-full.art.00248",
+      "B1-full.art.00254",
+      "B1-full.art.00254",
+      "B1-full.art.00259",
+      "B1-full.art.00264",
+      "B1-full.art.00267",
+      "B1-full.art.00274",
+      "B1-full.art.00277",
+      "B1-full.art.00284",
+      "B1-full.art.00299",
+      "B1-full.art.00329",
+      "B1-full.art.00359",
+      "B1-full.art.00414",
+      "B1-full.art.00483",
+      "B1-full.art.00544",
+      "B1-full.art.00593",
+      "B1-full.art.00658",
+      "B1-full.art.00712",
+      "B1-full.art.00748",
+      "B1-full.art.00802",
+      "B1-full.art.00839",
+      "B1-full.art.00904"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0013",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Tetrahedral"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00020"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0014",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Tetrahedral"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00020",
+      "B1-full.art.00140",
+      "B1-full.art.00205",
+      "B1-full.art.00260",
+      "B1-full.art.00290",
+      "B1-full.art.00295",
+      "B1-full.art.00300",
+      "B1-full.art.00305",
+      "B1-full.art.00310",
+      "B1-full.art.00315",
+      "B1-full.art.00365",
+      "B1-full.art.00420",
+      "B1-full.art.00490",
+      "B1-full.art.00550",
+      "B1-full.art.00600",
+      "B1-full.art.00665",
+      "B1-full.art.00755",
+      "B1-full.art.00845",
+      "B1-full.art.00910"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0015",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Tetrahedral"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00019"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0016",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Tetrahedral"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00019",
+      "B1-full.art.00138",
+      "B1-full.art.00204",
+      "B1-full.art.00259",
+      "B1-full.art.00289",
+      "B1-full.art.00294",
+      "B1-full.art.00299",
+      "B1-full.art.00302",
+      "B1-full.art.00307",
+      "B1-full.art.00314",
+      "B1-full.art.00362",
+      "B1-full.art.00419",
+      "B1-full.art.00489",
+      "B1-full.art.00549",
+      "B1-full.art.00599",
+      "B1-full.art.00664",
+      "B1-full.art.00752",
+      "B1-full.art.00844",
+      "B1-full.art.00909"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0017",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Hamming"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00025"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0018",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Hamming"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00025",
+      "B1-full.art.00320",
+      "B1-full.art.00325",
+      "B1-full.art.00330",
+      "B1-full.art.00335",
+      "B1-full.art.00340",
+      "B1-full.art.00345"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0019",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Hamming"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00023"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0020",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Hamming"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00023",
+      "B1-full.art.00319",
+      "B1-full.art.00322",
+      "B1-full.art.00329",
+      "B1-full.art.00334",
+      "B1-full.art.00337",
+      "B1-full.art.00344"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0021",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Carbon"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00030"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0022",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Carbon"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00030",
+      "B1-full.art.00350",
+      "B1-full.art.00355",
+      "B1-full.art.00360",
+      "B1-full.art.00365",
+      "B1-full.art.00370",
+      "B1-full.art.00375",
+      "B1-full.art.00380"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0023",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Carbon"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00029"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0024",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Carbon"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00029",
+      "B1-full.art.00349",
+      "B1-full.art.00354",
+      "B1-full.art.00359",
+      "B1-full.art.00362",
+      "B1-full.art.00369",
+      "B1-full.art.00374",
+      "B1-full.art.00379"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0025",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Golay"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00035"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0026",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Golay"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00035",
+      "B1-full.art.00145",
+      "B1-full.art.00210",
+      "B1-full.art.00385",
+      "B1-full.art.00390",
+      "B1-full.art.00395",
+      "B1-full.art.00400",
+      "B1-full.art.00425",
+      "B1-full.art.00495",
+      "B1-full.art.00555",
+      "B1-full.art.00605",
+      "B1-full.art.00670",
+      "B1-full.art.00760",
+      "B1-full.art.00915"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0027",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Golay"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00033"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0028",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Golay"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00033",
+      "B1-full.art.00142",
+      "B1-full.art.00207",
+      "B1-full.art.00384",
+      "B1-full.art.00387",
+      "B1-full.art.00392",
+      "B1-full.art.00397",
+      "B1-full.art.00424",
+      "B1-full.art.00494",
+      "B1-full.art.00552",
+      "B1-full.art.00604",
+      "B1-full.art.00667",
+      "B1-full.art.00757",
+      "B1-full.art.00914"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0029",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "BB Code"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00040",
+      "B1-full.art.00045"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0030",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "BB Code n=72"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00040"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0031",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "BB Code"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00039",
+      "B1-full.art.00044"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0032",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "BB Code n=72"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00039"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0033",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "BB Code n=90"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00045"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0034",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "BB Code n=90"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00044"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0035",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Iceberg Code"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00050",
+      "B1-full.art.00055",
+      "B1-full.art.00060"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0036",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Iceberg Code m=2"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00050",
+      "B1-full.art.00405",
+      "B1-full.art.00410",
+      "B1-full.art.00415",
+      "B1-full.art.00420",
+      "B1-full.art.00425",
+      "B1-full.art.00430",
+      "B1-full.art.00435",
+      "B1-full.art.00440",
+      "B1-full.art.00445",
+      "B1-full.art.00450",
+      "B1-full.art.00455",
+      "B1-full.art.00460",
+      "B1-full.art.00465",
+      "B1-full.art.00470"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0037",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Iceberg Code"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00048",
+      "B1-full.art.00053",
+      "B1-full.art.00058"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0038",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Iceberg Code m=2"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00048",
+      "B1-full.art.00404",
+      "B1-full.art.00409",
+      "B1-full.art.00414",
+      "B1-full.art.00419",
+      "B1-full.art.00424",
+      "B1-full.art.00429",
+      "B1-full.art.00434",
+      "B1-full.art.00439",
+      "B1-full.art.00444",
+      "B1-full.art.00449",
+      "B1-full.art.00454",
+      "B1-full.art.00457",
+      "B1-full.art.00464",
+      "B1-full.art.00469"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0039",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Iceberg Code m=3"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00055",
+      "B1-full.art.00475",
+      "B1-full.art.00480",
+      "B1-full.art.00485",
+      "B1-full.art.00490",
+      "B1-full.art.00495",
+      "B1-full.art.00500",
+      "B1-full.art.00505",
+      "B1-full.art.00510",
+      "B1-full.art.00515",
+      "B1-full.art.00520",
+      "B1-full.art.00525",
+      "B1-full.art.00530"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0040",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Iceberg Code m=3"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00053",
+      "B1-full.art.00474",
+      "B1-full.art.00479",
+      "B1-full.art.00483",
+      "B1-full.art.00489",
+      "B1-full.art.00494",
+      "B1-full.art.00499",
+      "B1-full.art.00504",
+      "B1-full.art.00509",
+      "B1-full.art.00514",
+      "B1-full.art.00519",
+      "B1-full.art.00524",
+      "B1-full.art.00529"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0041",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Iceberg Code m=4"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00060",
+      "B1-full.art.00535",
+      "B1-full.art.00540",
+      "B1-full.art.00545",
+      "B1-full.art.00550",
+      "B1-full.art.00555",
+      "B1-full.art.00560",
+      "B1-full.art.00565",
+      "B1-full.art.00570",
+      "B1-full.art.00575",
+      "B1-full.art.00580"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0042",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Iceberg Code m=4"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00058",
+      "B1-full.art.00534",
+      "B1-full.art.00539",
+      "B1-full.art.00544",
+      "B1-full.art.00549",
+      "B1-full.art.00552",
+      "B1-full.art.00559",
+      "B1-full.art.00562",
+      "B1-full.art.00567",
+      "B1-full.art.00574",
+      "B1-full.art.00579"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0043",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Hypercube Code"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00065",
+      "B1-full.art.00070"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0044",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Hypercube Code l=1"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00065",
+      "B1-full.art.00585",
+      "B1-full.art.00590",
+      "B1-full.art.00595",
+      "B1-full.art.00600",
+      "B1-full.art.00605",
+      "B1-full.art.00610",
+      "B1-full.art.00615",
+      "B1-full.art.00620",
+      "B1-full.art.00625",
+      "B1-full.art.00630",
+      "B1-full.art.00635",
+      "B1-full.art.00640"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0045",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Hypercube Code"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00063",
+      "B1-full.art.00068"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0046",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Hypercube Code l=1"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00063",
+      "B1-full.art.00584",
+      "B1-full.art.00589",
+      "B1-full.art.00593",
+      "B1-full.art.00599",
+      "B1-full.art.00604",
+      "B1-full.art.00609",
+      "B1-full.art.00614",
+      "B1-full.art.00619",
+      "B1-full.art.00624",
+      "B1-full.art.00629",
+      "B1-full.art.00634",
+      "B1-full.art.00639"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0047",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Hypercube Code l=2"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00070",
+      "B1-full.art.00645"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0048",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Hypercube Code l=2"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00068",
+      "B1-full.art.00644"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0049",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Hex Color Code"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00075",
+      "B1-full.art.00080",
+      "B1-full.art.00085"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0050",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Hex Color Code d=3"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00075",
+      "B1-full.art.00150",
+      "B1-full.art.00215",
+      "B1-full.art.00265",
+      "B1-full.art.00305",
+      "B1-full.art.00335",
+      "B1-full.art.00370",
+      "B1-full.art.00395",
+      "B1-full.art.00430",
+      "B1-full.art.00500",
+      "B1-full.art.00560",
+      "B1-full.art.00610",
+      "B1-full.art.00650",
+      "B1-full.art.00655",
+      "B1-full.art.00660",
+      "B1-full.art.00665",
+      "B1-full.art.00670",
+      "B1-full.art.00675",
+      "B1-full.art.00675",
+      "B1-full.art.00680",
+      "B1-full.art.00685",
+      "B1-full.art.00690",
+      "B1-full.art.00695",
+      "B1-full.art.00700",
+      "B1-full.art.00720",
+      "B1-full.art.00765",
+      "B1-full.art.00810",
+      "B1-full.art.00850",
+      "B1-full.art.00885",
+      "B1-full.art.00920"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0051",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Hex Color Code"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00073",
+      "B1-full.art.00079",
+      "B1-full.art.00084"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0052",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Hex Color Code d=3"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00073",
+      "B1-full.art.00149",
+      "B1-full.art.00214",
+      "B1-full.art.00264",
+      "B1-full.art.00302",
+      "B1-full.art.00334",
+      "B1-full.art.00369",
+      "B1-full.art.00392",
+      "B1-full.art.00429",
+      "B1-full.art.00499",
+      "B1-full.art.00559",
+      "B1-full.art.00609",
+      "B1-full.art.00649",
+      "B1-full.art.00654",
+      "B1-full.art.00658",
+      "B1-full.art.00664",
+      "B1-full.art.00667",
+      "B1-full.art.00674",
+      "B1-full.art.00674",
+      "B1-full.art.00677",
+      "B1-full.art.00684",
+      "B1-full.art.00687",
+      "B1-full.art.00693",
+      "B1-full.art.00699",
+      "B1-full.art.00717",
+      "B1-full.art.00764",
+      "B1-full.art.00809",
+      "B1-full.art.00849",
+      "B1-full.art.00884",
+      "B1-full.art.00919"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0053",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Hex Color Code d=5"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00080",
+      "B1-full.art.00155",
+      "B1-full.art.00220",
+      "B1-full.art.00270",
+      "B1-full.art.00435",
+      "B1-full.art.00505",
+      "B1-full.art.00565",
+      "B1-full.art.00615",
+      "B1-full.art.00680",
+      "B1-full.art.00705",
+      "B1-full.art.00710",
+      "B1-full.art.00715",
+      "B1-full.art.00720",
+      "B1-full.art.00725",
+      "B1-full.art.00730",
+      "B1-full.art.00770",
+      "B1-full.art.00855",
+      "B1-full.art.00925"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0054",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Hex Color Code d=5"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00079",
+      "B1-full.art.00152",
+      "B1-full.art.00217",
+      "B1-full.art.00267",
+      "B1-full.art.00434",
+      "B1-full.art.00504",
+      "B1-full.art.00562",
+      "B1-full.art.00614",
+      "B1-full.art.00677",
+      "B1-full.art.00704",
+      "B1-full.art.00707",
+      "B1-full.art.00712",
+      "B1-full.art.00717",
+      "B1-full.art.00722",
+      "B1-full.art.00727",
+      "B1-full.art.00769",
+      "B1-full.art.00854",
+      "B1-full.art.00924"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0055",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Hex Color Code d=7"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00085",
+      "B1-full.art.00160",
+      "B1-full.art.00440",
+      "B1-full.art.00735",
+      "B1-full.art.00930"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0056",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Hex Color Code d=7"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00084",
+      "B1-full.art.00159",
+      "B1-full.art.00439",
+      "B1-full.art.00732",
+      "B1-full.art.00929"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0057",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Square Octagon Color Code"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00090",
+      "B1-full.art.00095",
+      "B1-full.art.00100"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0058",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Square Octagon Color Code d=3"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00090",
+      "B1-full.art.00165",
+      "B1-full.art.00225",
+      "B1-full.art.00275",
+      "B1-full.art.00310",
+      "B1-full.art.00340",
+      "B1-full.art.00375",
+      "B1-full.art.00400",
+      "B1-full.art.00445",
+      "B1-full.art.00510",
+      "B1-full.art.00570",
+      "B1-full.art.00620",
+      "B1-full.art.00685",
+      "B1-full.art.00725",
+      "B1-full.art.00740",
+      "B1-full.art.00745",
+      "B1-full.art.00750",
+      "B1-full.art.00755",
+      "B1-full.art.00760",
+      "B1-full.art.00765",
+      "B1-full.art.00770",
+      "B1-full.art.00775",
+      "B1-full.art.00775",
+      "B1-full.art.00780",
+      "B1-full.art.00785",
+      "B1-full.art.00790",
+      "B1-full.art.00815",
+      "B1-full.art.00860",
+      "B1-full.art.00890",
+      "B1-full.art.00935"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0059",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Square Octagon Color Code"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00088",
+      "B1-full.art.00093",
+      "B1-full.art.00099"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0060",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Square Octagon Color Code d=3"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00088",
+      "B1-full.art.00164",
+      "B1-full.art.00223",
+      "B1-full.art.00274",
+      "B1-full.art.00307",
+      "B1-full.art.00337",
+      "B1-full.art.00374",
+      "B1-full.art.00397",
+      "B1-full.art.00444",
+      "B1-full.art.00509",
+      "B1-full.art.00567",
+      "B1-full.art.00619",
+      "B1-full.art.00684",
+      "B1-full.art.00722",
+      "B1-full.art.00739",
+      "B1-full.art.00744",
+      "B1-full.art.00748",
+      "B1-full.art.00752",
+      "B1-full.art.00757",
+      "B1-full.art.00764",
+      "B1-full.art.00769",
+      "B1-full.art.00773",
+      "B1-full.art.00773",
+      "B1-full.art.00777",
+      "B1-full.art.00783",
+      "B1-full.art.00789",
+      "B1-full.art.00814",
+      "B1-full.art.00859",
+      "B1-full.art.00887",
+      "B1-full.art.00934"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0061",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Square Octagon Color Code d=5"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00095",
+      "B1-full.art.00170",
+      "B1-full.art.00230",
+      "B1-full.art.00280",
+      "B1-full.art.00450",
+      "B1-full.art.00515",
+      "B1-full.art.00575",
+      "B1-full.art.00625",
+      "B1-full.art.00690",
+      "B1-full.art.00780",
+      "B1-full.art.00795",
+      "B1-full.art.00800",
+      "B1-full.art.00805",
+      "B1-full.art.00810",
+      "B1-full.art.00815",
+      "B1-full.art.00820",
+      "B1-full.art.00865",
+      "B1-full.art.00940"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0062",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Square Octagon Color Code d=5"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00093",
+      "B1-full.art.00169",
+      "B1-full.art.00229",
+      "B1-full.art.00277",
+      "B1-full.art.00449",
+      "B1-full.art.00514",
+      "B1-full.art.00574",
+      "B1-full.art.00624",
+      "B1-full.art.00687",
+      "B1-full.art.00777",
+      "B1-full.art.00794",
+      "B1-full.art.00797",
+      "B1-full.art.00802",
+      "B1-full.art.00809",
+      "B1-full.art.00814",
+      "B1-full.art.00819",
+      "B1-full.art.00864",
+      "B1-full.art.00939"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0063",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Square Octagon Color Code d=7"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00100",
+      "B1-full.art.00175",
+      "B1-full.art.00455",
+      "B1-full.art.00520",
+      "B1-full.art.00630",
+      "B1-full.art.00825",
+      "B1-full.art.00945"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0064",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Square Octagon Color Code d=7"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00099",
+      "B1-full.art.00174",
+      "B1-full.art.00454",
+      "B1-full.art.00519",
+      "B1-full.art.00629",
+      "B1-full.art.00824",
+      "B1-full.art.00944"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0065",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Rotated Surface Code"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00105",
+      "B1-full.art.00110",
+      "B1-full.art.00115"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0066",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Rotated Surface Code d=3"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00105",
+      "B1-full.art.00180",
+      "B1-full.art.00235",
+      "B1-full.art.00285",
+      "B1-full.art.00315",
+      "B1-full.art.00345",
+      "B1-full.art.00380",
+      "B1-full.art.00460",
+      "B1-full.art.00525",
+      "B1-full.art.00580",
+      "B1-full.art.00635",
+      "B1-full.art.00695",
+      "B1-full.art.00730",
+      "B1-full.art.00785",
+      "B1-full.art.00820",
+      "B1-full.art.00830",
+      "B1-full.art.00835",
+      "B1-full.art.00840",
+      "B1-full.art.00845",
+      "B1-full.art.00850",
+      "B1-full.art.00855",
+      "B1-full.art.00860",
+      "B1-full.art.00865",
+      "B1-full.art.00870",
+      "B1-full.art.00870",
+      "B1-full.art.00950"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0067",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "Rotated Surface Code"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00103",
+      "B1-full.art.00109",
+      "B1-full.art.00114"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0068",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Rotated Surface Code d=3"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00103",
+      "B1-full.art.00179",
+      "B1-full.art.00234",
+      "B1-full.art.00284",
+      "B1-full.art.00314",
+      "B1-full.art.00344",
+      "B1-full.art.00379",
+      "B1-full.art.00457",
+      "B1-full.art.00524",
+      "B1-full.art.00579",
+      "B1-full.art.00634",
+      "B1-full.art.00693",
+      "B1-full.art.00727",
+      "B1-full.art.00783",
+      "B1-full.art.00819",
+      "B1-full.art.00829",
+      "B1-full.art.00832",
+      "B1-full.art.00839",
+      "B1-full.art.00844",
+      "B1-full.art.00849",
+      "B1-full.art.00854",
+      "B1-full.art.00859",
+      "B1-full.art.00864",
+      "B1-full.art.00869",
+      "B1-full.art.00869",
+      "B1-full.art.00947"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0069",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Rotated Surface Code d=5"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00110",
+      "B1-full.art.00185",
+      "B1-full.art.00240",
+      "B1-full.art.00465",
+      "B1-full.art.00530",
+      "B1-full.art.00640",
+      "B1-full.art.00700",
+      "B1-full.art.00790",
+      "B1-full.art.00875",
+      "B1-full.art.00880",
+      "B1-full.art.00885",
+      "B1-full.art.00890",
+      "B1-full.art.00955"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0070",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Rotated Surface Code d=5"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00109",
+      "B1-full.art.00184",
+      "B1-full.art.00239",
+      "B1-full.art.00464",
+      "B1-full.art.00529",
+      "B1-full.art.00639",
+      "B1-full.art.00699",
+      "B1-full.art.00789",
+      "B1-full.art.00872",
+      "B1-full.art.00879",
+      "B1-full.art.00884",
+      "B1-full.art.00887",
+      "B1-full.art.00954"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0071",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Rotated Surface Code d=7"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00115",
+      "B1-full.art.00470",
+      "B1-full.art.00960"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0072",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Rotated Surface Code d=7"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00114",
+      "B1-full.art.00469",
+      "B1-full.art.00959"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0073",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "4-Qubit Detector Code"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00120"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0074",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "4-Qubit Detector Code"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00120",
+      "B1-full.art.00895",
+      "B1-full.art.00900",
+      "B1-full.art.00905",
+      "B1-full.art.00910",
+      "B1-full.art.00915",
+      "B1-full.art.00920",
+      "B1-full.art.00925",
+      "B1-full.art.00930",
+      "B1-full.art.00935",
+      "B1-full.art.00940",
+      "B1-full.art.00945",
+      "B1-full.art.00950",
+      "B1-full.art.00955",
+      "B1-full.art.00960"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0075",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "4-Qubit Detector Code"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00118"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0076",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "4-Qubit Detector Code"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00118",
+      "B1-full.art.00894",
+      "B1-full.art.00899",
+      "B1-full.art.00904",
+      "B1-full.art.00909",
+      "B1-full.art.00914",
+      "B1-full.art.00919",
+      "B1-full.art.00924",
+      "B1-full.art.00929",
+      "B1-full.art.00934",
+      "B1-full.art.00939",
+      "B1-full.art.00944",
+      "B1-full.art.00947",
+      "B1-full.art.00954",
+      "B1-full.art.00959"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0077",
+    "statement": "action 'peephole' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "tensor_product"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00125",
+      "B1-full.art.00130",
+      "B1-full.art.00135",
+      "B1-full.art.00140",
+      "B1-full.art.00145",
+      "B1-full.art.00150",
+      "B1-full.art.00155",
+      "B1-full.art.00160",
+      "B1-full.art.00165",
+      "B1-full.art.00170",
+      "B1-full.art.00175",
+      "B1-full.art.00180",
+      "B1-full.art.00185",
+      "B1-full.art.00190",
+      "B1-full.art.00195",
+      "B1-full.art.00200",
+      "B1-full.art.00205",
+      "B1-full.art.00210",
+      "B1-full.art.00215",
+      "B1-full.art.00220",
+      "B1-full.art.00225",
+      "B1-full.art.00230",
+      "B1-full.art.00235",
+      "B1-full.art.00240",
+      "B1-full.art.00245",
+      "B1-full.art.00250",
+      "B1-full.art.00255",
+      "B1-full.art.00260",
+      "B1-full.art.00265",
+      "B1-full.art.00270",
+      "B1-full.art.00275",
+      "B1-full.art.00280",
+      "B1-full.art.00285",
+      "B1-full.art.00290",
+      "B1-full.art.00295",
+      "B1-full.art.00300",
+      "B1-full.art.00305",
+      "B1-full.art.00310",
+      "B1-full.art.00315",
+      "B1-full.art.00320",
+      "B1-full.art.00325",
+      "B1-full.art.00330",
+      "B1-full.art.00335",
+      "B1-full.art.00340",
+      "B1-full.art.00345",
+      "B1-full.art.00350",
+      "B1-full.art.00355",
+      "B1-full.art.00360",
+      "B1-full.art.00365",
+      "B1-full.art.00370",
+      "B1-full.art.00375",
+      "B1-full.art.00380",
+      "B1-full.art.00385",
+      "B1-full.art.00390",
+      "B1-full.art.00395",
+      "B1-full.art.00400",
+      "B1-full.art.00405",
+      "B1-full.art.00410",
+      "B1-full.art.00415",
+      "B1-full.art.00420",
+      "B1-full.art.00425",
+      "B1-full.art.00430",
+      "B1-full.art.00435",
+      "B1-full.art.00440",
+      "B1-full.art.00445",
+      "B1-full.art.00450",
+      "B1-full.art.00455",
+      "B1-full.art.00460",
+      "B1-full.art.00465",
+      "B1-full.art.00470",
+      "B1-full.art.00475",
+      "B1-full.art.00480",
+      "B1-full.art.00485",
+      "B1-full.art.00490",
+      "B1-full.art.00495",
+      "B1-full.art.00500",
+      "B1-full.art.00505",
+      "B1-full.art.00510",
+      "B1-full.art.00515",
+      "B1-full.art.00520",
+      "B1-full.art.00525",
+      "B1-full.art.00530",
+      "B1-full.art.00535",
+      "B1-full.art.00540",
+      "B1-full.art.00545",
+      "B1-full.art.00550",
+      "B1-full.art.00555",
+      "B1-full.art.00560",
+      "B1-full.art.00565",
+      "B1-full.art.00570",
+      "B1-full.art.00575",
+      "B1-full.art.00580",
+      "B1-full.art.00585",
+      "B1-full.art.00590",
+      "B1-full.art.00595",
+      "B1-full.art.00600",
+      "B1-full.art.00605",
+      "B1-full.art.00610",
+      "B1-full.art.00615",
+      "B1-full.art.00620",
+      "B1-full.art.00625",
+      "B1-full.art.00630",
+      "B1-full.art.00635",
+      "B1-full.art.00640",
+      "B1-full.art.00645",
+      "B1-full.art.00650",
+      "B1-full.art.00655",
+      "B1-full.art.00660",
+      "B1-full.art.00665",
+      "B1-full.art.00670",
+      "B1-full.art.00675",
+      "B1-full.art.00680",
+      "B1-full.art.00685",
+      "B1-full.art.00690",
+      "B1-full.art.00695",
+      "B1-full.art.00700",
+      "B1-full.art.00705",
+      "B1-full.art.00710",
+      "B1-full.art.00715",
+      "B1-full.art.00720",
+      "B1-full.art.00725",
+      "B1-full.art.00730",
+      "B1-full.art.00735",
+      "B1-full.art.00740",
+      "B1-full.art.00745",
+      "B1-full.art.00750",
+      "B1-full.art.00755",
+      "B1-full.art.00760",
+      "B1-full.art.00765",
+      "B1-full.art.00770",
+      "B1-full.art.00775",
+      "B1-full.art.00780",
+      "B1-full.art.00785",
+      "B1-full.art.00790",
+      "B1-full.art.00795",
+      "B1-full.art.00800",
+      "B1-full.art.00805",
+      "B1-full.art.00810",
+      "B1-full.art.00815",
+      "B1-full.art.00820",
+      "B1-full.art.00825",
+      "B1-full.art.00830",
+      "B1-full.art.00835",
+      "B1-full.art.00840",
+      "B1-full.art.00845",
+      "B1-full.art.00850",
+      "B1-full.art.00855",
+      "B1-full.art.00860",
+      "B1-full.art.00865",
+      "B1-full.art.00870",
+      "B1-full.art.00875",
+      "B1-full.art.00880",
+      "B1-full.art.00885",
+      "B1-full.art.00890",
+      "B1-full.art.00895",
+      "B1-full.art.00900",
+      "B1-full.art.00905",
+      "B1-full.art.00910",
+      "B1-full.art.00915",
+      "B1-full.art.00920",
+      "B1-full.art.00925",
+      "B1-full.art.00930",
+      "B1-full.art.00935",
+      "B1-full.art.00940",
+      "B1-full.art.00945",
+      "B1-full.art.00950",
+      "B1-full.art.00955",
+      "B1-full.art.00960"
+    ],
+    "status": "invalidated"
+  },
+  {
+    "claim_id": "claim-0078",
+    "statement": "action 'targeted_rewrite' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "tensor_product"
+    },
+    "supporting": [],
+    "refuting": [
+      "B1-full.art.00124",
+      "B1-full.art.00129",
+      "B1-full.art.00133",
+      "B1-full.art.00138",
+      "B1-full.art.00142",
+      "B1-full.art.00149",
+      "B1-full.art.00152",
+      "B1-full.art.00159",
+      "B1-full.art.00164",
+      "B1-full.art.00169",
+      "B1-full.art.00174",
+      "B1-full.art.00179",
+      "B1-full.art.00184",
+      "B1-full.art.00189",
+      "B1-full.art.00194",
+      "B1-full.art.00199",
+      "B1-full.art.00204",
+      "B1-full.art.00207",
+      "B1-full.art.00214",
+      "B1-full.art.00217",
+      "B1-full.art.00223",
+      "B1-full.art.00229",
+      "B1-full.art.00234",
+      "B1-full.art.00239",
+      "B1-full.art.00244",
+      "B1-full.art.00248",
+      "B1-full.art.00254",
+      "B1-full.art.00259",
+      "B1-full.art.00264",
+      "B1-full.art.00267",
+      "B1-full.art.00274",
+      "B1-full.art.00277",
+      "B1-full.art.00284",
+      "B1-full.art.00289",
+      "B1-full.art.00294",
+      "B1-full.art.00299",
+      "B1-full.art.00302",
+      "B1-full.art.00307",
+      "B1-full.art.00314",
+      "B1-full.art.00319",
+      "B1-full.art.00322",
+      "B1-full.art.00329",
+      "B1-full.art.00334",
+      "B1-full.art.00337",
+      "B1-full.art.00344",
+      "B1-full.art.00349",
+      "B1-full.art.00354",
+      "B1-full.art.00359",
+      "B1-full.art.00362",
+      "B1-full.art.00369",
+      "B1-full.art.00374",
+      "B1-full.art.00379",
+      "B1-full.art.00384",
+      "B1-full.art.00387",
+      "B1-full.art.00392",
+      "B1-full.art.00397",
+      "B1-full.art.00404",
+      "B1-full.art.00409",
+      "B1-full.art.00414",
+      "B1-full.art.00419",
+      "B1-full.art.00424",
+      "B1-full.art.00429",
+      "B1-full.art.00434",
+      "B1-full.art.00439",
+      "B1-full.art.00444",
+      "B1-full.art.00449",
+      "B1-full.art.00454",
+      "B1-full.art.00457",
+      "B1-full.art.00464",
+      "B1-full.art.00469",
+      "B1-full.art.00474",
+      "B1-full.art.00479",
+      "B1-full.art.00483",
+      "B1-full.art.00489",
+      "B1-full.art.00494",
+      "B1-full.art.00499",
+      "B1-full.art.00504",
+      "B1-full.art.00509",
+      "B1-full.art.00514",
+      "B1-full.art.00519",
+      "B1-full.art.00524",
+      "B1-full.art.00529",
+      "B1-full.art.00534",
+      "B1-full.art.00539",
+      "B1-full.art.00544",
+      "B1-full.art.00549",
+      "B1-full.art.00552",
+      "B1-full.art.00559",
+      "B1-full.art.00562",
+      "B1-full.art.00567",
+      "B1-full.art.00574",
+      "B1-full.art.00579",
+      "B1-full.art.00584",
+      "B1-full.art.00589",
+      "B1-full.art.00593",
+      "B1-full.art.00599",
+      "B1-full.art.00604",
+      "B1-full.art.00609",
+      "B1-full.art.00614",
+      "B1-full.art.00619",
+      "B1-full.art.00624",
+      "B1-full.art.00629",
+      "B1-full.art.00634",
+      "B1-full.art.00639",
+      "B1-full.art.00644",
+      "B1-full.art.00649",
+      "B1-full.art.00654",
+      "B1-full.art.00658",
+      "B1-full.art.00664",
+      "B1-full.art.00667",
+      "B1-full.art.00674",
+      "B1-full.art.00677",
+      "B1-full.art.00684",
+      "B1-full.art.00687",
+      "B1-full.art.00693",
+      "B1-full.art.00699",
+      "B1-full.art.00704",
+      "B1-full.art.00707",
+      "B1-full.art.00712",
+      "B1-full.art.00717",
+      "B1-full.art.00722",
+      "B1-full.art.00727",
+      "B1-full.art.00732",
+      "B1-full.art.00739",
+      "B1-full.art.00744",
+      "B1-full.art.00748",
+      "B1-full.art.00752",
+      "B1-full.art.00757",
+      "B1-full.art.00764",
+      "B1-full.art.00769",
+      "B1-full.art.00773",
+      "B1-full.art.00777",
+      "B1-full.art.00783",
+      "B1-full.art.00789",
+      "B1-full.art.00794",
+      "B1-full.art.00797",
+      "B1-full.art.00802",
+      "B1-full.art.00809",
+      "B1-full.art.00814",
+      "B1-full.art.00819",
+      "B1-full.art.00824",
+      "B1-full.art.00829",
+      "B1-full.art.00832",
+      "B1-full.art.00839",
+      "B1-full.art.00844",
+      "B1-full.art.00849",
+      "B1-full.art.00854",
+      "B1-full.art.00859",
+      "B1-full.art.00864",
+      "B1-full.art.00869",
+      "B1-full.art.00872",
+      "B1-full.art.00879",
+      "B1-full.art.00884",
+      "B1-full.art.00887",
+      "B1-full.art.00894",
+      "B1-full.art.00899",
+      "B1-full.art.00904",
+      "B1-full.art.00909",
+      "B1-full.art.00914",
+      "B1-full.art.00919",
+      "B1-full.art.00924",
+      "B1-full.art.00929",
+      "B1-full.art.00934",
+      "B1-full.art.00939",
+      "B1-full.art.00944",
+      "B1-full.art.00947",
+      "B1-full.art.00954",
+      "B1-full.art.00959"
+    ],
+    "status": "invalidated"
+  }
+]

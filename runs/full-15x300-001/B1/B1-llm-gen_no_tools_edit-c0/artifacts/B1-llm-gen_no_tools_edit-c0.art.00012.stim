@@ -1,0 +1,10 @@
+We need a state stabilized by XXXXXX and ZZZZZZ on 6 qubits. These commute (6 is even overlap). The state is any +1 eigenstate of both, so a GHZ-like state works.
+GHZ state (|000000>+|111111>)/√2 has stabilizers XXXXXX and ZZ on pairs, so ZZZZZZ is the product of the pairs (an even number of Z's gives +1). This works.
+Circuit: H 0, then CX 0 1, CX 0 2, CX 0 3, CX 0 4, CX 0 5.
+Check: XXXXXX is +1 on the GHZ state, and ZZZZZZ = (Z0Z1)(Z2Z3)(Z4Z5), which is +1.
+H 0
+CX 0 1
+CX 0 2
+CX 0 3
+CX 0 4
+CX 0 5

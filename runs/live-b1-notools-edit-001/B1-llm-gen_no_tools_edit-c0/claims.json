@@ -1,0 +1,155 @@
+[
+  {
+    "claim_id": "claim-0001",
+    "statement": "action 'llm_propose' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "tensor_product"
+    },
+    "supporting": [
+      "B1-llm-gen_no_tools_edit-c0.art.00001",
+      "B1-llm-gen_no_tools_edit-c0.art.00002",
+      "B1-llm-gen_no_tools_edit-c0.art.00003",
+      "B1-llm-gen_no_tools_edit-c0.art.00004",
+      "B1-llm-gen_no_tools_edit-c0.art.00005",
+      "B1-llm-gen_no_tools_edit-c0.art.00006",
+      "B1-llm-gen_no_tools_edit-c0.art.00007"
+    ],
+    "refuting": [],
+    "status": "active"
+  },
+  {
+    "claim_id": "claim-0002",
+    "statement": "action 'llm_propose' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Iceberg Code m=2"
+    },
+    "supporting": [
+      "B1-llm-gen_no_tools_edit-c0.art.00001"
+    ],
+    "refuting": [],
+    "status": "active"
+  },
+  {
+    "claim_id": "claim-0003",
+    "statement": "action 'llm_propose' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Shor"
+    },
+    "supporting": [
+      "B1-llm-gen_no_tools_edit-c0.art.00001"
+    ],
+    "refuting": [],
+    "status": "active"
+  },
+  {
+    "claim_id": "claim-0004",
+    "statement": "action 'llm_propose' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Iceberg Code m=3"
+    },
+    "supporting": [
+      "B1-llm-gen_no_tools_edit-c0.art.00002"
+    ],
+    "refuting": [],
+    "status": "active"
+  },
+  {
+    "claim_id": "claim-0005",
+    "statement": "action 'llm_propose' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Square Octagon Color Code d=5"
+    },
+    "supporting": [
+      "B1-llm-gen_no_tools_edit-c0.art.00002"
+    ],
+    "refuting": [],
+    "status": "active"
+  },
+  {
+    "claim_id": "claim-0006",
+    "statement": "action 'llm_propose' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Iceberg Code m=4"
+    },
+    "supporting": [
+      "B1-llm-gen_no_tools_edit-c0.art.00003",
+      "B1-llm-gen_no_tools_edit-c0.art.00004",
+      "B1-llm-gen_no_tools_edit-c0.art.00005"
+    ],
+    "refuting": [],
+    "status": "active"
+  },
+  {
+    "claim_id": "claim-0007",
+    "statement": "action 'llm_propose' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Steane"
+    },
+    "supporting": [
+      "B1-llm-gen_no_tools_edit-c0.art.00003"
+    ],
+    "refuting": [],
+    "status": "active"
+  },
+  {
+    "claim_id": "claim-0008",
+    "statement": "action 'llm_propose' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Tetrahedral"
+    },
+    "supporting": [
+      "B1-llm-gen_no_tools_edit-c0.art.00004",
+      "B1-llm-gen_no_tools_edit-c0.art.00006"
+    ],
+    "refuting": [],
+    "status": "active"
+  },
+  {
+    "claim_id": "claim-0009",
+    "statement": "action 'llm_propose' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Golay"
+    },
+    "supporting": [
+      "B1-llm-gen_no_tools_edit-c0.art.00005"
+    ],
+    "refuting": [],
+    "status": "active"
+  },
+  {
+    "claim_id": "claim-0010",
+    "statement": "action 'llm_propose' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Square Octagon Color Code d=3"
+    },
+    "supporting": [
+      "B1-llm-gen_no_tools_edit-c0.art.00006",
+      "B1-llm-gen_no_tools_edit-c0.art.00007"
+    ],
+    "refuting": [],
+    "status": "active"
+  },
+  {
+    "claim_id": "claim-0011",
+    "statement": "action 'llm_propose' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "4-Qubit Detector Code"
+    },
+    "supporting": [
+      "B1-llm-gen_no_tools_edit-c0.art.00007"
+    ],
+    "refuting": [],
+    "status": "active"
+  }
+]

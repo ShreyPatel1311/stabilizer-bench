@@ -1,0 +1,14 @@
+I could not verify a flagged design here, so this circuit is not a confirmed solution: it is a minimal attempt that keeps the original state preparation intact and adds one flag.
+Approach: the flag (qubit 8) is entangled with qubit 0 before and after the fan-out, so that faults on qubit 0 in the middle of the circuit flip it. CX 0 8 at the start and CX 0 8 at the end cancel for the no-fault case. An X error on qubit 0 in between flips the flag, because X on the control propagates to the target. A Z error on qubit 0 does not flip it. With no fault, the flag stays in |0>, a Z eigenstate.
+The original circuit is "H 0; CX 0 1 ... 0 7; CX 2 1 ... 7 1". Adding the flag CXs around the fan-out gives:
+H 0
+CX 0 8
+CX 0 1 0 2 0 3 0 4 0 5 0 6 0 7
+CX 0 8
+CX 2 1 3 1 4 1 5 1 6 1 7 1
+The flag CXs sit before and after the fan-out, so the state on qubits 0–7 is unchanged. Faults at the CX 0 k gates that put an X on qubit 0 will flip the flag at the final CX 0 8. Z faults and faults on the targets are not flagged, so the score will be only partial.
+H 0
+CX 0 8
+CX 0 1 0 2 0 3 0 4 0 5 0 6 0 7
+CX 0 8
+CX 2 1 3 1 4 1 5 1 6 1 7 1

@@ -1,0 +1,109 @@
+{
+ "note": "B2 codes stopped by the per-process spending cap on 2026-11-14: every code after the cap was reached (no model calls) plus the code in progress at that moment; rerun with the same settings, the rerun replaces them",
+ "codes": [
+  {
+   "code_name": "(Rotated Surface Code d=5) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Hex Color Code d=7)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Rotated Surface Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Rotated Surface Code d=7)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=3) * (Square Octagon Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=3) * (Shor)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=3) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=5) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=5) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Golay)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Square Octagon Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Rotated Surface Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=3) * (Square Octagon Color Code d=5)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=5) * (Hex Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Tetrahedral)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Square Octagon Color Code d=7)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=5) * (Steane)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Square Octagon Color Code d=7) * (Perfect 5-Qubit Code)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=3) * (Tetrahedral)",
+   "bin": -1
+  },
+  {
+   "code_name": "(Rotated Surface Code d=3) * (Square Octagon Color Code d=3)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Shor)",
+   "bin": -1
+  },
+  {
+   "code_name": "(4-Qubit Detector Code) * (Hex Color Code d=5)",
+   "bin": -1
+  }
+ ]
+}

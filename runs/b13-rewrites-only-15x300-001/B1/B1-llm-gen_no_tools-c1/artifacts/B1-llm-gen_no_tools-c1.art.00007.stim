@@ -1,0 +1,14 @@
+This is the Shor [[9,1,1]] code with logical X-type stabilizers, so the stabilizer group has 8 generators on 9 qubits and the state is fixed up to one logical degree of freedom. Any state satisfying all 8 generators is acceptable.
+The Z generators say that each block (0,1,2), (3,4,5), (6,7,8) has all Z-parities equal to +1. Within each block the state is therefore in span{|000>, |111>}.
+The X generators are XXXXXXIII and XXXIIIXXX. These act on the blocks as logical X on block pairs.
+Construction: put qubit 0 in |+>, and CNOT 0→3 and 0→6 to make a|000 000 000> + b|111 111 111> in the block-leader basis. Then CNOT each leader onto its block partners. The GHZ state (|000000000> + |111111111>) is then stabilized by X^9 and the Z pairs. Check XXXXXXIII: on the GHZ state it maps |0^9> to |1^6 0^3>, which is not in the state, so the GHZ state alone is not enough.
+Instead use block states. Each block is in span{|000>,|111>}, and X^3 on a block flips between them. Let the block states be |0_b>=|000>, |1_b>=|111>. The generators become X1X2 and X1X3 on the block-level qubits, so the block-level state is |+++> (the +1 eigenstate of X1X2, X1X3 plus the freedom of one more). Choosing |+++> gives X1X2=+1 and X1X3=+1. So each block is (|000>+|111>)/√2, a GHZ state.
+Circuit: H on 0, 3, 6, then CNOT 0→1, 0→2, 3→4, 3→5, 6→7, 6→8.
+Check: the Z pairs are satisfied by each GHZ block. XXXXXXIII is X on blocks 1 and 2, and each GHZ block is an X^3 eigenstate with +1, so it is satisfied. Likewise XXXIIIXXX.
+H 0 3 6
+CNOT 0 1
+CNOT 0 2
+CNOT 3 4
+CNOT 3 5
+CNOT 6 7
+CNOT 6 8

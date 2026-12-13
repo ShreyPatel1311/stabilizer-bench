@@ -1,0 +1,7 @@
+We need a state stabilized by XXXX and ZZZZ, starting from |0000>.
+ZZZZ is already satisfied by |0000>. We need XXXX, which can be done with a GHZ-like construction: H on qubit 0, then CNOT 0->1, 0->2, 0->3 gives (|0000>+|1111>)/√2. This is stabilized by XXXX (+1) and ZZZZ (+1, since the parity of each term is even). It is also stabilized by ZZII and so on, which is fine because only the listed generators are required.
+Check: after H on 0, the state is |+000> with stabilizers XIII, IZII, IIZI, IIIZ. CNOTs map XIII to XXXX, and Z on target k maps to Z0 Zk. So the stabilizers are XXXX, ZZII, ZIZI, ZIIZ. ZZZZ is the product of ZZII and ZIZI and ZIIZ, which gives Z0^3 Z1 Z2 Z3 = Z0Z1Z2Z3. Good.
+H 0
+CX 0 1
+CX 0 2
+CX 0 3

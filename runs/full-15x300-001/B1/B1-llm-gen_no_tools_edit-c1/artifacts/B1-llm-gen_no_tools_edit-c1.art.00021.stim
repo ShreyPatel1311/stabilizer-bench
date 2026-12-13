@@ -1,0 +1,13 @@
+Goal: a state stabilized by XXXX and ZZZZ on qubits 0..3, starting from |0000>.
+ZZZZ is already +1 on |0000>. To get XXXX, put qubit 0 in |+> and spread it with CNOTs. The state is (|0000>+|1111>)/√2, the GHZ state.
+Check ZZZZ on |1111>: (-1)^4 = +1, so it holds. Check XXXX: it maps |0000> to |1111> and back, so it holds.
+The circuit is:
+H 0
+CX 0 1
+CX 0 2
+CX 0 3
+This uses no ancillas.
+H 0
+CX 0 1
+CX 0 2
+CX 0 3

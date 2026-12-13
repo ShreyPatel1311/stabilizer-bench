@@ -1,0 +1,8 @@
+Goal: a state stabilized by XXXX and ZZZZ, using fewer than 5 two-qubit gates.
+The current circuit applies H 0, then CX 0→1, 0→2, 0→3, then CX 2→1 and 3→1. After the first three CX gates the state is GHZ, stabilized by XXXX and Z0Z1, Z0Z2, Z0Z3. The two extra CX gates change the stabilizers so that ZZZZ is included.
+Any state with these generators works, because only XXXX and ZZZZ must be +1. These two commute (4 overlapping positions, an even number). A 4-qubit state needs 4 independent generators, so many states qualify, and the cheapest one is the target.
+Try 2 CX gates. Start with H 0 and H 2, so the stabilizers are X0 and X2, plus Z1 and Z3. Apply CX 0→1, giving X0X1, Z1 becomes Z0Z1 (the Z on the target spreads to the control). Then the stabilizers are X0X1, Z0Z1, X2, Z3. Similarly CX 2→3 gives X2X3 and Z2Z3. This is a Bell pair on (0,1) and a Bell pair on (2,3), stabilized by XX, ZZ on each pair. The products give XXXX = (X0X1)(X2X3) and ZZZZ = (Z0Z1)(Z2Z3). Both are +1, so this works with only 2 two-qubit gates.
+Can it be done with 1? One CX leaves at most a single entangled pair. The state would be a product of a 2-qubit state and single-qubit states, and a single-qubit state can't be stabilized by both XXXX and ZZZZ restricted to its qubit. Each of the two uncoupled qubits would need to be stabilized by both X and Z, which is impossible. So 2 is optimal.
+Depth: H 0 2 in layer 1, then CX 0 1 and CX 2 3 in parallel in layer 2, so depth is 2.
+H 0 2
+CX 0 1 2 3

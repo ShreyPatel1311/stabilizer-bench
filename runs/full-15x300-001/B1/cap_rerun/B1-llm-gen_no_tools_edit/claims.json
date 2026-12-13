@@ -1,0 +1,59 @@
+[
+  {
+    "claim_id": "claim-0001",
+    "statement": "action 'llm_propose' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "family": "tensor_product"
+    },
+    "supporting": [
+      "B1-llm-gen_no_tools_edit.art.00001",
+      "B1-llm-gen_no_tools_edit.art.00002",
+      "B1-llm-gen_no_tools_edit.art.00003"
+    ],
+    "refuting": [],
+    "status": "active"
+  },
+  {
+    "claim_id": "claim-0002",
+    "statement": "action 'llm_propose' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "4-Qubit Detector Code"
+    },
+    "supporting": [
+      "B1-llm-gen_no_tools_edit.art.00001",
+      "B1-llm-gen_no_tools_edit.art.00002",
+      "B1-llm-gen_no_tools_edit.art.00003"
+    ],
+    "refuting": [],
+    "status": "active"
+  },
+  {
+    "claim_id": "claim-0003",
+    "statement": "action 'llm_propose' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Square Octagon Color Code d=3"
+    },
+    "supporting": [
+      "B1-llm-gen_no_tools_edit.art.00001"
+    ],
+    "refuting": [],
+    "status": "active"
+  },
+  {
+    "claim_id": "claim-0004",
+    "statement": "action 'llm_propose' improves the B1 objective",
+    "scope": {
+      "task": "B1",
+      "base_code": "Rotated Surface Code d=7"
+    },
+    "supporting": [
+      "B1-llm-gen_no_tools_edit.art.00002",
+      "B1-llm-gen_no_tools_edit.art.00003"
+    ],
+    "refuting": [],
+    "status": "active"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "<repo>/harness/smoke_launcher.py",
+    "--",
+    "--benchmarks",
+    "<repo>/runs/baseline-001/B2/_Iceberg_Code_m_4_____Rotated_Surface_Code_d_3_/input.jsonl",
+    "--model",
+    "claude-sonnet-5-5",
+    "--harness",
+    "anthropic",
+    "--attempts",
+    "1",
+    "--timeout",
+    "900",
+    "--output",
+    "<repo>/runs/baseline-001/B2/_Iceberg_Code_m_4_____Rotated_Surface_Code_d_3_/result.json"
+  ],
+  "worker": 2
+}

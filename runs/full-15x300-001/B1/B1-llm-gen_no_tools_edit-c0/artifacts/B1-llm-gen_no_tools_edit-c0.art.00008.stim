@@ -1,0 +1,11 @@
+We need a state on 8 qubits stabilized by XXXXXXXX and ZZZZZZZZ (these commute, since 8 is even). Many states qualify; we only need a +1 eigenstate of both.
+Simple option: GHZ-like state (|0^8> + |1^8>)/√2 has XXXXXXXX = +1 and ZZZZZZZZ = +1 (the parity of each branch is even). Prepare it with H 0, then CX 0 1, CX 0 2, ..., CX 0 7.
+Check: ZZZZZZZZ on |0^8> gives +1, and on |1^8> gives (-1)^8 = +1. XXXXXXXX swaps the two branches, so it gives +1 on the symmetric superposition. Both hold.
+H 0
+CX 0 1
+CX 0 2
+CX 0 3
+CX 0 4
+CX 0 5
+CX 0 6
+CX 0 7

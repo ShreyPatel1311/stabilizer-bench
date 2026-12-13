@@ -1,0 +1,18 @@
+Goal: a state stabilized by XXXX and ZZZZ, using fewer than 5 two-qubit gates.
+The state needs two independent stabilizers on 4 qubits, so it is a 4-qubit stabilizer state with a 2-dimensional stabilizer space. The verifier only requires +1 eigenstates of XXXX and ZZZZ, so any state in that code space works.
+Try a construction with 3 CX gates:
+- H 0 turns the state into X0, which is stabilized by XIII.
+- CX 0 1 gives XXII and ZZII.
+- CX 0 2 and CX 0 3 would spread X to XXXX, but they leave Z0 as ZIII... so check the final stabilizers.
+Start from |0000> with stabilizers Z0, Z1, Z2, Z3. After H 0 the stabilizers are X0, Z1, Z2, Z3. Applying CX 0 1, CX 0 2, CX 0 3 gives X0X1X2X3, Z0Z1, Z0Z2, Z0Z3. That is a GHZ state, which has ZZZZ = (Z0Z1)(Z0Z2)(Z0Z3)·Z0... Computing the product of the three ZZ terms gives Z0^3 Z1Z2Z3 = Z0Z1Z2Z3. So ZZZZ is in the group and XXXX is too. That uses 3 CX with depth 4 (H, then three sequential CX), which is fewer than 5.
+Can it be done with 2 CX? Two CX gates from a product state give at most a 3-qubit-connected structure, so one qubit would stay unentangled. The state would then have a single-qubit stabilizer such as Z or X on that qubit. That cannot be +1 for both XXXX and ZZZZ, since those would need to be in the group generated, and a single-qubit stabilizer on a disconnected qubit would anticommute with one of them. So 3 is the minimum.
+Depth can be reduced by building a tree: CX 0 1, then CX 0 2 and CX 1 3 in parallel. After H 0 and CX 0 1 the stabilizers are XX and ZZ on qubits 0,1. CX 0 2 gives X0X1X2 and Z0Z1, Z0Z2. CX 1 3 gives X0X1X2X3, Z0Z1, Z1Z3, Z0Z2. The product of all the ZZ terms is Z0Z1Z2Z3, so this is also the GHZ state. Depth is H, CX, CX = 3.
+H 0
+CX 0 1
+CX 0 2
+CX 1 3
+That is 3 CX gates with depth 4: H, then CX 0 1, then CX 0 2 and CX 1 3. Since CX 0 2 and CX 1 3 act on disjoint qubits they run in parallel, so the depth is 3 for the CX layers plus the H, which is 4 in total. This beats the original depth of 5.
+H 0
+CX 0 1
+CX 0 2
+CX 1 3

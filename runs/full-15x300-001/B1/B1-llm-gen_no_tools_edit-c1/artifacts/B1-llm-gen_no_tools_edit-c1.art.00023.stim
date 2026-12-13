@@ -1,0 +1,14 @@
+Goal: a state stabilized by XXXX and ZZZZ on qubits 0..3, starting from |0000>.
+The state |0000> is already a +1 eigenstate of ZZZZ. To also get XXXX = +1, apply H to qubit 0 and then CNOTs from qubit 0 to qubits 1, 2 and 3. This produces the GHZ state (|0000> + |1111>)/√2.
+Check on the GHZ state:
+- XXXX acts as |0000> ↔ |1111>, so the eigenvalue is +1.
+- ZZZZ gives (+1) on |0000> and (+1) on |1111>, since four flips give an even parity. The eigenvalue is +1.
+Circuit:
+H 0
+CX 0 1
+CX 0 2
+CX 0 3
+H 0
+CX 0 1
+CX 0 2
+CX 0 3

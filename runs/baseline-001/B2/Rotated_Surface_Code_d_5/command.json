@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "<repo>/harness/smoke_launcher.py",
+    "--",
+    "--benchmarks",
+    "<repo>/runs/baseline-001/B2/Rotated_Surface_Code_d_5/input.jsonl",
+    "--model",
+    "claude-sonnet-5-5",
+    "--harness",
+    "anthropic",
+    "--attempts",
+    "1",
+    "--timeout",
+    "900",
+    "--output",
+    "<repo>/runs/baseline-001/B2/Rotated_Surface_Code_d_5/result.json"
+  ],
+  "worker": 0
+}

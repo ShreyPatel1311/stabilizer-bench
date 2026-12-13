@@ -1,0 +1,6 @@
+H 2 34 66 98
+CX 2 5 2 26 2 29
+CX 34 37 34 58 34 61
+CX 66 69 66 90 66 93
+CX 98 101 98 122 98 123
+This circuit is an incomplete, unverified attempt. It prepares only four GHZ-style groups from the first few generators. It does not satisfy all 122 generators, and I did not check it against any of them.

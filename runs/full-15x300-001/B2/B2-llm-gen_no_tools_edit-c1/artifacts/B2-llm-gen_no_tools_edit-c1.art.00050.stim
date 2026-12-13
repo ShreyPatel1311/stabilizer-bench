@@ -1,0 +1,7 @@
+Target: a state stabilized by XXXX and ZZZZ, on 4 qubits starting from |0000>.
+The original circuit applies H 0, then CX 0→1, 0→2, 0→3, which gives GHZ (|0000>+|1111>)/√2. The last two gates, CX 2→1 and CX 3→1, put the parity of qubits 2 and 3 into qubit 1. The state is then a|0000> + |1111> with qubit 1 equal to 1⊕... Checking: after the GHZ step, qubits 1, 2 and 3 all equal q0. CX 2 1 gives q1 = q0⊕q2 = 0, and CX 3 1 gives q1 = q3 = q0. So the final state is q1 = q0 again, a GHZ state with 5 gates where 3 would do. The state is therefore the GHZ state, which is stabilized by XXXX and ZZZZ, plus the other ZZ pairs.
+A 3-gate circuit is possible, but there is a cheaper one if we only need +1 eigenstates of XXXX and ZZZZ. Any state in the stabilizer group of those two generators works, so two more generators can be chosen freely. We need 2 stabilizer generators on 4 qubits, and the state must be reachable with fewer gates.
+Try 2 CX gates. Take H 0, H 2, then CX 0 1 and CX 2 3. This gives a Bell pair on (0,1) and a Bell pair on (2,3). Its stabilizers are XXII, ZZII, IIXX, IIZZ. The product XXII·IIXX = XXXX and ZZII·IIZZ = ZZZZ, so both generators are in the group, and the state is +1 for both.
+This uses 2 two-qubit gates, which is fewer than 5.
+H 0 2
+CX 0 1 2 3

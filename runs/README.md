@@ -1,20 +1,27 @@
-# Runs
+# Run records
 
-Every model or harness execution gets a folder here. Each run is executed inside `runs/<run_id>/repo/`, a pristine `git archive` export of the pinned benchmark commit (created by `harness/prepare_run.sh`, not committed).
+Only the runs used in the manuscript are kept. Each run folder holds, per process, the run manifest, the execution trace,
+every candidate circuit with its lineage (`artifacts/`, `artifacts.jsonl`), every verifier exchange (`verifier.jsonl`),
+the attempts, the claims and the cost ledger. Tables built from them are in the `*.md` files of this folder.
 
-| Run | Type | Live model calls | Outcome |
-|---|---|---|---|
-| `smoke-000-mock` | Offline self-test of `harness/smoke_launcher.py` with scripted fake responses | No | Plumbing verified (6/6 on the archived Steane circuit, ledger written) |
-| `smoke-001-b1-steane` | Smoke test: stock B1 harness + spend guard, Steane, 1 attempt, 900 s, `claude-sonnet-4-5` | Yes (3 requests) | Not solved: 1/6 generators. 7,178 in / 1,232 out tokens, ~25 s, ~$0.04 estimated |
-| `smoke-002-b2-steane` | Smoke test: stock B2 harness + spend guard, Steane, 1 attempt, 900 s, `claude-sonnet-4-5` | Yes (3 requests) | Not solved: the single evaluate_optimization call cut two-qubit gates 23->14 and depth 21->12 but preserved 0/6 generators; harness status no_result. 10,660 in / 937 out tokens, ~$0.05 estimated |
-| `smoke-004-b2-perfect5` | Smoke test: stock B2 harness + spend guard, Perfect 5-Qubit Code, 1 attempt, 900 s, `claude-sonnet-4-5` | Yes (3 requests) | Not solved: the single candidate cut two-qubit gates 19->4 and depth 22->7 but preserved 0/4 generators; harness status no_result. 10,772 in / 1,045 out tokens, ~$0.05 estimated |
-| `smoke-003-b3-steane` | Smoke test: stock B3 harness + spend guard, Steane, 1 attempt, 900 s, `claude-sonnet-4-5` | Yes (3 requests) | Not improved: the only candidate reached FT 0.612 but preserved only 2/6 generators; the harness then fell back to the unmodified input circuit (FT 0.0), although its console prints a check mark. 14,186 in / 1,499 out tokens, ~$0.07 estimated |
-| `smoke-005-b3-perfect5` | Smoke test: stock B3 harness + spend guard, Perfect 5-Qubit Code, 1 attempt, 900 s, `claude-sonnet-4-5` | Yes (3 requests) | Not improved: the only candidate reached FT 0.782 but preserved 0/4 generators; the harness fell back to the unmodified input circuit (FT 0.0). 14,098 in / 1,323 out tokens, ~$0.06 estimated |
+| Run | Used for | Launch script |
+|---|---|---|
+| `full-15x300-001/` | Main campaign, B1 (192), B2 (190), B3 (190): up to 15 proposals, 300 s per code. Layers: main, `resume` (codes cut by a laptop suspend), `cap_rerun` (codes cut by a spending cap); `b3_recheck.json` caches the B3 re-grades | `launch_full_15x300*.sh` |
+| `b2-rewrites-only-15x300-001/` | Planning ablation, B2 (gate edits off) | `launch_b2_rewrites_only.sh` |
+| `b13-rewrites-only-15x300-001/` | Planning ablation, B1 and B3 (gate edits off) | `launch_b13_rewrites_only.sh` |
+| `full-001/` | Stim synthesis baseline, the pipeline with the model switched off (`B1-full`, `B2-full`; `*-seeds_only` gives identical results) | `python -m iris_qec run --task B1 --provider none --run-id B1-full --out runs/full-001` (B2 likewise) |
+| `live-b1-notools-edit-001/`, `live-b2-notools-edit-001/` | Appendix: development runs on the 40 code subset, one submission after up to 12 proposals, 900 s | `launch_b1_notools_edit.sh`, `launch_b1_rerun.sh`, `launch_notools_edit.sh` |
+| `live-b3-notools-edit-001/` | Appendix: development run of B3 on 24 codes, 1,800 s | `launch_b3_notools_edit.sh` |
+| `full-notools-edit-001/` | Appendix: development run of B3 on all 190 codes, one submission, 300 s (`B3`, `B3/resume_c2`, `B3-subset300`) | `launch_full_b3.sh`, `launch_b3_subset300.sh`, `launch_b3_resume_c2.sh` |
+| `baseline-001/` | Appendix: stock benchmark harness with the same model on the 40 code subset | `launch_20261101.sh` |
+| `live-b2-001/subset.json` | The 40 code subset (stratified by size, fixed seed; `harness/select_subset.py`) | |
 
-The B2/B3 runs were executed as one series by `harness/run_smoke_series.py` under a $1 total cap (log: `smoke_series_002.log`; estimated total $0.22). They use `SMOKE_SCRIPT` and `SMOKE_ENV_FILE` (the key is loaded from the user-created `.env` into the process only; it is never written to run files).
+| Table file | Script |
+|---|---|
+| `PAPER_TABLES_15x300.md` | `harness/paper_tables_15x300.py` |
+| `MECHANISTIC_B1B2.md`, `MECHANISTIC_B1B2_FINDINGS.md` | `harness/mechanistic_b1b2.py` |
+| `PLANNING_ABLATION.md` | `harness/planning_ablation.py` |
+| `PAPER_TABLES.md`, `PAPER_TABLES_B3_FULL.md` | `harness/paper_tables.py`, `harness/paper_tables_b3_full.py` |
 
-Files per run: `run_manifest.json` (configuration, approval), `ledger.jsonl` (per-request tokens, latency, returned model; no secrets), `result.json` (harness output), `console.log`, `run_summary.json`.
-
-These records are kept exactly as produced. They were executed before this repository was organized, so absolute paths and `week1/...` paths inside them refer to the original workspace layout. Deviations from the stock harness: `DEVIATIONS.md`.
-
-All smoke runs are plumbing checks (n = 1, a different model than the paper's baselines, modified harness). They are not baseline reproductions and say nothing about model capability.
+Reporting rule: within a layer, the first completed attempt of a code counts; a later layer replaces earlier ones only
+for the codes it lists. Absolute local paths in these records were replaced by `<repo>` and `<workspace>`.

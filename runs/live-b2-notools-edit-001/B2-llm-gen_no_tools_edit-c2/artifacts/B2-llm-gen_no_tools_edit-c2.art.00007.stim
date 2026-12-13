@@ -1,0 +1,11 @@
+Goal: a state stabilized by XXXXXX and ZZZZZZ using fewer than 5 two-qubit gates.
+The current circuit prepares the GHZ state, which has stabilizers ZZ on neighbors and XXXXXX. A GHZ state would work, but it is more than needed. We only need +1 eigenstates of XXXXXX and ZZZZZZ. These two commute because they overlap on 6 qubits, an even number.
+Try a product of 3 Bell pairs: (|00>+|11>) on pairs (0,1), (2,3), (4,5). Its stabilizers are XX and ZZ on each pair. The product of the three XX's is XXXXXX and the product of the three ZZ's is ZZZZZZ, so both generators are stabilized. This uses 3 CX gates.
+Can we go lower? Each qubit must be entangled in some way. With 2 CX gates, only 4 qubits can be connected. The other qubits would be product states, each a single-qubit stabilizer state. A product qubit must be a +1 eigenstate of both X and Z, which is impossible. So each qubit must be entangled, and a 6-qubit connected component needs at least 3 gates in the form of 3 pairs. Three is therefore the minimum.
+Circuit: H 0, H 2, H 4, CX 0 1, CX 2 3, CX 4 5. Depth is 2, which is also better than 6.
+H 0
+H 2
+H 4
+CX 0 1
+CX 2 3
+CX 4 5

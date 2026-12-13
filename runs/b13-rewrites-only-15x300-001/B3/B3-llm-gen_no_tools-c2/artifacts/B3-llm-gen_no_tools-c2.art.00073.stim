@@ -1,0 +1,7 @@
+I could not produce a verified flagged circuit for this task, so the circuit below is the original, unmodified one. It adds no flag qubits, so it should score 0.000 on the fraction of dangerous faults flagged.
+With 119 data qubits and 1441 unflagged dangerous faults, a correct answer needs a per-fault analysis of how each fault propagates through the circuit. I did not do that analysis. A flag scheme that I could not check against your verifier would risk breaking the requirement that the circuit still prepares a +1 eigenstate of every generator, so I left the circuit as given.
+CX 17 0 0 17 17 0
+H 0
+CX 0 51 0 68
+H 17
+CX 17 0 109 1 1 109 109 1

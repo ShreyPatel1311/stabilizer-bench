@@ -1,0 +1,367 @@
+{
+ "(4-Qubit Detector Code) * (Hex Color Code d=5)": {
+  "valid": true,
+  "ft": 0.20819112627986347,
+  "note": ""
+ },
+ "(4-Qubit Detector Code) * (Rotated Surface Code d=5)": {
+  "valid": true,
+  "ft": 0.002574002574002532,
+  "note": ""
+ },
+ "(Perfect 5-Qubit Code) * (Square Octagon Color Code d=5)": {
+  "valid": true,
+  "ft": 0.004901960784313708,
+  "note": ""
+ },
+ "(Perfect 5-Qubit Code) * (Hex Color Code d=5)": {
+  "valid": true,
+  "ft": 0.005057803468208055,
+  "note": ""
+ },
+ "(4-Qubit Detector Code) * (Square Octagon Color Code d=5)": {
+  "valid": true,
+  "ft": 0.37592137592137587,
+  "note": ""
+ },
+ "(Perfect 5-Qubit Code) * (Steane)": {
+  "valid": true,
+  "ft": 0.9594843462246777,
+  "note": ""
+ },
+ "(Hamming) * (Perfect 5-Qubit Code)": {
+  "valid": true,
+  "ft": 0.0006600660066006236,
+  "note": ""
+ },
+ "(Shor) * (Perfect 5-Qubit Code)": {
+  "valid": true,
+  "ft": 0.5551839464882944,
+  "note": ""
+ },
+ "(Rotated Surface Code d=3) * (Hex Color Code d=3)": {
+  "valid": true,
+  "ft": 0.3773773773773774,
+  "note": ""
+ },
+ "(Hex Color Code d=5) * (Steane)": {
+  "valid": true,
+  "ft": 0.004405286343612369,
+  "note": ""
+ },
+ "(Hex Color Code d=3) * (Square Octagon Color Code d=3)": {
+  "valid": true,
+  "ft": 0.06349206349206349,
+  "note": ""
+ },
+ "(4-Qubit Detector Code) * (Tetrahedral)": {
+  "valid": true,
+  "ft": 0.11134789557805003,
+  "note": ""
+ },
+ "(Shor) * (Hex Color Code d=3)": {
+  "valid": true,
+  "ft": 0.40207253886010363,
+  "note": ""
+ },
+ "(Iceberg Code m=3) * (Perfect 5-Qubit Code)": {
+  "valid": true,
+  "ft": 0.6747826086956521,
+  "note": ""
+ },
+ "(Rotated Surface Code d=3) * (Steane)": {
+  "valid": true,
+  "ft": 0.26956521739130435,
+  "note": ""
+ },
+ "(Rotated Surface Code d=3) * (Rotated Surface Code d=3)": {
+  "valid": true,
+  "ft": 0.028169014084507005,
+  "note": ""
+ },
+ "(Hypercube Code l=1) * (Square Octagon Color Code d=3)": {
+  "valid": true,
+  "ft": 0.8015607580824973,
+  "note": ""
+ },
+ "(Iceberg Code m=2) * (Square Octagon Color Code d=3)": {
+  "valid": true,
+  "ft": 0.7085346215780999,
+  "note": ""
+ },
+ "(Hypercube Code l=1) * (Shor)": {
+  "valid": true,
+  "ft": 0.01195219123505975,
+  "note": ""
+ },
+ "(Shor) * (Rotated Surface Code d=3)": {
+  "valid": true,
+  "ft": 0.05006257822277849,
+  "note": ""
+ },
+ "(Square Octagon Color Code d=3) * (Rotated Surface Code d=3)": {
+  "valid": true,
+  "ft": 0.07551766138855054,
+  "note": ""
+ },
+ "(Iceberg Code m=3) * (Steane)": {
+  "valid": true,
+  "ft": 0.008998875140607376,
+  "note": ""
+ },
+ "(Iceberg Code m=4) * (Rotated Surface Code d=3)": {
+  "valid": true,
+  "ft": 0.047169811320754707,
+  "note": ""
+ },
+ "(Rotated Surface Code d=3) * (Shor)": {
+  "valid": true,
+  "ft": 0.012519561815336422,
+  "note": ""
+ },
+ "(Shor) * (Steane)": {
+  "valid": true,
+  "ft": 0.047040971168436974,
+  "note": ""
+ },
+ "(Square Octagon Color Code d=3) * (Perfect 5-Qubit Code)": {
+  "valid": true,
+  "ft": 0.020408163265306145,
+  "note": ""
+ },
+ "(Hypercube Code l=1) * (Steane)": {
+  "valid": true,
+  "ft": 0.008998875140607376,
+  "note": ""
+ },
+ "(Iceberg Code m=3) * (Hex Color Code d=3)": {
+  "valid": true,
+  "ft": 0.4475247524752475,
+  "note": ""
+ },
+ "(Hex Color Code d=3) * (Hex Color Code d=3)": {
+  "valid": true,
+  "ft": 0.4852941176470589,
+  "note": ""
+ },
+ "Hex Color Code d=7": {
+  "valid": true,
+  "ft": 0.03795620437956204,
+  "note": ""
+ },
+ "(4-Qubit Detector Code) * (Perfect 5-Qubit Code)": {
+  "valid": true,
+  "ft": 0.8491048593350383,
+  "note": ""
+ },
+ "(Square Octagon Color Code d=3) * (Steane)": {
+  "valid": true,
+  "ft": 0.002735978112175075,
+  "note": ""
+ },
+ "(Steane) * (Hex Color Code d=3)": {
+  "valid": true,
+  "ft": 0.29555236728837875,
+  "note": ""
+ },
+ "(Square Octagon Color Code d=3) * (Hex Color Code d=3)": {
+  "valid": true,
+  "ft": 0.22549019607843135,
+  "note": ""
+ },
+ "(Iceberg Code m=3) * (Rotated Surface Code d=3)": {
+  "valid": true,
+  "ft": 0.06808510638297871,
+  "note": ""
+ },
+ "(Square Octagon Color Code d=3) * (Shor)": {
+  "valid": true,
+  "ft": 0.026016260162601612,
+  "note": ""
+ },
+ "(Hypercube Code l=1) * (Rotated Surface Code d=3)": {
+  "valid": true,
+  "ft": 0.012820512820512775,
+  "note": ""
+ },
+ "(Hypercube Code l=1) * (Perfect 5-Qubit Code)": {
+  "valid": true,
+  "ft": 0.010273972602739767,
+  "note": ""
+ },
+ "(Steane) * (Square Octagon Color Code d=3)": {
+  "valid": true,
+  "ft": 0.009762900976290068,
+  "note": ""
+ },
+ "(4-Qubit Detector Code) * (Hex Color Code d=3)": {
+  "valid": true,
+  "ft": 0.8348623853211009,
+  "note": ""
+ },
+ "(Iceberg Code m=2) * (Perfect 5-Qubit Code)": {
+  "valid": true,
+  "ft": 0.016393442622950838,
+  "note": ""
+ },
+ "(Perfect 5-Qubit Code) * (Shor)": {
+  "valid": true,
+  "ft": 0.019145802650957333,
+  "note": ""
+ },
+ "(4-Qubit Detector Code) * (Rotated Surface Code d=3)": {
+  "valid": true,
+  "ft": 0.09012131715771232,
+  "note": ""
+ },
+ "(Iceberg Code m=2) * (Rotated Surface Code d=3)": {
+  "valid": true,
+  "ft": 0.030981067125645412,
+  "note": ""
+ },
+ "(4-Qubit Detector Code) * (Shor)": {
+  "valid": true,
+  "ft": 0.06724511930585686,
+  "note": ""
+ },
+ "Golay": {
+  "valid": true,
+  "ft": 0.043543543543543506,
+  "note": ""
+ },
+ "(Iceberg Code m=2) * (Hex Color Code d=3)": {
+  "valid": true,
+  "ft": 0.8348623853211009,
+  "note": ""
+ },
+ "(4-Qubit Detector Code) * (Steane)": {
+  "valid": true,
+  "ft": 0.7393617021276595,
+  "note": ""
+ },
+ "(Iceberg Code m=2) * (Shor)": {
+  "valid": true,
+  "ft": 0.03719912472647702,
+  "note": ""
+ },
+ "(4-Qubit Detector Code) * (Square Octagon Color Code d=3)": {
+  "valid": true,
+  "ft": 0.06924315619967791,
+  "note": ""
+ },
+ "Rotated Surface Code d=7": {
+  "valid": true,
+  "ft": 0.09626955475330923,
+  "note": ""
+ },
+ "Square Octagon Color Code d=7": {
+  "valid": true,
+  "ft": 0.02472952086553326,
+  "note": ""
+ },
+ "Hypercube Code l=2": {
+  "valid": true,
+  "ft": 0.3327571305099395,
+  "note": ""
+ },
+ "(Iceberg Code m=2) * (Steane)": {
+  "valid": true,
+  "ft": 0.06164383561643838,
+  "note": ""
+ },
+ "(Iceberg Code m=3) * (Square Octagon Color Code d=3)": {
+  "valid": true,
+  "ft": 0.04189636163175303,
+  "note": ""
+ },
+ "Hex Color Code d=5": {
+  "valid": true,
+  "ft": 0.04513064133016631,
+  "note": ""
+ },
+ "Iceberg Code m=4": {
+  "valid": true,
+  "ft": 0.8571428571428572,
+  "note": ""
+ },
+ "Tetrahedral": {
+  "valid": true,
+  "ft": 0.5491071428571428,
+  "note": ""
+ },
+ "Carbon": {
+  "valid": true,
+  "ft": 0.10810810810810811,
+  "note": ""
+ },
+ "Hex Color Code d=3": {
+  "valid": true,
+  "ft": 0.8658536585365854,
+  "note": ""
+ },
+ "Square Octagon Color Code d=3": {
+  "valid": true,
+  "ft": 0.8571428571428572,
+  "note": ""
+ },
+ "Hamming": {
+  "valid": true,
+  "ft": 0.6111111111111112,
+  "note": ""
+ },
+ "Perfect 5-Qubit Code": {
+  "valid": true,
+  "ft": 0.6,
+  "note": ""
+ },
+ "Square Octagon Color Code d=5": {
+  "valid": true,
+  "ft": 0.0798969072164949,
+  "note": ""
+ },
+ "Steane": {
+  "valid": true,
+  "ft": 0.3928571428571429,
+  "note": ""
+ },
+ "Iceberg Code m=2": {
+  "valid": true,
+  "ft": 0.7017543859649122,
+  "note": ""
+ },
+ "4-Qubit Detector Code": {
+  "valid": true,
+  "ft": 0.8095238095238095,
+  "note": ""
+ },
+ "Iceberg Code m=3": {
+  "valid": true,
+  "ft": 0.6086956521739131,
+  "note": ""
+ },
+ "Hypercube Code l=1": {
+  "valid": true,
+  "ft": 0.5873015873015873,
+  "note": ""
+ },
+ "Rotated Surface Code d=3": {
+  "valid": true,
+  "ft": 0.1686746987951807,
+  "note": ""
+ },
+ "Rotated Surface Code d=5": {
+  "valid": true,
+  "ft": 0.1955307262569832,
+  "note": ""
+ },
+ "Shor": {
+  "valid": true,
+  "ft": 0.7590361445783133,
+  "note": ""
+ },
+ "(Perfect 5-Qubit Code) * (Square Octagon Color Code d=3)": {
+  "valid": true,
+  "ft": 0.09503239740820735,
+  "note": ""
+ }
+}

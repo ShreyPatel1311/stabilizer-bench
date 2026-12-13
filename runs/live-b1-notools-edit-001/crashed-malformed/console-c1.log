@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "<repo>/harness/llm_pilot.py", line 60, in <module>
+    main()
+  File "<repo>/harness/llm_pilot.py", line 54, in main
+    results = run(cfg, out, allow_live=True, approval_ref=str((out / "APPROVAL.md").relative_to(REPO)))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/iris_qec/pipeline.py", line 228, in run
+    results.append(TaskRun(task, cfg, llm, km, rec).run())
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/iris_qec/pipeline.py", line 128, in run
+    aid, improved = self.consider(c.label, c.text, parent, c.derivation, f"executor.{action.name}", c.info)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/iris_qec/pipeline.py", line 60, in consider
+    v = self.gw.diagnose(text, attempt_id=aid)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/iris_qec/verifier.py", line 101, in diagnose
+    v = self._evaluate(text)
+        ^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/iris_qec/verifier.py", line 73, in _evaluate
+    metrics = bm.compute_metrics(text).as_dict()
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/third_party/quantum-ai/tools/circuit_metric.py", line 91, in compute_metrics
+    raise ValueError(
+ValueError: Malformed CZ instruction with odd #qubit targets: [0, 3, 6]

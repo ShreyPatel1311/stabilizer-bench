@@ -1,0 +1,9 @@
+Goal: a state stabilized by XXXX and ZZZZ, using fewer than 5 two-qubit gates.
+Since both generators must be +1, the state is a 2-dimensional-stabilizer-group state, so it is not unique and any state in the code space works.
+Try 3 CX gates, starting with H 0 and then CX 0 1, CX 1 2, CX 2 3. This gives a GHZ state with stabilizers XXXX, ZZII, IZZI, IIZZ, which includes ZZZZ. It has 3 two-qubit gates, with depth 1 for H plus 3 for the CX chain.
+Check ZZZZ: it is the product of ZZII and IIZZ, so it is a stabilizer with +1. XXXX is also a stabilizer, so both generators hold.
+Can depth be reduced at the same gate count? Use H 0, CX 0 1, CX 0 2, CX 1 3. This is a GHZ state in the same way: after CX 0 1 the state is a Bell pair on qubits 0 and 1, CX 0 2 copies the Z parity to qubit 2, and CX 1 3 copies it to qubit 3. Then CX 0 2 and CX 1 3 run in parallel, so the depth is 1 + 1 + 1 = 3.
+Could 2 two-qubit gates work? Two CX gates can entangle at most 3 qubits into one connected group, so qubit 4 would remain a product factor. XXXX would then need to factor across the groups, which is a problem. Alternatively, a state like (Bell pair)⊗(Bell pair) has stabilizers XXII, ZZII, IIXX, IIZZ, which includes XXXX and ZZZZ. That needs only 2 CX gates: H 0, CX 0 1, H 2, CX 2 3. Its depth is 2.
+Check: XXII·IIXX = XXXX and ZZII·IIZZ = ZZZZ, so both are +1 stabilizers.
+H 0 2
+CX 0 1 2 3

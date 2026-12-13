@@ -1,0 +1,9 @@
+MPP X0*Z1*Z2*X3
+CZ rec[-1] 0
+MPP X1*Z2*Z3*X4
+CZ rec[-1] 4
+MPP X0*X2*Z3*Z4
+CZ rec[-1] 2
+MPP Z0*X1*X3*Z4
+CZ rec[-1] 1
+CZ rec[-1] 4

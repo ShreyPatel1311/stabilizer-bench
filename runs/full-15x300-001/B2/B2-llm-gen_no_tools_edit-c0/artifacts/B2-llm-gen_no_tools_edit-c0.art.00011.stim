@@ -1,0 +1,8 @@
+The target is a state stabilized by XXXX and ZZZZ, which is a 4-qubit code space (2 stabilizers, so 4 logical states). Any state in that space works.
+The aim is to use as few two-qubit gates as possible. Start from |0000>, which already has ZZZZ = +1. XXXX needs to be fixed, so apply H on qubit 0 to get |+>|000>. This is stabilized by X0 and Z1, Z2, Z3. Next, CX 0 1 gives X0X1, Z0Z1, Z2, Z3. Then CX 0 2 gives X0X1X2 and Z0Z1Z2... that is not what we need yet. Qubit 3 needs to be involved too, so we use CX 0 3, which gives a GHZ state with XXXX and Z0Z1, Z1Z2, Z2Z3. ZZZZ is the product of Z0Z1 and Z2Z3, so it is +1. That takes 3 CX gates.
+Can we do it with 2? Try H 0, H 2, then CX 0 1, CX 2 3. The stabilizers are X0X1, Z0Z1, X2X3, Z2Z3. XXXX = (X0X1)(X2X3), which is +1. ZZZZ = (Z0Z1)(Z2Z3), which is +1. This uses 2 CX gates, both in parallel, so the depth is 2.
+Can we do it with 1? One CX entangles only 2 qubits. The other two would remain in a product state and would need to be stabilized by XXXX on their own, which a product state with a single CX cannot do. For example, the state would need X2X3 and Z2Z3 to hold on qubits 2,3 with no entanglement, and that is impossible for a product state. So 2 is the minimum.
+H 0 2
+CX 0 1 2 3
+H 0 2
+CX 0 1 2 3

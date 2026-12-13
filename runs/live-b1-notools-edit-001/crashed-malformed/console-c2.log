@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "<repo>/harness/llm_pilot.py", line 60, in <module>
+    main()
+  File "<repo>/harness/llm_pilot.py", line 54, in main
+    results = run(cfg, out, allow_live=True, approval_ref=str((out / "APPROVAL.md").relative_to(REPO)))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/iris_qec/pipeline.py", line 228, in run
+    results.append(TaskRun(task, cfg, llm, km, rec).run())
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/iris_qec/pipeline.py", line 110, in run
+    diag = self.diagnostics()
+           ^^^^^^^^^^^^^^^^^^
+  File "<repo>/iris_qec/pipeline.py", line 72, in diagnostics
+    d = {"failing": analyst.failing_generators(v), "profile": analyst.gate_profile(analyst.to_ops(text))}
+                                                                                   ^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/iris_qec/circuits.py", line 38, in to_ops
+    circuit = stim.Circuit(normalize_text(text)).flattened()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Gate not found: 'Target'

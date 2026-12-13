@@ -1,0 +1,15 @@
+Goal: a state stabilized by XXXXXX and ZZZZZZ, using fewer than 9 two-qubit gates.
+The current circuit makes a GHZ-like state, so ZZZZZZ is satisfied. A cheaper construction needs only 5 CX gates.
+A GHZ state has stabilizers ZZ on adjacent pairs and XXXXXX. It satisfies ZZZZZZ, because the product of the three adjacent ZZ pairs gives it.
+Construction: H 0, then CX 0 1, CX 1 2, CX 2 3, CX 3 4, CX 4 5. This is a chain with 5 CX gates, but its depth is 6.
+The current depth is 7, so the chain at depth 6 is already shallower. A lower depth is possible with a tree:
+- H 0
+- CX 0 3
+- CX 0 1, CX 3 4 (parallel)
+- CX 1 2, CX 4 5 (parallel)
+Check the tree's connectivity: 0→3, 0→1, 3→4, 1→2, 4→5. All six qubits are covered. That is 5 CX gates with depth 1 (H) + 1 + 1 + 1 = 4.
+The state is the 6-qubit GHZ state, stabilized by XXXXXX and by ZZ on the tree edges. ZZZZZZ is the product of Z0Z3, Z1Z2 and Z4Z5 via those edges: Z0Z1 · Z1Z2 gives Z0Z2, and so on. The product of the edge stabilizers for edges (0,3), (1,2), (4,5) gives Z0Z3Z1Z2Z4Z5, which is ZZZZZZ. Both generators are satisfied.
+H 0
+CX 0 3
+CX 0 1 3 4
+CX 1 2 4 5

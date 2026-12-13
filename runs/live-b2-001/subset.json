@@ -1,0 +1,287 @@
+{
+  "seed": 0,
+  "bins": 5,
+  "per_bin": 8,
+  "codes": [
+    {
+      "code_name": "(4-Qubit Detector Code) * (Square Octagon Color Code d=3)",
+      "bin": 0,
+      "family": "tensor_product",
+      "n": 28,
+      "input_two_qubit_gates": 154
+    },
+    {
+      "code_name": "(Iceberg Code m=2) * (Square Octagon Color Code d=3)",
+      "bin": 0,
+      "family": "tensor_product",
+      "n": 28,
+      "input_two_qubit_gates": 154
+    },
+    {
+      "code_name": "Hypercube Code l=1",
+      "bin": 0,
+      "family": "Hypercube Code",
+      "n": 6,
+      "input_two_qubit_gates": 9
+    },
+    {
+      "code_name": "Rotated Surface Code d=5",
+      "bin": 0,
+      "family": "Rotated Surface Code",
+      "n": 25,
+      "input_two_qubit_gates": 104
+    },
+    {
+      "code_name": "Square Octagon Color Code d=7",
+      "bin": 0,
+      "family": "Square Octagon Color Code",
+      "n": 31,
+      "input_two_qubit_gates": 192
+    },
+    {
+      "code_name": "(Perfect 5-Qubit Code) * (Perfect 5-Qubit Code)",
+      "bin": 0,
+      "family": "tensor_product",
+      "n": 25,
+      "input_two_qubit_gates": 192
+    },
+    {
+      "code_name": "(Iceberg Code m=2) * (Shor)",
+      "bin": 0,
+      "family": "tensor_product",
+      "n": 36,
+      "input_two_qubit_gates": 154
+    },
+    {
+      "code_name": "Golay",
+      "bin": 0,
+      "family": "Golay",
+      "n": 23,
+      "input_two_qubit_gates": 174
+    },
+    {
+      "code_name": "(Hex Color Code d=3) * (Steane)",
+      "bin": 1,
+      "family": "tensor_product",
+      "n": 49,
+      "input_two_qubit_gates": 273
+    },
+    {
+      "code_name": "(Square Octagon Color Code d=3) * (Steane)",
+      "bin": 1,
+      "family": "tensor_product",
+      "n": 49,
+      "input_two_qubit_gates": 294
+    },
+    {
+      "code_name": "(Rotated Surface Code d=3) * (Perfect 5-Qubit Code)",
+      "bin": 1,
+      "family": "tensor_product",
+      "n": 45,
+      "input_two_qubit_gates": 283
+    },
+    {
+      "code_name": "(Square Octagon Color Code d=3) * (Square Octagon Color Code d=3)",
+      "bin": 1,
+      "family": "tensor_product",
+      "n": 49,
+      "input_two_qubit_gates": 265
+    },
+    {
+      "code_name": "(Iceberg Code m=4) * (Steane)",
+      "bin": 1,
+      "family": "tensor_product",
+      "n": 56,
+      "input_two_qubit_gates": 309
+    },
+    {
+      "code_name": "(Iceberg Code m=3) * (Shor)",
+      "bin": 1,
+      "family": "tensor_product",
+      "n": 54,
+      "input_two_qubit_gates": 237
+    },
+    {
+      "code_name": "(Iceberg Code m=3) * (Rotated Surface Code d=3)",
+      "bin": 1,
+      "family": "tensor_product",
+      "n": 54,
+      "input_two_qubit_gates": 270
+    },
+    {
+      "code_name": "(Hypercube Code l=1) * (Hex Color Code d=3)",
+      "bin": 1,
+      "family": "tensor_product",
+      "n": 42,
+      "input_two_qubit_gates": 226
+    },
+    {
+      "code_name": "(Rotated Surface Code d=3) * (Square Octagon Color Code d=3)",
+      "bin": 2,
+      "family": "tensor_product",
+      "n": 63,
+      "input_two_qubit_gates": 364
+    },
+    {
+      "code_name": "(Carbon) * (Square Octagon Color Code d=3)",
+      "bin": 2,
+      "family": "tensor_product",
+      "n": 84,
+      "input_two_qubit_gates": 525
+    },
+    {
+      "code_name": "(Iceberg Code m=3) * (Square Octagon Color Code d=5)",
+      "bin": 2,
+      "family": "tensor_product",
+      "n": 102,
+      "input_two_qubit_gates": 711
+    },
+    {
+      "code_name": "(Iceberg Code m=4) * (Rotated Surface Code d=3)",
+      "bin": 2,
+      "family": "tensor_product",
+      "n": 72,
+      "input_two_qubit_gates": 375
+    },
+    {
+      "code_name": "(Carbon) * (Steane)",
+      "bin": 2,
+      "family": "tensor_product",
+      "n": 84,
+      "input_two_qubit_gates": 572
+    },
+    {
+      "code_name": "(Iceberg Code m=3) * (Tetrahedral)",
+      "bin": 2,
+      "family": "tensor_product",
+      "n": 90,
+      "input_two_qubit_gates": 756
+    },
+    {
+      "code_name": "(Rotated Surface Code d=3) * (Shor)",
+      "bin": 2,
+      "family": "tensor_product",
+      "n": 81,
+      "input_two_qubit_gates": 354
+    },
+    {
+      "code_name": "(Hamming) * (Steane)",
+      "bin": 2,
+      "family": "tensor_product",
+      "n": 105,
+      "input_two_qubit_gates": 662
+    },
+    {
+      "code_name": "(Square Octagon Color Code d=3) * (Tetrahedral)",
+      "bin": 3,
+      "family": "tensor_product",
+      "n": 105,
+      "input_two_qubit_gates": 904
+    },
+    {
+      "code_name": "(Hex Color Code d=3) * (Hex Color Code d=5)",
+      "bin": 3,
+      "family": "tensor_product",
+      "n": 133,
+      "input_two_qubit_gates": 945
+    },
+    {
+      "code_name": "(Iceberg Code m=2) * (Square Octagon Color Code d=7)",
+      "bin": 3,
+      "family": "tensor_product",
+      "n": 124,
+      "input_two_qubit_gates": 965
+    },
+    {
+      "code_name": "(Tetrahedral) * (Perfect 5-Qubit Code)",
+      "bin": 3,
+      "family": "tensor_product",
+      "n": 75,
+      "input_two_qubit_gates": 796
+    },
+    {
+      "code_name": "(Square Octagon Color Code d=5) * (Rotated Surface Code d=3)",
+      "bin": 3,
+      "family": "tensor_product",
+      "n": 153,
+      "input_two_qubit_gates": 906
+    },
+    {
+      "code_name": "(Hex Color Code d=5) * (Steane)",
+      "bin": 3,
+      "family": "tensor_product",
+      "n": 133,
+      "input_two_qubit_gates": 931
+    },
+    {
+      "code_name": "(Iceberg Code m=4) * (Tetrahedral)",
+      "bin": 3,
+      "family": "tensor_product",
+      "n": 120,
+      "input_two_qubit_gates": 884
+    },
+    {
+      "code_name": "(Iceberg Code m=3) * (Rotated Surface Code d=5)",
+      "bin": 3,
+      "family": "tensor_product",
+      "n": 150,
+      "input_two_qubit_gates": 877
+    },
+    {
+      "code_name": "(4-Qubit Detector Code) * (Hex Color Code d=7)",
+      "bin": 4,
+      "family": "tensor_product",
+      "n": 148,
+      "input_two_qubit_gates": 1220
+    },
+    {
+      "code_name": "(Perfect 5-Qubit Code) * (Hex Color Code d=7)",
+      "bin": 4,
+      "family": "tensor_product",
+      "n": 185,
+      "input_two_qubit_gates": 1925
+    },
+    {
+      "code_name": "(Hex Color Code d=3) * (Golay)",
+      "bin": 4,
+      "family": "tensor_product",
+      "n": 161,
+      "input_two_qubit_gates": 1604
+    },
+    {
+      "code_name": "(Steane) * (Golay)",
+      "bin": 4,
+      "family": "tensor_product",
+      "n": 161,
+      "input_two_qubit_gates": 1576
+    },
+    {
+      "code_name": "(Iceberg Code m=4) * (Golay)",
+      "bin": 4,
+      "family": "tensor_product",
+      "n": 184,
+      "input_two_qubit_gates": 1734
+    },
+    {
+      "code_name": "(Rotated Surface Code d=5) * (Hex Color Code d=3)",
+      "bin": 4,
+      "family": "tensor_product",
+      "n": 175,
+      "input_two_qubit_gates": 1260
+    },
+    {
+      "code_name": "(Rotated Surface Code d=5) * (Square Octagon Color Code d=3)",
+      "bin": 4,
+      "family": "tensor_product",
+      "n": 175,
+      "input_two_qubit_gates": 1018
+    },
+    {
+      "code_name": "(Golay) * (Hex Color Code d=3)",
+      "bin": 4,
+      "family": "tensor_product",
+      "n": 161,
+      "input_two_qubit_gates": 1417
+    }
+  ]
+}

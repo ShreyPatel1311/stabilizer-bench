@@ -63,6 +63,12 @@ class VerifierGateway:
             self.baseline_ft = bm.ft_score(normalize_text(task.baseline_circuit), data, flags, task.distance)
 
     def _evaluate(self, text: str) -> Verdict:
+        try:
+            return self._grade(text)
+        except Exception as e:  # a candidate the oracles cannot grade is rejected, never a crash
+            return Verdict(valid=False, parse_ok=False, error=f"ungradable: {e}"[:300])
+
+    def _grade(self, text: str) -> Verdict:
         text = normalize_text(text)
         try:
             stim.Circuit(text)

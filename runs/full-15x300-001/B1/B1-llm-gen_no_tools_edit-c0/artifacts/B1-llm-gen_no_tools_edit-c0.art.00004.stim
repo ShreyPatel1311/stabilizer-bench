@@ -1,0 +1,7 @@
+We need a state stabilized by XXXX and ZZZZ, starting from |0000>.
+ZZZZ is already satisfied by |0000>. To get XXXX, apply H on qubit 0 and then CNOT from 0 to 1, 2 and 3. This gives the GHZ state (|0000>+|1111>)/√2, which is stabilized by XXXX and ZZZZ (as well as ZZII and so on).
+Check: GHZ has stabilizers XXXX and ZZ on adjacent pairs. ZZZZ is the product of Z0Z1 and Z2Z3, so it is satisfied.
+H 0
+CX 0 1
+CX 0 2
+CX 0 3

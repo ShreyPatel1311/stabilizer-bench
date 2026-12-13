@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "dataset_path": "<repo>/runs/baseline-001/B2/Rotated_Surface_Code_d_5/input.jsonl",
+    "prompt_path": "<repo>/runs/baseline-001/worker-B2-0/repo/B2/prompts/default_prompt.txt",
+    "model": "claude-sonnet-5-5",
+    "harness": "anthropic",
+    "max_attempts": 1,
+    "timeout": 900,
+    "limit": null,
+    "started_at": "2026-11-01T15:19:43.879549",
+    "finished_at": "2026-11-01T15:20:34.540347"
+  },
+  "results": [
+    {
+      "code_name": "Rotated Surface Code d=5",
+      "baseline_circuit": "H 0 1 2 3 5 7 9 11\nCX 0 1 0 2 0 3 0 5 0 7 0 9 0 11 0 20 0 24 20 1 1 20 20 1 1 14 4 2 2 4 4 2\nH 2 6 10\nCX 2 6 2 10 2 14 2 22 22 3 3 22 22 3 3 18 8 4 4 8 8 4\nH 4\nCX 4 18 12 5 5 12 12 5 9 5 8 6 6 8 8 6 6 7 6 9 6 11 6 12 6 14 6 20 6 22 6 24 14 7 7 14 14 7 7 16 8 10 8 16 8 18 18 9 9 18 18 9 18 10 10 18 18 10 20 10 20 11 11 20 20 11 11 15 11 20 11 22 12 14 12 15 12 16 12 24 16 13 13 16 16 13 13 19 18 14 14 18 18 14 14 19 20 15 15 20 20 15 15 16 22 16 16 22 22 16 16 20 16 22 20 17 17 20 20 17 17 20 18 19 18 20 18 24 22 20 20 22 22 20 21 20 22 20 23 20 24 20 22 21 23 21 24 21 23 22 24 22 24 23\n",
+      "baseline_metrics": {
+        "cx_count": 104,
+        "volume": 116,
+        "one_qubit_gates": 12,
+        "two_qubit_gates": 104,
+        "depth": 59
+      },
+      "optimized_circuit": "H 0 2 4 5 6 10 13 14 19 20 21 24\nCX 13 12 13 17 13 18 14 8 14 9 14 13 19 14 24 18 24 19 24 23 10 11 10 15 10 16 5 10 6 7 6 11 6 12 0 1 0 5 0 6 21 16 21 17 21 22 2 3 2 7 2 8 4 9 20 15",
+      "optimized_metrics": {
+        "cx_count": 28,
+        "volume": 40,
+        "one_qubit_gates": 12,
+        "two_qubit_gates": 28,
+        "depth": 8
+      },
+      "valid": true,
+      "better": true,
+      "evaluations": [
+        {
+          "circuit": "H 0 2 4 5 6 10 13 14 19 20 21 24\nCX 13 12 13 17 13 18\nCX 14 8 14 9 14 13\nCX 19 14\nCX 24 18 24 19 24 23\nCX 10 11 10 15 10 16\nCX 5 10\nCX 6 7 6 11 6 12\nCX 0 1 0 5 0 6\nCX 21 16 21 17 21 22\nCX 2 3 2 7 2 8\nCX 4 9\nCX 20 15\n",
+          "preserved_stabilizers": 24,
+          "valid": true,
+          "candidate": {
+            "cx_count": 28,
+            "volume": 40,
+            "one_qubit_gates": 12,
+            "two_qubit_gates": 28,
+            "depth": 8
+          },
+          "baseline": {
+            "cx_count": 104,
+            "volume": 116,
+            "one_qubit_gates": 12,
+            "two_qubit_gates": 104,
+            "depth": 59
+          },
+          "better": true
+        }
+      ],
+      "elapsed_seconds": 50.65,
+      "started_at": "2026-11-01T15:19:43.879716",
+      "finished_at": "2026-11-01T15:20:34.536678"
+    }
+  ]
+}

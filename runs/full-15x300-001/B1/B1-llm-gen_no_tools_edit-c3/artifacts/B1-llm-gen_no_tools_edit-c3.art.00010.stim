@@ -1,0 +1,12 @@
+We need a state stabilized by XXXXXX and ZZZZZZ on 6 qubits. The two generators commute, since they overlap on 6 qubits (an even number).
+Construction: start with |0>^6, which is stabilized by ZZZZZZ and all single-qubit Z operators. Apply H on qubit 0 to get X0. Then CNOT 0→1, 0→2, 0→3, 0→4, 0→5 gives a GHZ state with stabilizers XXXXXX and Z_iZ_j. ZZZZZZ is the product of the three pairs Z0Z1, Z2Z3, Z4Z5, so it is also stabilized.
+Checking the GHZ state (|000000>+|111111>)/√2:
+- XXXXXX maps the state to itself, so the eigenvalue is +1.
+- ZZZZZZ on |000000> gives +1, and on |111111> gives (-1)^6 = +1, so the eigenvalue is +1.
+The circuit is:
+H 0
+CX 0 1
+CX 0 2
+CX 0 3
+CX 0 4
+CX 0 5

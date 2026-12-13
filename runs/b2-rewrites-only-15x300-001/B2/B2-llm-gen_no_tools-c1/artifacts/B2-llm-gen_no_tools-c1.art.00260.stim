@@ -1,0 +1,3 @@
+I can't give you a verified circuit for this one, so I'm not submitting a guess.
+The generators have a concatenated structure. There are 25 blocks of 5 qubits, each stabilized by the cyclic XZZX-type [[5,1,3]] stabilizers (100 generators). On top of these sit 25 weight-10 and weight-5 generators of an outer code, made of logical X and Z operators across blocks. A circuit with fewer than 1105 two-qubit gates would need a full synthesis: encode the 25 outer logical qubits, then apply the [[5,1,3]] encoder on each block.
+I haven't derived or checked that circuit. An unchecked Stim circuit could prepare the wrong state, so I'd rather not hand one over as an answer.

@@ -1,0 +1,9 @@
+Target: a state stabilized by XXXXXX and ZZZZZZ. Both generators must have +1 eigenvalue.
+The state needs 6 qubits with 2 stabilizer generators, so it is not unique, and any state in the stabilized space works.
+A cheap option is a GHZ-like state with the right stabilizers, but only XXXXXX and ZZZZZZ are required. The current circuit makes GHZ (H on 0, then CX 0→all), which is stabilized by ZZ on pairs and XXXXXX. The extra CXs (2 1, 3 1, ...) change the state, and the final state is still stabilized by both generators.
+Try a simpler state with fewer CX gates. ZZZZZZ = +1 requires even parity on the computational basis. XXXXXX = +1 requires the state to be invariant under flipping all bits.
+One construction: three Bell pairs. Pair (0,1), (2,3), (4,5), each stabilized by XX and ZZ. The product of the XX terms gives XXXXXX and the product of the ZZ terms gives ZZZZZZ. This costs 3 CX gates with depth 2 (H on 0, 2, 4, then CX 0 1, 2 3, 4 5).
+Can it be done with fewer than 3 two-qubit gates? Two CX gates can entangle at most 4 qubits, and the 2 leftover qubits would stay in product states. Then qubits 4 and 5 would each be in a single-qubit stabilizer state, which can't satisfy XXXXXX and ZZZZZZ for them, since each would need to be an X and Z eigenstate at once. So 3 is the minimum for connectivity. Each qubit must be entangled, which needs at least 3 gates to connect 6 qubits in a graph of pairs.
+Depth: H, then CX gives depth 2.
+H 0 2 4
+CX 0 1 2 3 4 5

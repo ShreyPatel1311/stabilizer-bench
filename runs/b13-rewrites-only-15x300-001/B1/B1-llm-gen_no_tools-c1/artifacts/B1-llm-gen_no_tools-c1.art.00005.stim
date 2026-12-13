@@ -1,0 +1,17 @@
+This is the Bacon-Shor-like 9-qubit Shor code. The Z generators are ZZ on pairs within each block of three: (0,1), (0,2), (3,4), (3,5), (6,7), (6,8). The X generators are XXXXXXIII (blocks 0 and 1) and XXXIIIXXX (blocks 0 and 2).
+The state is a logical state of the Shor code. Each block is in the GHZ-like state (|000>+|111>)/√2, so the within-block ZZ stabilizers hold. The block-level X⊗3 operators need eigenvalue +1 for X_AX_B and X_AX_C.
+Take the state (|000>+|111>)^{⊗3}. X on a block flips 000<->111, so X⊗3 on a block maps each block state to itself. Thus each X_block acts as +1, and the products X_AX_B and X_AX_C are +1 as well. The ZZ stabilizers also hold.
+Circuit per block: H on the first qubit, then CNOT from it to the other two.
+Block 0: H 0; CX 0 1; CX 0 2.
+Block 1: H 3; CX 3 4; CX 3 5.
+Block 2: H 6; CX 6 7; CX 6 8.
+Check: after H on qubit 0 and the CNOTs, the block is (|000>+|111>)/√2. Its stabilizers are XXX, ZZI, and ZIZ, so all are satisfied.
+H 0
+CX 0 1
+CX 0 2
+H 3
+CX 3 4
+CX 3 5
+H 6
+CX 6 7
+CX 6 8

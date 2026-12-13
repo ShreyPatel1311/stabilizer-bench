@@ -1,0 +1,3 @@
+I could not produce a verified circuit for this task. The 148-qubit generator set is too large for me to synthesize a lower-gate-count circuit by hand, and any circuit I wrote would be a guess.
+The verifier's last result shows the problem. My previous proposal used only 3 two-qubit gates and preserved just 68 of 146 generators, so it was rejected.
+I am not submitting a circuit I cannot check against the generators. That would only repeat the earlier failure. To make progress, I would need to derive a full stabilizer tableau for the generator set, then synthesize and check a circuit from it.

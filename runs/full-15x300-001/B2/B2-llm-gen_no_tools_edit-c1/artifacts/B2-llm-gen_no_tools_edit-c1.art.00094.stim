@@ -1,0 +1,2 @@
+I could not produce a circuit I can stand behind. The generator list is far too large to derive a correct, lower-gate-count preparation here, and a guess would almost certainly fail verification again.
+My previous attempt preserved only 31 of the 154 generators, so I won't submit another unverified circuit. A correct answer needs a proper stabilizer-tableau synthesis, such as Gaussian elimination on the full generator set. That has to be run with tooling, not by hand at this size.

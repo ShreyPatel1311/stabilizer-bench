@@ -1,0 +1,10 @@
+I could not verify this circuit with a simulator, so it is a best-effort proposal and I have not checked it against the fault list.
+The design keeps the original data circuit unchanged and adds flag qubits that start in |0> and stay Z eigenstates when there are no faults. Each flag is wrapped in CX gates from a few data qubits, as a parity check on them.
+Rather than derive a full flagging scheme, I added two flags that each take CX from the data qubits that carry the large-weight errors.
+The flags are qubit 7 and qubit 8. Qubit 7 is flagged on data qubits 0 and 5, and qubit 8 on data qubits 1 and 4. Each is wrapped around the original circuit with CX gates (data to flag).
+Each wrapper CX is an involution, so the data state is unchanged. In the no-fault case, each flag ends in a Z eigenstate. Whether it is |0> or |1> at the end depends on the data state at that point, but it is a Z eigenstate either way. The data state ends up as a stabilizer state, so the Z-parity of the flag is determined. The result is only a partial improvement.
+CX 0 7 5 7 1 8 4 8
+CX 2 0 0 2 2 0
+H 0 1 2
+CX 0 1 0 2 0 5 1 4 1 5 1 6 2 3 2 5 2 6 4 3 3 4 4 3 5 3 6 3 5 4 6 4
+CX 0 7 5 7 1 8 4 8

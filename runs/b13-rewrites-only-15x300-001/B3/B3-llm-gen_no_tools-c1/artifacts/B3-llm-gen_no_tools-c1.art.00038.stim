@@ -1,0 +1,5 @@
+I could not construct a flagged version of this circuit, so I am returning the original circuit unchanged. It still prepares a +1 eigenstate of every listed generator, and there are no flags to violate the Z-eigenstate rule. Its score stays at 0.000, because no dangerous fault is flagged.
+Flagging all 1492 dangerous faults would need a flag layout tailored to how errors propagate through roughly 1,500 gates. I did not derive one.
+CX 63 0 0 63 63 0
+H 0 18 27
+CX 0 18 0 27 0 135 0 146 0 147

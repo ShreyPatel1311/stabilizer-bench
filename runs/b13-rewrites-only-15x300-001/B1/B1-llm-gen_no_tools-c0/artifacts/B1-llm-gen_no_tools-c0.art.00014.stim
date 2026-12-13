@@ -1,0 +1,31 @@
+Only two generators are given, XXXXXXXX and ZZZZZZZZ, and they commute because they overlap on 8 qubits (an even number). The state must be a +1 eigenstate of both, and the remaining qubits are unconstrained.
+Start from |0...0>, which is already a +1 eigenstate of ZZZZZZZZ. To also get XXXXXXXX = +1, apply H to qubit 0 and then CNOT from qubit 0 to each of qubits 1..7. This gives a GHZ state (|00000000> + |11111111>)/√2.
+Check on the GHZ state:
+- XXXXXXXX maps |0^8> to |1^8> and back, so the eigenvalue is +1.
+- ZZZZZZZZ gives (+1) on both terms, since 8 is even.
+The circuit:
+H 0
+CX 0 1
+CX 0 2
+CX 0 3
+CX 0 4
+CX 0 5
+CX 0 6
+CX 0 7
+H 0
+CX 0 1
+CX 0 2
+CX 0 3
+CX 0 4
+CX 0 5
+CX 0 6
+CX 0 7
+Written as raw output, with the instructions above listed once:
+H 0
+CX 0 1
+CX 0 2
+CX 0 3
+CX 0 4
+CX 0 5
+CX 0 6
+CX 0 7

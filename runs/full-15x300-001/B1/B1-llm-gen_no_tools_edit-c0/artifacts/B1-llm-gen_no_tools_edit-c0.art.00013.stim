@@ -1,0 +1,8 @@
+Goal: a state stabilized by XXXXXX and ZZZZZZ (these commute, since 6 is even).
+Construction: start from |0>^6, which is stabilized by Z_i. ZZZZZZ is already satisfied. For XXXXXX, apply H on qubit 0 so the state is |+>|0...0>, stabilized by X0 and Z1..Z5. Then CNOT 0→1, 0→2, 0→3, 0→4, 0→5 gives the GHZ state, with stabilizers XXXXXX and Z_iZ_j for all pairs. ZZZZZZ is a product of the pair stabilizers (Z0Z1·Z2Z3·Z4Z5), so it is satisfied with eigenvalue +1.
+H 0
+CNOT 0 1
+CNOT 0 2
+CNOT 0 3
+CNOT 0 4
+CNOT 0 5

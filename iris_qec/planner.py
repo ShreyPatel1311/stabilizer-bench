@@ -9,13 +9,13 @@ from dataclasses import dataclass, field
 from .llm import BudgetExceeded, LLMClient
 from .prompts import PLANNER, SYSTEM
 
-INTERVENTIONAL = {"peephole", "resynthesize", "delete_segments", "targeted_rewrite", "llm_propose", "add_flags"}
+INTERVENTIONAL = {"peephole", "resynthesize", "delete_segments", "targeted_rewrite", "llm_propose", "llm_edit", "add_flags"}
 EPISTEMIC = {"diagnose"}
 
 HEURISTIC_ORDER = {
-    "B1": ["llm_propose", "peephole", "targeted_rewrite"],
-    "B2": ["peephole", "resynthesize", "delete_segments", "targeted_rewrite"],
-    "B3": ["add_flags", "peephole"],
+    "B1": ["llm_propose", "llm_edit", "peephole", "targeted_rewrite"],
+    "B2": ["peephole", "resynthesize", "llm_propose", "llm_edit", "delete_segments", "targeted_rewrite"],
+    "B3": ["add_flags", "llm_propose", "llm_edit", "peephole"],
 }
 
 
@@ -36,15 +36,19 @@ class Planner:
     def __init__(self, llm: LLMClient | None, use_llm: bool, allowed: set[str]):
         self.llm, self.use_llm, self.allowed = llm, use_llm, allowed
 
-    def heuristic(self, category: str, tried: list[str], has_valid: bool) -> Action:
-        for name in HEURISTIC_ORDER[category]:
-            if name in self.allowed and name not in tried and not (name == "llm_propose" and has_valid):
+    def heuristic(self, category: str, tried: list[str], has_valid: bool, ctx: dict | None = None) -> Action:
+        order = list(HEURISTIC_ORDER[category])
+        if ctx and "llm_edit" in self.allowed and ctx.get("two_qubit", 0) > ctx.get("edit_first_above", 10**9):
+            order.remove("llm_edit")
+            order.insert(order.index("llm_propose"), "llm_edit")   # large circuits: edits before whole rewrites
+        for name in order:
+            if name in self.allowed and name not in tried and not (name in ("llm_propose", "llm_edit") and has_valid and category == "B1"):
                 return Action(name, rationale="next untried action in heuristic order")
         return Action("stop", rationale="all allowed actions tried on the current candidate")
 
     def plan(self, category: str, ctx: dict, tried: list[str], has_valid: bool) -> Action:
         if not (self.use_llm and self.llm):
-            return self.heuristic(category, tried, has_valid)
+            return self.heuristic(category, tried, has_valid, ctx)
         prompt = PLANNER.format(category=category, code=ctx["code"], n=ctx["n"], d=ctx["d"], k=ctx["k"],
                                 summary=ctx["summary"], claims=ctx["claims"],
                                 actions=", ".join(sorted(self.allowed | {"stop"})))

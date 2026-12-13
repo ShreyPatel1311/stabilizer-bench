@@ -4,7 +4,7 @@ from __future__ import annotations
 from dataclasses import asdict, dataclass, field
 
 TASKS = ("B1", "B2", "B3")
-COMPONENTS = ("classical_seed", "epistemic", "claims", "ablation_targeting", "ensembling", "llm")
+COMPONENTS = ("classical_seed", "epistemic", "claims", "ablation_targeting", "ensembling", "llm", "llm_planner", "feedback", "classical_tools", "llm_edit")
 
 
 @dataclass
@@ -33,13 +33,16 @@ class RunConfig:
     codes: list[str] = field(default_factory=list)   # empty = all instances of the task
     limit: int | None = None
     track: str = "augmented"           # "augmented" (local tools, disclosed) | "faithful" (official verifier only)
-    components: dict[str, bool] = field(default_factory=lambda: {c: True for c in COMPONENTS})
+    components: dict[str, bool] = field(default_factory=lambda: {c: c != "llm_edit" for c in COMPONENTS})
     budget: Budget = field(default_factory=Budget)
     model_provider: str = "none"       # "none" | "mock" | "anthropic"
     model_id: str | None = None
     pricing: Pricing | None = None
     segment_count: int = 6             # segments used by ablation targeting
     max_flags: int = 6                 # B3 flag gadgets the heuristic may add
+    flag_steps_with_llm: int = 4       # B3: add_flags steps before the model gets its turn (only when an LLM is used)
+    edit_first_above_two_qubit: int = 600  # with llm_edit on: try edits before rewrites on circuits larger than this
+    llm_retries: int = 4               # failed llm_propose attempts allowed per task before it counts as tried
     claims_path: str | None = None     # load prior claims (memory) from this file
     seed: int = 0
 
@@ -51,6 +54,8 @@ class RunConfig:
             raise ValueError(f"unknown components: {sorted(unknown)}")
         if self.track not in ("augmented", "faithful"):
             raise ValueError("track must be 'augmented' or 'faithful'")
+        if not self.components.get("classical_tools", True) and self.components.get("classical_seed"):
+            raise ValueError("classical_tools off implies classical_seed off")
         if self.track == "faithful" and (self.components.get("classical_seed") or self.components.get("epistemic")):
             raise ValueError("faithful track allows only the official verifier: disable classical_seed and epistemic")
         if self.model_provider == "anthropic":

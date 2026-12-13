@@ -1,0 +1,26 @@
+This is the Steane code: the X generators XXIIXXI, XIXIXIX, IIIXXXX and the matching Z generators. The six generators define a 2-dimensional code space, so any state in it is acceptable. I use the standard encoding circuit for logical |0>.
+The X-type generators are the rows of the Hamming parity-check matrix:
+- g1 = XXIIXXI (qubits 0,1,4,5)
+- g2 = XIXIXIX (qubits 0,2,4,6)
+- g3 = IIIXXXX (qubits 3,4,5,6)
+To prepare the state, put one pivot qubit per generator in |+> and fan CNOTs out from it to the other qubits in that generator's support. The pivots must appear in only one generator each:
+- Qubit 1 appears only in g1.
+- Qubit 2 appears only in g2.
+- Qubit 3 appears only in g3.
+Apply H to qubits 1, 2, 3, then:
+- From qubit 1: CX 1→0, 1→4, 1→5.
+- From qubit 2: CX 2→0, 2→4, 2→6.
+- From qubit 3: CX 3→4, 3→5, 3→6.
+Check that the state is stabilized by the X generators. Starting from the product of X-type stabilizers on the pivots, X1 maps under the CNOTs to X on qubits 1,0,4,5, which is g1. X2 maps to X on 2,0,4,6, which is g2. X3 maps to X on 3,4,5,6, which is g3. The Z generators are satisfied because the initial state is a +1 eigenstate of Z on non-pivot qubits, and the CNOT fan-outs preserve the parities. For example, ZZIIZZI has Z on 0,1,4,5. This is the Z-type version of g1, and the state is a uniform superposition over the span of the codewords, which all have even overlap with this support, so it is satisfied.
+H 1
+H 2
+H 3
+CX 1 0
+CX 1 4
+CX 1 5
+CX 2 0
+CX 2 4
+CX 2 6
+CX 3 4
+CX 3 5
+CX 3 6

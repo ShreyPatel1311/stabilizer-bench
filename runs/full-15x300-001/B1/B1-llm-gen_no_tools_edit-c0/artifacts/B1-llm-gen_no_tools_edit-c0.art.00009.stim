@@ -1,0 +1,21 @@
+I need a state stabilized by XXXXXXXX and ZZZZZZZZ on 8 qubits. These commute (8 is even). The state is any state in the stabilizer group containing these two.
+Simple construction: start from |0...0>, which already has ZZZZZZZZ = +1. Then I need XXXXXXXX = +1 while keeping the ZZZZZZZZ eigenvalue.
+Apply H on qubit 0, then CNOT 0->1, ..., 0->7, giving GHZ (|00000000>+|11111111>)/√2. The stabilizers of this state include XXXXXXXX and Z_iZ_j pairs, so ZZZZZZZZ (a product of four Z_iZ_j pairs) is also +1.
+Circuit:
+H 0
+CX 0 1
+CX 0 2
+CX 0 3
+CX 0 4
+CX 0 5
+CX 0 6
+CX 0 7
+Check: XXXXXXXX on GHZ gives +1, and ZZZZZZZZ on both branches gives (+1) since 8 is even.
+H 0
+CX 0 1
+CX 0 2
+CX 0 3
+CX 0 4
+CX 0 5
+CX 0 6
+CX 0 7

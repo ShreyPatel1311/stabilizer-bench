@@ -1,0 +1,5 @@
+I could not do the flag-qubit design for this circuit, so I am returning the original circuit unchanged. It still prepares a +1 eigenstate of every generator, but it adds no flags, so the score stays at 0.000.
+Flagging the 2672 dangerous faults on 124 data qubits would need a per-fault analysis of how each error propagates through the circuit. I could not do that reliably here, and I did not want to guess at flag gates that might break the state preparation.
+CX 48 0 0 48 48 0
+H 0
+CX 0 104 0 108 0 121

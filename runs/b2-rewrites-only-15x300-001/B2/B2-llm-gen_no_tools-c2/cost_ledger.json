@@ -1,0 +1,20 @@
+{
+  "schema_version": "0.1.0-draft",
+  "ledger_id": "B2-llm-gen_no_tools-c2.ledger",
+  "run_id": "B2-llm-gen_no_tools-c2",
+  "currency": "USD",
+  "pricing": {
+    "input_usd_per_mtok": 2.0,
+    "output_usd_per_mtok": 10.0,
+    "source": "claude-api skill model table (cached 2026-10-06): claude-sonnet-5-5 $2/$10 per MTok"
+  },
+  "totals": {
+    "model_calls": 221,
+    "input_tokens": 2481216,
+    "output_tokens": 1014005,
+    "cost_usd": 15.102482,
+    "complete": true,
+    "verifier_official": 35,
+    "verifier_diagnostic": 1642
+  }
+}

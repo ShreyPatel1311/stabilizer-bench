@@ -1,0 +1,1 @@
+{"request": 1, "event": "http_error", "status": 400, "latency_s": 1.367, "model": "claude-sonnet-5-5", "mock": false}

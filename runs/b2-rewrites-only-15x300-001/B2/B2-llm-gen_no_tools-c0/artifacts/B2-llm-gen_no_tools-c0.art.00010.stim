@@ -1,0 +1,10 @@
+Target: a state stabilized by XXXX and ZZZZ, using fewer than 5 two-qubit gates.
+The current circuit is H 0, then CX 0→1, 0→2, 0→3, then CX 2→1 and CX 3→1. Starting from |0000>, H 0 followed by the three fan-out CXs gives the GHZ state (|0000>+|1111>)/√2, which has stabilizers XXXX, ZZII, and so on. The two extra CXs into qubit 1 apply parity corrections, so the output is not the GHZ state. Qubit 1 becomes a1⊕a0⊕a0⊕a0 = a0 (the 0→1 CX gives a0, then adding qubits 2 and 3, each a0, gives a0 again). So the state is still GHZ, and the last two CXs are redundant for the stated generators.
+The generators only need XXXX and ZZZZ, so the state needs just 2 independent stabilizers on 4 qubits, and the GHZ state satisfies both. The GHZ state needs 3 CXs, which is already fewer than 5.
+Can we go lower? Only two stabilizers are required, so there is freedom. Try a state stabilized by ZZZZ and XXXX using pairs: Bell pairs (0,1) and (2,3) have stabilizers XXII, ZZII, IIXX, IIZZ. The product of XXII and IIXX gives XXXX, and the product of ZZII and IIZZ gives ZZZZ. Both generators are satisfied, using 2 CXs.
+Circuit: H 0, CX 0 1, H 2, CX 2 3. Its depth is 2, with 2 two-qubit gates.
+Can 1 CX work? One CX creates at most one entangled pair, and the other two qubits would be in product states, so XXXX would need single-qubit X eigenstates on those qubits, which conflicts with the ZZZZ requirement there. So 2 is minimal.
+H 0
+H 2
+CX 0 1
+CX 2 3

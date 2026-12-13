@@ -1,0 +1,11 @@
+Goal: a state stabilized by XXXXXX and ZZZZZZ, using as few two-qubit gates as possible.
+The current circuit gives a GHZ-like state. Stabilizer group size is only 4 (2 generators), so the state is not unique, and we only need +1 eigenstates of both generators.
+A cheap construction: H on qubit 0 and CX 0 1, CX 0 2, ..., CX 0 5 gives the GHZ state, which has 5 CX gates. We can do better by using the freedom in the state.
+Take the 6-qubit state as a product of pairs. Product of 3 Bell pairs (0,1), (2,3), (4,5) has stabilizers XX and ZZ on each pair, so XXXXXX and ZZZZZZ are both products of those and have +1. That costs 3 CX and depth 2 (H on 0, 2, 4, then the CXs in parallel).
+Can we go lower? We need a state with a stabilizer of weight 6 in both X and Z. With 2 CX gates, at most 4 qubits are connected, and any qubit not touched by a two-qubit gate is a single-qubit stabilizer state, which would be a product state on that qubit. A product qubit in |0> has Z stabilizer but XXXXXX would need X on it, which fails. A qubit in |+> fails ZZZZZZ. Any single-qubit state fails one of them, so every qubit must be entangled. Six qubits need at least 3 two-qubit gates to be connected in pairs, so 3 is the minimum.
+Circuit:
+H 0 2 4
+CX 0 1 2 3 4 5
+Depth is 2.
+H 0 2 4
+CX 0 1 2 3 4 5

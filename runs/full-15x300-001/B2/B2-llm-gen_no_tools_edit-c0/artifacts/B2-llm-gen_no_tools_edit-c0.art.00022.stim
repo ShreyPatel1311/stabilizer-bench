@@ -1,0 +1,16 @@
+We need a state stabilized by XXXXXXXX and ZZZZZZZZ, using fewer than 13 CX gates, ideally with low depth.
+Option: prepare a GHZ-like state. Start with H on qubit 0 and fan out CX 0->1..7 to get a GHZ state with stabilizers ZZ on pairs and XXXXXXXX. That gives ZZZZZZZZ as a product of pairs, so it is a valid state. It takes 7 CX, and a CX chain or tree can reduce the depth.
+Check the GHZ state: the stabilizers are X^8 and Z_iZ_j. ZZZZZZZZ is a product of Z0Z1, Z2Z3, Z4Z5 and Z6Z7, so it is satisfied. XXXXXXXX is satisfied too.
+Lower the depth with a tree:
+- H 0
+- CX 0 4
+- CX 0 2, CX 4 6
+- CX 0 1, CX 2 3, CX 4 5, CX 6 7
+That is 7 CX at depth 3 for the CX layers, plus the H, so depth 4. The original has 13 CX, so this is fewer.
+Could we use fewer than 7? The state must be stabilized by X^8 and Z^8, which is only 2 generators, so the state is not unique. A state with fewer entangling gates might exist. For example, pair up qubits into Bell pairs with 4 CX. A Bell pair (XX, ZZ) per pair gives X^8 as a product of the XX terms and Z^8 as a product of the ZZ terms, so this works. That is H on 0, 2, 4, 6 and CX 0 1, 2 3, 4 5, 6 7, giving 4 CX at depth 2 plus the H, so depth 2 overall.
+Could we use even fewer? Each CX can be used at most once per pair, and with 3 CX at most 6 qubits are connected, so the other 2 qubits would be in product states with single-qubit stabilizers. Those would have to satisfy the X^8 and Z^8 stabilizers, and a single-qubit product state can't, since X^8 needs the X-type component on every qubit. With 3 CX, some qubit is unentangled, and its state is stabilized by a single-qubit Pauli. X^8 and Z^8 both act on that qubit with anticommuting Paulis, so it can't be an eigenstate of both. That means 4 is the minimum.
+H 0
+H 2
+H 4
+H 6
+CX 0 1 2 3 4 5 6 7
